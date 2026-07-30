@@ -1,0 +1,9 @@
+# Pinned dependencies for the documentation site only.
+# Requires Python 3.11+ (validated with 3.12).
+# Install with: make docs-install
+#
+# Application analysis scripts are separate and are not installed from this file.
+
+mkdocs==1.6.1
+mkdocs-material==9.7.7
+pymdown-extensions==10.16.1

@@ -1,0 +1,15 @@
+# Documentation site build output and local docs virtualenv
+site/
+.venv-docs/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

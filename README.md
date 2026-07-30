@@ -61,6 +61,19 @@ comparisons find exposure measures diverge substantially at the occupation level
 Section 8.9 of the main report states explicitly which findings can carry weight under
 challenge and which cannot. Anyone presenting this work should read it first.
 
+## Documentation website
+
+The same Markdown is published as a browsable site (search, sidebar navigation,
+and section anchors). From the repository root:
+
+```bash
+make docs-install
+make docs-dev
+```
+
+See `docsite/guide/contributing.md` for how pages are added, how navigation is
+ordered, and how GitHub Pages deployment works.
+
 ## Repository layout
 
 ```
@@ -69,6 +82,7 @@ output/      derived tables produced by the pipeline — see output/CODEBOOK.md
 data/        source inputs as retrieved, unmodified
 scripts/     the analysis pipeline and the verification suite
 docs/        methodology, data sources, and the robustness protocol
+docsite/     documentation-site mirror and contributor guide
 latex/       typesetting configuration
 ```
 

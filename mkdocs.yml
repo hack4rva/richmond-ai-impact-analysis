@@ -1,0 +1,148 @@
+# Documentation site for richmond-ai-impact-analysis.
+# Content lives in the repository Markdown files; docsite/ mirrors them via symlinks.
+site_name: Richmond AI Impact Analysis
+site_description: >-
+  Occupation-level evidence on AI exposure and employment change in the
+  Richmond, Virginia metropolitan area.
+site_author: Ford Prior
+site_url: https://hack4rva.github.io/richmond-ai-impact-analysis/
+
+repo_name: hack4rva/richmond-ai-impact-analysis
+repo_url: https://github.com/hack4rva/richmond-ai-impact-analysis
+edit_uri: edit/main/
+
+docs_dir: docsite
+site_dir: site
+strict: true
+use_directory_urls: true
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme)"
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+  font:
+    text: Source Serif 4
+    code: IBM Plex Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - navigation.path
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.copy
+    - content.action.edit
+    - content.action.view
+    - content.tooltips
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil-outline
+    view: material/eye-outline
+
+plugins:
+  - search:
+      lang: en
+  - tags
+
+hooks:
+  - scripts/docs_hooks.py
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/hack4rva/richmond-ai-impact-analysis
+      name: GitHub repository
+  generator: false
+
+# Explicit reading order — do not rely on filesystem sort.
+nav:
+  - Home: index.md
+  - Reports:
+      - AI Exposure and Employment Change: reports/ai-exposure-and-employment-change.md
+      - Transition Capacity: reports/transition-capacity.md
+      - Technical Appendix: reports/technical-appendix.md
+  - Methods:
+      - Methodology: docs/methodology.md
+      - Data sources: docs/data-sources.md
+      - Robustness protocol: docs/robustness.md
+  - Data:
+      - Codebook: output/CODEBOOK.md
+  - Attribution: ATTRIBUTION.md
+  - Site guide:
+      - Using this documentation site: guide/contributing.md
+      - Documentation map: guide/documentation-map.md
+
+validation:
+  nav:
+    omitted_files: info
+    not_found: warn
+    absolute_links: info
+  links:
+    not_found: warn
+    anchors: warn
+    absolute_links: info
+    unrecognized_links: info

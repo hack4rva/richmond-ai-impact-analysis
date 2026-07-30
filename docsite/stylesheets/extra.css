@@ -1,0 +1,54 @@
+/* Restrained site tweaks on top of Material defaults. */
+
+:root {
+  --docs-content-measure: 45rem;
+}
+
+/* Slightly wider measure for long-form research prose and tables. */
+.md-typeset {
+  font-size: 0.72rem;
+  line-height: 1.65;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.68rem;
+}
+
+.md-typeset .md-typeset__table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* Mark external destinations without competing with content. */
+.md-typeset a[href^="http://"]:not([href*="hack4rva.github.io"]):not([href*="github.com/hack4rva/richmond-ai-impact-analysis"]),
+.md-typeset a[href^="https://"]:not([href*="hack4rva.github.io"]):not([href*="github.com/hack4rva/richmond-ai-impact-analysis"]) {
+  text-decoration-style: dotted;
+}
+
+.md-typeset a[href^="http://"]:not([href*="hack4rva.github.io"]):not([href*="github.com/hack4rva/richmond-ai-impact-analysis"])::after,
+.md-typeset a[href^="https://"]:not([href*="hack4rva.github.io"]):not([href*="github.com/hack4rva/richmond-ai-impact-analysis"])::after {
+  content: " ↗";
+  font-size: 0.85em;
+  speak: never;
+}
+
+.md-typeset img {
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+/* Prefer keyboard-visible focus over decorative outlines. */
+.md-typeset a:focus-visible,
+.md-button:focus-visible,
+.md-nav__link:focus-visible,
+.md-search__input:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
