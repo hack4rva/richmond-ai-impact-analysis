@@ -1,0 +1,87 @@
+% Typography and layout for the printed report.
+% Fonts are selected through fontspec via pandoc variables, since tectonic runs
+% XeTeX and pdfLaTeX font packages clash with it.
+\usepackage{etoolbox}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{needspace}
+\usepackage{array}
+\usepackage{caption}
+
+% Source lists set long URLs in a typewriter face, which has no stretchable glue.
+% Without extra slack on the final pass TeX overruns the margin rather than take a
+% break point inside one.
+\setlength{\emergencystretch}{3em}
+
+% Cap figure size so none can overrun the text block into the footer. The float
+% package is deliberately not loaded: it makes "here" placement near-absolute,
+% which lets an oversized figure run past the bottom margin instead of being
+% deferred to the next page.
+%
+% Loaded explicitly rather than relying on pandoc, which only pulls graphicx in
+% when a document actually contains an image. Without it the Gin key family does
+% not exist and \setkeys fails on any figure-free document.
+\usepackage{graphicx}
+\setkeys{Gin}{width=0.84\linewidth, height=0.28\textheight, keepaspectratio}
+
+% Figure placement. "Here" is dropped: leftover space at the foot of a text block is
+% the one position a figure is not checked against, and it is where overruns happen.
+% Top, bottom and float pages are all kept, because every placement removed is one
+% fewer legal home, and a float with nowhere legal to go is eventually force-placed
+% and overflows the page.
+\makeatletter
+\def\fps@figure{tbp}
+\makeatother
+% One float per page edge, so two stacked figures cannot crowd out the prose and
+% footnotes that belong with them.
+\setcounter{topnumber}{1}
+\setcounter{bottomnumber}{1}
+\renewcommand{\topfraction}{0.62}
+\renewcommand{\bottomfraction}{0.35}
+\renewcommand{\textfraction}{0.15}
+% Low enough that a single figure qualifies for a float page. At the previous 0.6 no
+% lone figure was large enough to be allowed one, which is how figures became stuck.
+\renewcommand{\floatpagefraction}{0.25}
+
+% Tables here are dense and numeric; small type keeps them on the page.
+\AtBeginEnvironment{longtable}{\small}
+\AtBeginEnvironment{tabular}{\small}
+
+% Footnotes carry the open questions and several run long, so they have to be allowed to
+% split across pages; a zero interfootnote penalty permits that. footmisc's "bottom"
+% option is deliberately not used: pinning notes to the foot of the page stops them
+% splitting, and a page carrying a figure, a table and two long notes then overflows
+% instead of breaking. The glue on \skip\footins keeps its stretch and shrink for the
+% same reason, since a rigid value removes the slack the page builder needs.
+\interfootnotelinepenalty=0
+\setlength{\footnotesep}{0.7em}
+\setlength{\skip\footins}{14pt plus 6pt minus 3pt}
+\raggedbottom
+
+\captionsetup{
+  font=small,
+  labelfont=bf,
+  labelsep=period,
+  justification=raggedright,
+  singlelinecheck=false,
+  skip=6pt
+}
+
+\setlength{\parskip}{0.55em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+
+% Section headings in the sans face, restrained sizes.
+\usepackage{sectsty}
+\allsectionsfont{\sffamily}
+\sectionfont{\sffamily\large}
+\subsectionfont{\sffamily\normalsize}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+% Overridden per document by the snippet build_pdf.py appends after this file.
+\fancyhead[L]{\footnotesize\sffamily Richmond MSA}
+\fancyfoot[C]{\footnotesize\thepage}

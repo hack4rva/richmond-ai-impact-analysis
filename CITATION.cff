@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: >-
+  AI Exposure and Employment Change in the Richmond Metropolitan Area
+message: >-
+  If you use this dataset or analysis, please cite it using the metadata below.
+type: dataset
+authors:
+  - family-names: Prior
+    given-names: Ford
+repository-code: https://github.com/hack4rva/richmond-ai-impact-analysis
+abstract: >-
+  Occupation-level analysis of AI task exposure and employment change in the
+  Richmond, Virginia metropolitan area, joining Anthropic's observed task
+  exposure scores to Bureau of Labor Statistics occupational employment
+  estimates. Includes a sixteen-year OEWS panel for the metropolitan area
+  (2010-2025), a robustness battery covering leverage, mirror screens, base
+  rates, sampling error and a pre-generative-AI placebo window, and a companion
+  analysis of transition capacity using O*NET occupational adjacency. Every
+  published figure is recomputed from public source data by an automated
+  verification suite.
+keywords:
+  - artificial intelligence
+  - labor economics
+  - occupational employment
+  - regional economics
+  - workforce development
+  - Richmond Virginia
+  - OEWS
+license: CC-BY-4.0
+license-url: https://creativecommons.org/licenses/by/4.0/
+date-released: 2026-07-29
+version: 1.0.0
