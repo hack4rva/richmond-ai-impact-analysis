@@ -89,8 +89,18 @@ percentage points, so a twenty-point excess against the nation can sit at the fo
 percentile of actual metros. Report the area's percentile and z against all comparable
 areas, and account for having screened many occupations before selecting the extremes.
 
-**This test has not been run here**, which is why the Richmond-specific excess is labelled
-exploratory rather than defensible. It is the highest-priority extension.
+`scripts/cross_metro.py` runs this against every metropolitan area reporting the
+occupation in both vintages. It is the clearest illustration in this repository of why
+the test matters: all three named declines look alike against the national rate, at two
+to three times it, and the distribution separates them. Bookkeeping clerks ranks 2nd of
+290 metros and customer service representatives 25th of 332, while receptionists sits at
+the 14th percentile — a steep fall, but one that roughly one metro in seven exceeded.
+Two findings survived and one was withdrawn on the strength of this test alone.
+
+Screen the comparison set before ranking. Cells below a few hundred jobs, and those
+carrying large published standard errors, fill the tails with survey error and will
+manufacture an extreme rank for whichever area you happened to start from. Report
+whether the rank moves when the screen is applied; here it does not.
 
 ## 6. Extend the baseline behind the hypothesized cause
 

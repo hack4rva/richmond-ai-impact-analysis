@@ -1,0 +1,53 @@
+# Richmond against the distribution of metropolitan change, 2023 to 2025
+
+Metro-occupation cells need 500+ jobs in 2023 to enter a
+distribution. The screened rows additionally require a published relative
+standard error at or below 15 in both vintages.
+
+Rank counts from the largest decline, so rank 1 is the worst in the country.
+
+------------------------------------------------------------------------------
+Customer service representatives  (43-4051)
+
+set                           n      RVA   median      rank   pctile      p10
+all metros                  332   -26.5%   -11.0% 25 of 332     7.2   -24.9%
+RSE <= 15                   332   -26.5%   -11.0% 25 of 332     7.2   -24.9%
+peer size, screened          59   -26.5%   -10.4%   3 of 59     3.4   -21.6%
+
+------------------------------------------------------------------------------
+Bookkeeping & auditing clerks  (43-3031)
+
+set                           n      RVA   median      rank   pctile      p10
+all metros                  290   -31.8%    -7.8%  2 of 290     0.3   -20.8%
+RSE <= 15                   285   -31.8%    -7.8%  2 of 285     0.4   -20.8%
+peer size, screened          57   -31.8%    -8.9%   1 of 57     0.0   -21.2%
+
+------------------------------------------------------------------------------
+Receptionists & information clerks  (43-4171)
+
+set                           n      RVA   median      rank   pctile      p10
+all metros                  235   -27.4%    -9.6% 34 of 235    14.0   -30.3%
+RSE <= 15                   232   -27.4%    -9.6% 33 of 232    13.8   -30.3%
+peer size, screened          59   -27.4%   -12.5%  11 of 59    16.9   -31.4%
+
+------------------------------------------------------------------------------
+Office & administrative support  (43-0000)
+
+set                           n      RVA   median      rank   pctile      p10
+all metros                  360   -11.1%    -4.5% 30 of 360     8.1   -10.4%
+RSE <= 15                   360   -11.1%    -4.5% 30 of 360     8.1   -10.4%
+peer size, screened          59   -11.1%    -4.8%   6 of 59     8.5   -10.6%
+
+==============================================================================
+READING THIS
+==============================================================================
+
+A rank near the bottom of an unscreened distribution is weak evidence: with
+roughly three hundred metros, the tail is populated by sampling error as much
+as by employment change. Where the screened and unscreened ranks agree, the
+position is not an artifact of the noisiest cells.
+
+Percentile is the share of metros that fell further than Richmond did. A
+percentile near 50 places Richmond in the middle of ordinary variation
+whatever its distance from the national mean, which is the case Section 3.2
+cannot address on its own.

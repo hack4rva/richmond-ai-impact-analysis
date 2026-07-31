@@ -11,6 +11,7 @@ import pandas as pd
 from scipy import stats
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cross_metro  # noqa: E402
 from absorption import adjacency  # noqa: E402
 from findings import national_detail  # noqa: E402
 from robustness import load as robustness_frame  # noqa: E402
@@ -148,6 +149,38 @@ def verify_robustness() -> None:
     check("3.1 office clerks exposure", clerks.observed_exposure, 0.450, tol=0.0005)
     check("3.1 medical secretaries growth",
           df[df.occ_code == "43-6013"].iloc[0].delta, 1_900)
+
+
+def verify_cross_metro() -> None:
+    """Section 3.2's placement of Richmond in the distribution of metropolitan areas.
+
+    Recomputed from the two all-metro releases rather than read back from
+    output/cross_metro.csv, because a rank is the whole claim here: the report
+    withdraws receptionists as a Richmond-specific finding on the strength of one
+    percentile, and reproduces two others on the strength of two more.
+    """
+    a, b = cross_metro.load(2023), cross_metro.load(2025)
+    detail = (a[a.O_GROUP == "detailed"], b[b.O_GROUP == "detailed"])
+    major = (a[a.O_GROUP == "major"], b[b.O_GROUP == "major"])
+
+    for occ, label, n, rank, pctile, rva, med in (
+            ("43-3031", "bookkeeping", 290, 2, 0.3, -31.8, -7.8),
+            ("43-4051", "customer service", 332, 25, 7.2, -26.5, -11.0),
+            ("43-4171", "receptionists", 235, 34, 14.0, -27.4, -9.6),
+            ("43-0000", "office support", 360, 30, 8.1, -11.1, -4.5)):
+        src = major if occ.endswith("-0000") else detail
+        p = cross_metro.place(cross_metro.series(*src, occ))
+        check(f"3.2 {label} metros compared", p["n"], n)
+        check(f"3.2 {label} Richmond rank", p["rank"], rank)
+        check(f"3.2 {label} percentile", p["percentile"], pctile, tol=0.05)
+        check(f"3.2 {label} Richmond change %", p["rva_pct"], rva, tol=0.05)
+        check(f"3.2 {label} median metro %", p["median"], med, tol=0.05)
+
+    # The tenth percentile is what disqualifies receptionists: Richmond's -27.4% does
+    # not reach it, so roughly one metro in seven lost more.
+    recep = cross_metro.place(cross_metro.series(*detail, "43-4171"))
+    check("3.2 receptionists p10", recep["p10"], -30.3, tol=0.05)
+    check("3.2 receptionists inside p10", bool(recep["rva_pct"] > recep["p10"]), True)
 
 
 def verify_uncovered() -> None:
@@ -740,6 +773,7 @@ def main() -> int:
     verify_exposure_report()
     verify_thresholds()
     verify_robustness()
+    verify_cross_metro()
     verify_uncovered()
 
     # --- report --------------------------------------------------------------

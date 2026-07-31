@@ -21,10 +21,14 @@ is transcribed by hand.
 
 ## What the analysis finds
 
-**Three clerical occupations contracted sharply.** Customer service representatives,
-bookkeeping clerks and receptionists lost 7,570 jobs between May 2023 and May 2025. Each
-decline is many times its own published sampling error, and each carries the occupation
-below where it stood a decade earlier. These are the findings that survive challenge.
+**Three clerical occupations contracted sharply; two of them unusually so.** Customer
+service representatives, bookkeeping clerks and receptionists lost 7,570 jobs between
+May 2023 and May 2025. Each decline is many times its own published sampling error, and
+each carries the occupation below where it stood a decade earlier. Compared against
+every other metropolitan area, bookkeeping clerks fell further than all but one of 290
+and customer service representatives further than all but 24 of 332 — but receptionists
+sits at the 14th percentile of 235, inside ordinary metropolitan variation. The first
+two survive challenge as Richmond-specific; the third does not.
 
 **Exposure does not predict decline.** Occupations scoring at or above 0.25 on the
 exposure measure were no more likely to lose employment than those below it — 50.0% versus
@@ -78,19 +82,23 @@ Requires Python 3.11+ with `pandas`, `numpy`, `scipy`, `matplotlib` and `openpyx
 Building PDFs additionally requires `pandoc` and `tectonic`.
 
 Two large inputs are not committed, because they are public, re-downloadable and run to
-hundreds of megabytes: the all-metro OEWS extracts and the QCEW county files. Fetch them
-first — [`docs/data-sources.md`](docs/data-sources.md) gives the exact URLs and the
-`User-Agent` requirement that BLS enforces on scripted requests.
+hundreds of megabytes: the full sixteen-vintage OEWS metro series that `build_panel.py`
+reads, and the QCEW county files. Fetch them first —
+[`docs/data-sources.md`](docs/data-sources.md) gives the exact URLs and the `User-Agent`
+requirement that BLS enforces on scripted requests. The May 2023 and May 2025 all-metro
+releases are committed, since `cross_metro.py` and `verify.py` both need them.
 
 Then run the pipeline in order:
 
 ```bash
+python3 scripts/build_base.py          # matched occupation base from the raw releases
 python3 scripts/rebase_2025.py         # 2025 base, national comparison, gap decomposition
 python3 scripts/national_benchmark.py  # office-support shortfall against the national trend
 python3 scripts/findings.py            # summary figures
 python3 scripts/build_panel.py         # sixteen OEWS vintages into one metropolitan panel
 python3 scripts/qcew_geography.py      # QCEW industry series on a fixed county set
 python3 scripts/robustness.py          # the adversarial tests behind Section 8
+python3 scripts/cross_metro.py         # Richmond's rank among metros, behind Section 3.2
 python3 scripts/figures.py
 
 python3 scripts/pathways.py            # thresholds, family ranking, destination screen
@@ -151,8 +159,10 @@ robustness section publishes the tests that went against the original hypothesis
 [`docs/robustness.md`](docs/robustness.md) documents the protocol so it can be run against
 other regions or other measures.
 
-Three specific tests would materially undermine the findings and none requires data beyond
-what is already public: a cross-metropolitan comparison placing Richmond's declines inside
-the normal distribution of metro-level change; employer confirmation that the work
-continues under different occupational titles; and evidence that a small number of
-employers relocated or consolidated specific operations.
+Of the three tests that would materially undermine the findings, the first has been run.
+The cross-metropolitan comparison in Section 3.2 confirms bookkeeping clerks and customer
+service representatives as extreme against the distribution of metro-level change, and
+withdraws receptionists. Two remain, and neither requires data beyond what is already
+public: employer confirmation that the work continues under different occupational
+titles, and evidence that a small number of employers relocated or consolidated specific
+operations.

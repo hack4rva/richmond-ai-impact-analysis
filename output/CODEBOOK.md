@@ -155,6 +155,24 @@ adjacency joined to the employment base. O\*NET terms apply — see
 | `decliners_vs_national.csv` | Richmond declines set against the national change for the same occupations |
 | `national_gap_decomposition.csv` | Decomposition of the Richmond–national exposure difference |
 
+## Cross-metropolitan comparison
+
+`cross_metro.csv` places Richmond in the distribution of metropolitan change for the
+three named occupations and for office and administrative support as a group. One row
+per occupation and comparison set, where the set is all metros, metros passing a
+relative-standard-error screen, or comparably sized metros.
+
+| Column | Type | Definition |
+|:---|:---|:---|
+| `occ_code`, `occupation` | str | SOC code and label |
+| `set` | str | Which comparison set the row describes |
+| `n` | int | Metropolitan areas in the set reporting the occupation in both vintages with 500+ jobs in 2023 |
+| `rva_pct` | float | Richmond's percentage employment change, May 2023 to May 2025 |
+| `median` | float | Median percentage change across the set |
+| `rank` | int | Richmond's position counting from the largest decline, so 1 is the steepest fall |
+| `percentile` | float | Share of metros that fell further than Richmond |
+| `p5`, `p10`, `p25` | float | Percentiles of the distribution, for judging whether Richmond's fall is inside ordinary variation |
+
 ## Text reports
 
 The `.txt` files are human-readable transcripts of each analysis step, written alongside

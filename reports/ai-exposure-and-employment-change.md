@@ -17,18 +17,23 @@ the accompanying [Technical Appendix](technical-appendix.md).
    Because exposure scores are national constants applied to both areas, this entire
    gap is occupational composition rather than any Richmond-specific intensity.
 
-2. **Three clerical occupations contracted sharply. Exposed work as a whole did not.**
-   Customer service representatives fell 26.5%, bookkeeping clerks 31.8% and
-   receptionists 27.4%, together shedding **7,570 jobs** while metropolitan employment
-   grew 2.0%. Each of the three declines is five to nine times the survey's own
-   sampling error, and each carries the occupation below where it stood a decade
-   earlier. Exposed occupations moved in both directions, however: thirteen fell across
-   both survey intervals and fifteen rose, so the **net change across exposed
-   occupations that moved consistently is −4,570 jobs**, against a gross decline of
-   10,800. Exposure does not predict whether an occupation declined — 19.7% of exposed
-   occupations fell in both intervals against 17.4% of everything else, a difference
-   well inside chance. Section 8 reports these tests in full, including the ones that
-   go against the finding.
+2. **Two clerical occupations contracted sharply by national standards. Exposed work
+   as a whole did not.** Customer service representatives fell 26.5%, bookkeeping
+   clerks 31.8% and receptionists 27.4%, together shedding **7,570 jobs** while
+   metropolitan employment grew 2.0%. Each decline is five to nine times the survey's
+   own sampling error, and each carries the occupation below where it stood a decade
+   earlier. Against the distribution of metropolitan areas, however, only two of the
+   three are unusual: bookkeeping clerks fell further than all but one of 290 metros
+   and customer service representatives further than all but 24 of 332, while
+   receptionists sit at the 14th percentile of 235 — a steep decline, but inside the
+   ordinary spread of metropolitan variation. Section 3.2 reports that test.
+   Exposed occupations also moved in both directions: thirteen fell across both survey
+   intervals and fifteen rose, so the **net change across exposed occupations that
+   moved consistently is −4,570 jobs**, against a gross decline of 10,800. Exposure
+   does not predict whether an occupation declined — 19.7% of exposed occupations fell
+   in both intervals against 17.4% of everything else, a difference well inside chance.
+   Section 8 reports these tests in full, including the ones that go against the
+   finding.
 
 3. **That contraction erased Richmond's over-concentration in exposed clerical
    occupations.** Twelve exposed occupations fell from above-national to at-or-below
@@ -290,14 +295,50 @@ occupations with at least 1,000 jobs in 2023, which removes the small bases wher
 sampling noise dominates, leaves 6,639 of that excess intact — the finding does not
 depend on the volatile small occupations.
 
-Two cautions attach to that figure. The national rate is a single point estimate with
+One caution attaches to that figure. The national rate is a single point estimate with
 no variance attached, so an excess measured against it establishes how far Richmond
 sits from the national average, not whether that distance is unusual. Occupational
 employment changes vary widely across metropolitan areas — for a single occupation the
 spread across metros routinely runs to tens of percentage points — so showing that
 Richmond is genuinely an outlier requires the distribution of comparable areas rather
-than the national mean alone. That test is not run in this report and is the single
-most valuable extension of it.
+than the national mean alone. That comparison follows.
+
+**Richmond against every metropolitan area.** Applying the same two-vintage change to
+all metropolitan areas reporting an occupation in both May 2023 and May 2025, and
+keeping cells with at least 500 jobs in 2023, places Richmond in a distribution rather
+than against a point. Rank counts from the largest decline, so rank 1 is the steepest
+fall in the country.
+
+| Occupation | Richmond | Median metro | Rank | Percentile |
+|:-----------------------------------|--------:|--------:|:------|-----:|
+| Bookkeeping & auditing clerks | −31.8% | −7.8% | 2 of 290 | 0.3 |
+| Customer service representatives | −26.5% | −11.0% | 25 of 332 | 7.2 |
+| Receptionists & information clerks | −27.4% | −9.6% | 34 of 235 | 14.0 |
+| Office & administrative support (group) | −11.1% | −4.5% | 30 of 360 | 8.1 |
+
+Restricting to metropolitan areas between 300,000 and 1,500,000 jobs, which brackets
+Richmond's 647,440, sharpens two of the four: bookkeeping clerks becomes the largest
+decline of 57 comparable metros, customer service representatives the third of 59, and
+office support the sixth of 59. Receptionists moves the other way, to the 17th
+percentile of 59. Dropping cells whose published relative standard error exceeds 15 in
+either vintage changes no rank by more than one position, so these positions are not
+artifacts of the noisiest estimates.
+
+**This confirms two of the three named declines and qualifies the third.** Bookkeeping
+clerks is an outlier on any reading: only one metropolitan area in the country lost a
+larger share, and none of comparable size did. Customer service representatives sits in
+the bottom decile nationally and the bottom few percent among peers. Receptionists does
+not clear the same bar. Its decline is steep — 27.4% against a 9.6% median — but the
+tenth percentile of that distribution is −30.3%, so roughly one metropolitan area in
+seven lost more. The occupation is volatile across metros, and Richmond's fall is inside
+the range that volatility produces. Section 8.9 records the consequence: receptionists
+should not be presented as evidence that something distinctive happened in Richmond,
+though it remains a real decline well outside sampling error.
+
+A further caution survives the test. That an occupation fell further here than almost
+anywhere else establishes that the cause is local or locally concentrated. It does not
+identify the cause, and nothing in a rank distinguishes a technology effect from a
+single employer closing a department.
 
 The group-level shortfall in Section 3.4 arrives at a similar 5,671 jobs by a different
 route, using employment shares rather than rates of change. The two are not independent
@@ -639,6 +680,12 @@ same cannot be said of every occupation in Section 3.1's table: the smaller entr
 on bases where a single anomalous panel moves the estimate, which is why the report's
 claims rest on the three above.
 
+Clearing sampling error is a weaker test than it sounds, and all three clear it. It
+establishes that employment in the occupation really did fall, not that the fall was
+unusual. Receptionists passes here at z = −5.2 and still sits inside ordinary
+metropolitan variation once Section 3.2 compares it against other metros. The two tests
+answer different questions and both are needed.
+
 ### 8.5 The sixteen-year baseline rules out post-pandemic normalization
 
 Normalization is the strongest competing explanation available, and it makes a testable
@@ -748,23 +795,27 @@ work should know which is which before being asked.
 **Defensible under challenge.** The wage separation in Section 5, which holds at every
 exposure cut point tested, from a 41% premium at 0.20 to 18% at 0.60. The three named
 declines in Section 3, each many times its own sampling error and each carrying the
-occupation below its position a decade earlier. The non-monotonic relationship between
-exposure and pay, where mean wage peaks in the middle of the exposure distribution
-rather than at the top. And the coverage and method statements in Section 1.
+occupation below its position a decade earlier. That two of those three — bookkeeping
+clerks and customer service representatives — are extreme against the distribution of
+metropolitan areas and not merely against the national average, which Section 3.2 now
+tests directly. The non-monotonic relationship between exposure and pay, where mean wage
+peaks in the middle of the exposure distribution rather than at the top. And the
+coverage and method statements in Section 1.
 
-**Exploratory, and to be labelled as such.** The Richmond-specific excess in Section 3.2,
-which is measured against a national point estimate rather than the distribution of
-comparable metropolitan areas. Employer-level attribution in Section 6, since no employer
-publishes occupational composition and the mapping is inference from industry staffing
-patterns. And the count of exposed workers, which is specific to one measure and one
-threshold rather than a population figure.
+**Exploratory, and to be labelled as such.** Employer-level attribution in Section 6,
+since no employer publishes occupational composition and the mapping is inference from
+industry staffing patterns. And the count of exposed workers, which is specific to one
+measure and one threshold rather than a population figure.
 
 **Not supportable from these data.** That exposure predicts which occupations decline;
 Section 8.3 tests this directly and rejects it. That the contraction is a general
-property of exposed work rather than a concentrated loss in three occupations. And any
-causal attribution of the declines to AI: this analysis establishes co-occurrence in
-three occupations, and the confounders in Section 9 are individually sufficient to
-explain a substantial part of the same pattern.
+property of exposed work rather than a concentrated loss in a few occupations. That
+Richmond's receptionist decline is distinctive: Section 3.2 places it at the 14th
+percentile of metropolitan areas, inside ordinary variation, and it should not be
+offered as evidence of a Richmond-specific effect. And any causal attribution of the
+declines to AI: this analysis establishes co-occurrence in three occupations, and the
+confounders in Section 9 are individually sufficient to explain a substantial part of
+the same pattern.
 
 Three terminology cautions follow. "Exposed" is not a synonym for "at risk," because
 exposure means tasks appear in model interactions and some of that is augmentation.
@@ -774,17 +825,21 @@ comparisons of exposure measures find they diverge substantially at the occupati
 
 ### 8.10 What would change the conclusion
 
-Three findings would materially undermine Section 3. First, a cross-metropolitan
-comparison placing Richmond's declines inside the normal distribution of metro-level
-change for these occupations — the test named in Section 3.2 and not yet run. Second,
-employer confirmation that the work continues under different occupational titles, which
-would convert the decline into reclassification, as already appears to be the case for
-secretaries. Third, evidence that a small number of large employers relocated or
-consolidated specific operations, which would make this a firm-level event rather than
-an economy-wide one.
+Three findings would materially undermine Section 3. The first has now been run and is
+reported in Section 3.2: a cross-metropolitan comparison placing Richmond's declines
+inside the normal distribution of metro-level change. It returned a split verdict.
+Bookkeeping clerks and customer service representatives survive it — both sit in the
+extreme tail nationally and among comparably sized metros. Receptionists does not, and
+that finding is withdrawn as evidence of anything Richmond-specific.
 
-The first of these is the highest priority for anyone extending this work, and none of
-the three requires access to data this analysis could not obtain.
+Two tests remain outstanding. Employer confirmation that the work continues under
+different occupational titles would convert a decline into reclassification, as already
+appears to be the case for secretaries. And evidence that a small number of large
+employers relocated or consolidated specific operations would make this a firm-level
+event rather than an economy-wide one. Neither requires access to data this analysis
+could not obtain, and the second is now the highest priority: having established that
+two occupations fell further here than almost anywhere else, the open question is
+whether that is a property of the region's economy or of a few payrolls inside it.
 
 Two further pieces of work would settle questions this report leaves open rather than
 overturn it. Rank-correlating these exposure scores against the other published
@@ -803,7 +858,9 @@ the data exists, but only the employers hold it.
    revision as well as with employment, and the metropolitan boundary itself changed
    between the 2023 and 2025 vintages, as Section 8.6 sets out. Section 3's findings
    rest on such comparisons. What makes the direction credible is that the three named
-   declines are five to nine times their own sampling error, and that they run counter
+   declines are five to nine times their own sampling error, that two of the three are
+   extreme against the distribution of metropolitan areas rather than merely against the
+   national average (Section 3.2), and that they run counter
    to metropolitan employment growth: a sampling artifact has no reason to run opposite
    to the metropolitan trend. Monotonicity across three vintages adds less than it
    appears to. Consecutive vintages share four of their six underlying survey panels,
