@@ -351,7 +351,42 @@ Occupations with at least 1,000 jobs in 2023, sorted by percentage change.
 | 25-2011 | Preschool Teachers, Except Special Education | 1,390 | 1,900 | 2,060 | +670 | +48.2 | 0.000 |
 | 43-6013 | Medical Secretaries and Administrative Assistants | 2,240 | 3,370 | 4,140 | +1,900 | +84.8 | 0.362 |
 
-## G. Decomposition of the Richmond–national exposure gap
+## G. Richmond against the distribution of metropolitan areas
+
+Section 3.2 of the main report ranks Richmond's declines against every
+metropolitan area reporting the same occupation in both the May 2023 and May
+2025 releases. A national rate is one point estimate with no variance attached,
+so it can only measure distance from the average; a rank says whether that
+distance is unusual. Rank counts from the largest decline, so rank 1 is the
+steepest fall in the set.
+
+A metropolitan cell needs 500 jobs in 2023 to enter a distribution. The screened
+rows additionally require a published relative standard error at or below 15 in
+both vintages, and the peer rows restrict to metropolitan areas between 300,000
+and 1,500,000 total jobs, which brackets Richmond's 647,440.
+
+| Occupation | Set | Metros | Richmond % | Median % | Rank | Pctile | p10 |
+|----------------------------------|-------------------|------:|----------:|--------:|---------|------:|------:|
+| Customer service representatives | all metros | 332 | -26.5 | -11.0 | 25 of 332 | 7.2 | -24.9 |
+| Customer service representatives | RSE <= 15 | 332 | -26.5 | -11.0 | 25 of 332 | 7.2 | -24.9 |
+| Customer service representatives | peer size, screened | 59 | -26.5 | -10.4 | 3 of 59 | 3.4 | -21.6 |
+| Bookkeeping & auditing clerks | all metros | 290 | -31.8 | -7.8 | 2 of 290 | 0.3 | -20.8 |
+| Bookkeeping & auditing clerks | RSE <= 15 | 285 | -31.8 | -7.8 | 2 of 285 | 0.4 | -20.8 |
+| Bookkeeping & auditing clerks | peer size, screened | 57 | -31.8 | -8.9 | 1 of 57 | 0.0 | -21.2 |
+| Receptionists & information clerks | all metros | 235 | -27.4 | -9.6 | 34 of 235 | 14.0 | -30.3 |
+| Receptionists & information clerks | RSE <= 15 | 232 | -27.4 | -9.6 | 33 of 232 | 13.8 | -30.3 |
+| Receptionists & information clerks | peer size, screened | 59 | -27.4 | -12.5 | 11 of 59 | 16.9 | -31.4 |
+| Office & administrative support | all metros | 360 | -11.1 | -4.5 | 30 of 360 | 8.1 | -10.4 |
+| Office & administrative support | RSE <= 15 | 360 | -11.1 | -4.5 | 30 of 360 | 8.1 | -10.4 |
+| Office & administrative support | peer size, screened | 59 | -11.1 | -4.8 | 6 of 59 | 8.5 | -10.6 |
+
+The screen moves no rank by more than one position, so these placements are not
+artifacts of the noisiest estimates. Two of the three named declines sit in the
+extreme tail on every set tested. Receptionists does not: its tenth percentile
+is below Richmond's own change, meaning roughly one metropolitan area in seven
+lost a larger share. Section 8.9 records that finding as withdrawn.
+
+## H. Decomposition of the Richmond–national exposure gap
 
 Contribution is the exposure score times the difference between Richmond and
 national employment shares, in units of 1e-4 exposure points. Positive values
@@ -400,7 +435,7 @@ widen Richmond's gap above the nation; negative values narrow it.
 | 41-4011 | Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products | 1,010 | 0.17 | 0.21 | 0.271 | -0.98 |
 | 41-3041 | Travel Agents | 100 | 0.02 | 0.04 | 0.405 | -0.95 |
 
-## H. Zero-exposure occupations with scale
+## I. Zero-exposure occupations with scale
 
 Of the 756 occupations in the exposure dataset, 411 — 54.4% — score exactly zero. Within the Richmond matched set, 248 occupations covering 225,650 jobs (38.6% of analyzed employment) carry a zero score.
 
@@ -438,7 +473,7 @@ from this group and inherit the caveat.
 | 37-2012 | Maids and Housekeeping Cleaners | 3,280 | 0.90 | 33,850 |
 | 35-3023 | Fast Food and Counter Workers | 17,100 | 1.04 | 31,080 |
 
-## I. Distribution of exposure across Richmond employment
+## J. Distribution of exposure across Richmond employment
 
 | Exposure band | Occs | Employment | % of employment | % of exposure | Mean wage |
 |-------------|------:|----------:|---------------:|-------------:|---------:|
@@ -450,18 +485,21 @@ from this group and inherit the caveat.
 | 0.40–0.60 | 22 | 39,620 | 6.8 | 22.5 | 70,731 |
 | 0.60+ | 6 | 22,120 | 3.8 | 18.7 | 65,346 |
 
-## J. Reproduction
+## K. Reproduction
 
 ```
 python3 scripts/rebase_2025.py        # 2025 base, national gap
 python3 scripts/national_benchmark.py # office-support shortfall
 python3 scripts/findings.py           # figures for both findings
+python3 scripts/cross_metro.py        # section G rank distributions
 python3 scripts/build_appendix.py     # regenerate this appendix
 ```
 
 Requires `pandas` and `openpyxl`. The OEWS archives listed in section A must be
-present under `data/`.
+present under `data/`, including the May 2023 and May 2025 all-metro releases
+that section G reads.
 
 Complete occupation-level output is in `output/richmond_exposure_2025.csv`
-(523 rows), `output/richmond_three_point.csv` (487 rows), and
-`output/national_gap_decomposition.csv` (523 rows).
+(523 rows), `output/richmond_three_point.csv` (487 rows),
+`output/national_gap_decomposition.csv` (523 rows), and
+`output/cross_metro.csv` (12 rows).

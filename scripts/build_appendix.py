@@ -239,8 +239,39 @@ def main() -> int:
     ]))
     w()
 
-    # ---- G. Gap decomposition ------------------------------------------------
-    w("## G. Decomposition of the Richmond–national exposure gap")
+    # ---- G. Cross-metropolitan placement -------------------------------------
+    w("## G. Richmond against the distribution of metropolitan areas")
+    w()
+    w("Section 3.2 of the main report ranks Richmond's declines against every")
+    w("metropolitan area reporting the same occupation in both the May 2023 and May")
+    w("2025 releases. A national rate is one point estimate with no variance attached,")
+    w("so it can only measure distance from the average; a rank says whether that")
+    w("distance is unusual. Rank counts from the largest decline, so rank 1 is the")
+    w("steepest fall in the set.")
+    w()
+    w("A metropolitan cell needs 500 jobs in 2023 to enter a distribution. The screened")
+    w("rows additionally require a published relative standard error at or below 15 in")
+    w("both vintages, and the peer rows restrict to metropolitan areas between 300,000")
+    w("and 1,500,000 total jobs, which brackets Richmond's 647,440.")
+    w()
+    cm = pd.read_csv(OUT / "cross_metro.csv")
+    cm["rank_of"] = cm.apply(lambda r: f"{r['rank']:.0f} of {r['n']:.0f}", axis=1)
+    L.extend(table(cm, [
+        ("Occupation", "occupation", "s"), ("Set", "set", "s"),
+        ("Metros", "n", ",.0f"), ("Richmond %", "rva_pct", "+.1f"),
+        ("Median %", "median", "+.1f"), ("Rank", "rank_of", "s"),
+        ("Pctile", "percentile", ".1f"), ("p10", "p10", "+.1f"),
+    ]))
+    w()
+    w("The screen moves no rank by more than one position, so these placements are not")
+    w("artifacts of the noisiest estimates. Two of the three named declines sit in the")
+    w("extreme tail on every set tested. Receptionists does not: its tenth percentile")
+    w("is below Richmond's own change, meaning roughly one metropolitan area in seven")
+    w("lost a larger share. Section 8.9 records that finding as withdrawn.")
+    w()
+
+    # ---- K. Gap decomposition ------------------------------------------------
+    w("## H. Decomposition of the Richmond–national exposure gap")
     w()
     w("Contribution is the exposure score times the difference between Richmond and")
     w("national employment shares, in units of 1e-4 exposure points. Positive values")
@@ -258,8 +289,8 @@ def main() -> int:
     ]))
     w()
 
-    # ---- H. Zero exposure ----------------------------------------------------
-    w("## H. Zero-exposure occupations with scale")
+    # ---- K. Zero exposure ----------------------------------------------------
+    w("## I. Zero-exposure occupations with scale")
     w()
     zero = cur[cur.observed_exposure == 0]
     w(f"Of the {len(ex)} occupations in the exposure dataset, "
@@ -281,8 +312,8 @@ def main() -> int:
     ]))
     w()
 
-    # ---- I. Distribution -----------------------------------------------------
-    w("## I. Distribution of exposure across Richmond employment")
+    # ---- K. Distribution -----------------------------------------------------
+    w("## J. Distribution of exposure across Richmond employment")
     w()
     bins = [-0.001, 0.0, 0.05, 0.10, 0.25, 0.40, 0.60, 1.01]
     labels = ["exactly 0", "0–0.05", "0.05–0.10", "0.10–0.25",
@@ -310,23 +341,26 @@ def main() -> int:
     ]))
     w()
 
-    # ---- J. Reproduction -----------------------------------------------------
-    w("## J. Reproduction")
+    # ---- K. Reproduction -----------------------------------------------------
+    w("## K. Reproduction")
     w()
     w("```")
     # Comments kept short: verbatim lines cannot wrap and overran the text block.
     w("python3 scripts/rebase_2025.py        # 2025 base, national gap")
     w("python3 scripts/national_benchmark.py # office-support shortfall")
     w("python3 scripts/findings.py           # figures for both findings")
+    w("python3 scripts/cross_metro.py        # section G rank distributions")
     w("python3 scripts/build_appendix.py     # regenerate this appendix")
     w("```")
     w()
     w("Requires `pandas` and `openpyxl`. The OEWS archives listed in section A must be")
-    w("present under `data/`.")
+    w("present under `data/`, including the May 2023 and May 2025 all-metro releases")
+    w("that section G reads.")
     w()
     w("Complete occupation-level output is in `output/richmond_exposure_2025.csv`")
-    w(f"({len(cur)} rows), `output/richmond_three_point.csv` ({len(tp)} rows), and")
-    w(f"`output/national_gap_decomposition.csv` ({len(gap)} rows).")
+    w(f"({len(cur)} rows), `output/richmond_three_point.csv` ({len(tp)} rows),")
+    w(f"`output/national_gap_decomposition.csv` ({len(gap)} rows), and")
+    w(f"`output/cross_metro.csv` ({len(cm)} rows).")
 
     (ROOT / "reports" / "technical-appendix.md").write_text("\n".join(L) + "\n")
     print(f"wrote appendix: {len(L)} lines")
