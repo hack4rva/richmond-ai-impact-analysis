@@ -76,9 +76,14 @@ def verify_robustness() -> None:
     exp = tri[tri.observed_exposure >= 0.25]
     check("8.2 exposed net of both sides",
           exp[exp.dn].delta.sum() + exp[exp.up].delta.sum(), -4_570)
-    check("8.2 net excluding secretaries",
+    # Both halves of the secretarial recode leave together. Dropping 43-6014 from the
+    # falling side while keeping 43-6013 on the rising side counts one coding change
+    # twice and understates the net; that error produced the -3,280 in earlier drafts.
+    check("8.2 net excluding both recode halves",
           exp[exp.dn & (exp.occ_code != "43-6014")].delta.sum()
-          + exp[exp.up].delta.sum(), -3_280)
+          + exp[exp.up & (exp.occ_code != "43-6013")].delta.sum(), -5_180)
+    check("8.2 rising side excluding recode",
+          exp[exp.up & (exp.occ_code != "43-6013")].delta.sum(), 4_330)
 
     # 8.3 base rates. The report leans on these being insignificant, so the p-values
     # are pinned as tightly as the point estimates.

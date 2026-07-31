@@ -25,8 +25,11 @@ exposed >= 0.25          66          13   -10,800          15    +6,230    -4,57
 all others              413          72   -10,910          88   +21,810   +10,900
 
 Net across exposed occupations that moved consistently: -4,570 jobs
+
 Section 3.1 reports the falling side as 12 occupations and 9,510 jobs, holding
-out secretaries; on the same basis the net is -3,280 jobs.
+out general secretaries as a recode. Medical secretaries (+1,900) are the other half of
+that recode and leave the rising side with them. On that basis the net is -5,180 jobs,
+against +4,330 from the 14 occupations that rose on their own.
 
 ## 3. Base rates: is the exposed group more likely to decline?
 

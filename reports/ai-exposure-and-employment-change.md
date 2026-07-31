@@ -595,8 +595,17 @@ in one direction than the other. Run in reverse:
 | All others | 413 | 72 | −10,910 | 88 | +21,810 | +10,900 |
 
 Fifteen exposed occupations rose consistently across the same period in which thirteen
-fell. Section 3.1's headline of 9,510 jobs holds secretaries out of the falling side;
-on that same basis the net is −3,280.
+fell.
+
+The net figure has to treat the secretarial recode consistently. Section 3.1 holds
+general secretaries (−1,290) out of the falling side, on the reading that the work moved
+into medical-secretary titles rather than disappearing. Medical secretaries (+1,900) is
+the largest single entry on the rising side and is the other half of that same recode.
+Holding out the fall while keeping the rise counts one coding change twice, in opposite
+directions, and flatters the net by 1,900 jobs. Removing both, the falling side is
+9,510 jobs across twelve occupations, the rising side 4,330 across fourteen, and **the
+net is −5,180** — larger than the −4,570 that keeps both in, not smaller. Earlier drafts
+of this report published −3,280 here, which stripped the fall and banked the rise.
 
 ### 8.3 Base rates: exposure does not change the odds of decline
 

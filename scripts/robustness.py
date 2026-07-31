@@ -26,6 +26,13 @@ EXPOSED = 0.25
 # whether the aggregate is anything more than these.
 HEADLINE = ["43-4051", "43-3031", "43-4171"]
 
+# The secretarial recode: general secretaries fall, medical secretaries rise, and
+# Section 3.1 reads the pair as work moving between titles rather than disappearing.
+# Both sides have to leave together. Holding out the fall while banking the rise as
+# an offsetting gain counts the same recode twice, in opposite directions.
+RECODE_DOWN = "43-6014"
+RECODE_UP = "43-6013"
+
 
 def load() -> pd.DataFrame:
     """The Section 3.1 universe, joined to the published relative standard errors.
@@ -131,11 +138,20 @@ def main() -> int:
           f"{dn.delta.sum() + up.delta.sum():>+10,.0f}")
     w()
     exp = tri[tri.observed_exposure >= EXPOSED]
+    dn_all, up_all = exp[exp.mono_dn], exp[exp.mono_up]
     w(f"Net across exposed occupations that moved consistently: "
-      f"{exp[exp.mono_dn].delta.sum() + exp[exp.mono_up].delta.sum():+,.0f} jobs")
-    w("Section 3.1 reports the falling side as 12 occupations and 9,510 jobs, holding")
-    w("out secretaries; on the same basis the net is "
-      f"{exp[exp.mono_dn & (exp.occ_code != '43-6014')].delta.sum() + exp[exp.mono_up].delta.sum():+,.0f} jobs.")
+      f"{dn_all.delta.sum() + up_all.delta.sum():+,.0f} jobs")
+    w()
+    dn_net = dn_all[dn_all.occ_code != RECODE_DOWN]
+    up_net = up_all[up_all.occ_code != RECODE_UP]
+    w(f"Section 3.1 reports the falling side as {len(dn_net)} occupations and "
+      f"{-dn_net.delta.sum():,.0f} jobs, holding")
+    w(f"out general secretaries as a recode. Medical secretaries "
+      f"({up_all[up_all.occ_code == RECODE_UP].delta.sum():+,.0f}) are the other half of")
+    w("that recode and leave the rising side with them. On that basis the net is "
+      f"{dn_net.delta.sum() + up_net.delta.sum():+,.0f} jobs,")
+    w(f"against {up_net.delta.sum():+,.0f} from the {len(up_net)} occupations that rose "
+      f"on their own.")
     w()
 
     # ---- 3. Base rates -------------------------------------------------------
