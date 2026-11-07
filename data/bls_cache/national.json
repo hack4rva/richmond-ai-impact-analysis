@@ -1,0 +1,10 @@
+{"status":"REQUEST_SUCCEEDED","responseTime":109,"message":["Series does not exist for Series OEUN000000000000130000001","Series does not exist for Series OEUN000000000000150000001","Series does not exist for Series OEUN000000000000290000001","Series does not exist for Series OEUN000000000000410000001","Series does not exist for Series OEUN000000000000430000001","Series does not exist for Series OEUN000000000000434051001"],"Results":{
+"series":
+[{"seriesID":"OEUN000000000000000000001","data":[{"year":"2025","period":"A01","periodName":"Annual","latest":"true","value":"155495730","footnotes":[{}]}]},
+{"seriesID":"OEUN000000000000430000001","data":[]},
+{"seriesID":"OEUN000000000000150000001","data":[]},
+{"seriesID":"OEUN000000000000130000001","data":[]},
+{"seriesID":"OEUN000000000000410000001","data":[]},
+{"seriesID":"OEUN000000000000434051001","data":[]},
+{"seriesID":"OEUN000000000000290000001","data":[]}]
+}}

@@ -1,0 +1,58 @@
+{
+ "status": "REQUEST_SUCCEEDED",
+ "_provenance": "api.bls.gov/publicAPI/v2 OEWS May 2025, retrieved 2026-07-26; cached because the unregistered-key daily quota is 25 requests.",
+ "Results": {
+  "series": [
+   {
+    "seriesID": "OEUN000000000000000000001",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "value": "155495730"
+     }
+    ]
+   },
+   {
+    "seriesID": "OEUN000000000000013000001",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "value": "10537240"
+     }
+    ]
+   },
+   {
+    "seriesID": "OEUN000000000000015000001",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "value": "5260110"
+     }
+    ]
+   },
+   {
+    "seriesID": "OEUN000000000000041000001",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "value": "13424300"
+     }
+    ]
+   },
+   {
+    "seriesID": "OEUN000000000000043000001",
+    "data": [
+     {
+      "year": "2025",
+      "period": "A01",
+      "value": "17753430"
+     }
+    ]
+   }
+  ]
+ }
+}
