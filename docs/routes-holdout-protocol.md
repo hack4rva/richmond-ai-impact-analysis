@@ -37,3 +37,17 @@ A pair in a covered source with no observed moves has lift 0.
 
 A pass shows that people do make these moves. It does not show that they were displaced,
 that they were in Richmond, or that they earned more.
+
+## Result log
+
+| Run | Route list | T1 | T2 | T3 | T4 | T5 | Source |
+|:---|:---|:---|:---|:---|:---|:---|:---|
+| 1, 2026-12-30 | commit 5bdb3ae | PASS | PASS | PASS | PASS | PASS | [BGT Occupational Mobility Data](https://github.com/gschubert/occ-mobility-data), Schubert, Stansbury and Taska; US resumes, 2002 to 2016; covers 33 of 33 sources |
+
+Notes from the checking agent. The data uses SOC 2010, so routes were mapped with a
+third-party SOC 2010 to 2018 crosswalk that was not checked against the BLS original.
+Where a 2018 code maps to several 2010 codes they were pooled, so some computing, health
+records and financial risk sources are measured on broader groups. "Moves" include holding
+two jobs at once. The dataset has no formal licence file: its readme allows use with
+attribution. It is not copied into this repository. Six other readings of the open choices
+gave the same results.
