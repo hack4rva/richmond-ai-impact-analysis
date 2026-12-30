@@ -138,7 +138,7 @@ def main() -> int:
 
     needs = "<ol>" + "".join(f"<li><b>{tidy(a)}.</b> {tidy(b)}</li>" for a, b in st["needs"]) + "</ol>"
     files = "".join(f'<li><a href="{x}">{y}</a></li>' for x, y in (
-        ("routes.csv", "All routes as a spreadsheet file"), ("branch-patch.txt", "The whole branch as a patch file")))
+        ("routes.csv", "All routes as a spreadsheet file"),))
     needs += f"<p>Files</p><ul>{files}</ul>"
     limits = ("<ul><li>The data counts jobs, not people. No one has yet been followed along a route.</li>"
               "<li>It does not show that AI caused any decline. Exposed does not mean at risk.</li>"

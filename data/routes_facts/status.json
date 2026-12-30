@@ -13,8 +13,8 @@
  "facts_pending": false,
  "needs": [
   [
-   "Let Claude push to the repository",
-   "GitHub refused the push of claude/big-bet-2-routes: the Claude GitHub App has no access to hack4rva/richmond-ai-impact-analysis. An organization admin can install it. Until then the branch exists only in this session and in the patch file below, which applies with git am."
+   "Review the branch",
+   "The work is on GitHub in the branch claude/big-bet-2-routes. It is not merged and there is no pull request."
   ],
   [
    "Check every opening and price before using it",
