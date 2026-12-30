@@ -3,6 +3,16 @@
 Companion to *Transition Capacity in the Richmond Metropolitan Area*. Built by
 `scripts/build_routes_page.py`. The figures are recomputed by `scripts/verify.py`.
 
+## Context
+
+A year-end review in The Wall Street Journal (Justin Lahart, "AI's Impact on Jobs Is Becoming
+Clearer," 28 December 2026) reports that AI has so far brought a hiring freeze for junior workers
+and no mass layoffs, that exposed jobs are often unaffected, that employers lean more on
+referrals and experience, and that the clearest job growth is in data-center construction. Those
+are the Journal's findings and were not checked here. Richmond's federal counts show something
+sharper: customer service representatives fell 26.5% against 9.2% nationally, bookkeeping clerks 31.8% against 8.5% nationally and
+receptionists 27.4% against 9.3% nationally between May 2023 and May 2025. None of the 105 routes tested leads into a construction trade, so this report says nothing about data-center work.
+
 ## Findings
 
 - 105 routes were tested out of the 33 declining exposed occupations. 39 pass both

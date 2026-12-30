@@ -17,7 +17,7 @@ OUT = ROOT / "output"
 FACTS = ROOT / "data" / "routes_facts"
 
 
-def write_report(n: dict, st: dict, f) -> None:
+def write_report(n: dict, st: dict, f, ctx: dict) -> None:
     r = pd.read_csv(OUT / "routes.csv").merge(pd.read_csv(OUT / "route_openings.csv"), on=["src", "dst"])
     u = r[r.usable].sort_values(["src_lost", "gain_entry"], ascending=False)
     rows = "\n".join(
@@ -28,6 +28,16 @@ def write_report(n: dict, st: dict, f) -> None:
 
 Companion to *Transition Capacity in the Richmond Metropolitan Area*. Built by
 `scripts/build_routes_page.py`. The figures are recomputed by `scripts/verify.py`.
+
+## Context
+
+A year-end review in The Wall Street Journal (Justin Lahart, "AI's Impact on Jobs Is Becoming
+Clearer," 28 December 2026) reports that AI has so far brought a hiring freeze for junior workers
+and no mass layoffs, that exposed jobs are often unaffected, that employers lean more on
+referrals and experience, and that the clearest job growth is in data-center construction. Those
+are the Journal's findings and were not checked here. Richmond's federal counts show something
+sharper: customer service representatives fell {ctx['cs']}, bookkeeping clerks {ctx['bk']} and
+receptionists {ctx['rc']} between May 2023 and May 2025. {ctx['trades']}
 
 ## Findings
 
@@ -119,6 +129,79 @@ def main() -> int:
         f"open to everyone, in the jobs their usable routes lead to. "
         f"{f('clerical_openings_catch_all')} of those are in one catch-all group, other business operations specialists.</p>")
 
+    dv = pd.read_csv(OUT / "decliners_vs_national.csv").set_index("occ_code")
+    cs, bk, rc = (dv.loc[k] for k in ("43-4051", "43-3031", "43-4171"))
+
+    def fell(x):
+        return f"{-x.rva_pct:.1f}% against {-x.us_pct:.1f}% nationally"
+
+    fam = r.dst.astype(str).str[:2]
+    n47, rep = int((fam == "47").sum()), r[fam == "49"]
+    rep_ok = int(rep.passes_both.sum())
+    blocks = json.loads((FACTS / "experience_blocks.json").read_text())
+    WORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
+    n_blocks = WORDS.get(len(blocks), str(len(blocks)))
+
+    def point(title, national, here):
+        return (f'<div class="pt"><h3>{title}</h3><div><p class="eye">Reported nationally</p><p>{national}</p></div>'
+                f'<div><p class="eye">In Richmond, on this page</p><p>{here}</p></div></div>')
+
+    standfirst = (f"<p class=\"lede\">A route finder for Richmond workers in {f('sources')} shrinking, AI-exposed occupations. "
+                  "It shows which nearby jobs are growing, what they pay on the first day, and how to get in.</p>")
+    baseline = (
+        "<p>A year-end review in The Wall Street Journal gathers what researchers learned in 2026 about AI and work. "
+        "Four of its points bear on Richmond. Each is set beside what this study can and cannot say about it. "
+        "The national figures are the Journal's and its sources'. This study has not checked them.</p>"
+        + point("A job can be exposed to AI and still be safe",
+                "Economists at MIT and Microsoft Research studied tech companies after they adopted AI tools. "
+                "Hiring of junior programmers fell sharply. Hiring of senior programmers held. Junior jobs with less "
+                "programming in them were unaffected, though standard measures rate those jobs as highly exposed. "
+                "What matters is which part of a job AI does.",
+                f"This study also starts from an exposure score. It then keeps only the {f('sources')} exposed occupations "
+                "whose job counts fell in the federal survey between May 2023 and May 2025. It reports those losses "
+                "and makes no claim that AI caused them.")
+        + point("The loss shows up as hiring that stops",
+                "The Journal's summary is that AI has not led to mass layoffs. It has led to a quiet hiring freeze, "
+                "and junior workers have borne it.",
+                "The federal survey counts filled jobs, so it cannot tell a layoff from a vacancy nobody filled. "
+                f"Both look the same here: customer service representatives went from {cs.emp_23:,.0f} to {cs.emp_25:,.0f}. "
+                "A freeze also matters at the far end of a route, because a career changer enters as a beginner. "
+                "That is why each route is tested at starting pay. The federal files do not show whether the growing "
+                "jobs are hiring beginners.")
+        + point("Employers trust applications less",
+                "MIT researchers find that résumés and cover letters polished with AI tell employers less than "
+                "applications used to. Employers are turning to slower signals such as referrals and previous experience.",
+                f"A worker changing fields has neither in the new field. {n_blocks} routes that passed both tests were set aside "
+                "because the job ads found asked for five or more years of other experience. A route on paper still needs "
+                "an employer or a workforce agency willing to vouch for the person, which is what the requests "
+                "<a href=\"#need\">further down</a> are for.")
+        + point("The clearest job growth is in building data centers",
+                "Construction added 100,000 jobs nationally in 2026 through November. Nonresidential builders and "
+                "contractors added 111,000 while housing work shrank. Spending on data-center construction in the first "
+                "ten months was 53% above the year before. The Journal says the pace could be hard to sustain in 2027, "
+                "citing debt, interest rates and public wariness of AI.",
+                (f"None of the {f('routes')} routes tested here leads into a construction trade. " if n47 == 0 else
+                 f"{n47} of the {f('routes')} routes tested here lead into a construction trade. ")
+                + f"{WORDS.get(len(rep), str(len(rep)))} lead to installation and repair jobs, and "
+                + ("none of them passes" if rep_ok == 0 else f"{rep_ok} of them pass") + " both tests. "
+                "This page therefore cannot say whether data-center work is a way out for a displaced office worker "
+                "in Richmond. That question is open.")
+        + "<div class=\"why\"><h3>Why this research matters</h3>"
+        "<p>A national review describes the pattern. A worker in Richmond needs the local, specific version: "
+        "which jobs near mine are growing, whether they pay more on the first day, how long the training takes "
+        "and whether anyone is hiring.</p>"
+        f"<p>The need is sharper here than the national account suggests. Between May 2023 and May 2025 Richmond lost "
+        f"{f('clerical_lost')} jobs in three clerical occupations, each shrinking far faster than the same occupation "
+        f"nationally. Customer service representatives fell {fell(cs)}, bookkeeping clerks {fell(bk)}, and "
+        f"receptionists {fell(rc)}. Across all {f('sources')} shrinking, AI-exposed occupations the loss was "
+        f"{f('jobs_lost')} jobs.</p>"
+        "<p>This page takes each plausible next job for those workers and tests it against the federal wage files. "
+        "Most do not survive. The ones that do are listed below, with what it takes to get in.</p></div>"
+        "<p class=\"note\">National picture: Justin Lahart, "
+        "<a href=\"https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a\">AI’s Impact on Jobs Is Becoming Clearer</a>, "
+        "The Wall Street Journal, 28 December 2026, in print as What We’ve Learned About How AI Is Remaking Jobs; read in the print edition. "
+        "Richmond figures: this study, from the federal Occupational Employment and Wage Statistics for May 2023 and May 2025.</p>")
+
     checks = ['<table class="stack"><thead><tr><th>Check</th><th>Result</th><th>What it rests on</th></tr></thead><tbody>']
     h = st["holdout"]
     checks.append(f"<tr><td>Routes agree with real job moves</td><td><b>{tidy(h['verdict'])}</b></td><td>{tidy(h['text'])}</td></tr>")
@@ -146,6 +229,7 @@ def main() -> int:
               "<li>It does not show that AI caused any decline. Exposed does not mean at risk.</li>"
               "<li>The $20 million wage target is not met or counted here. Only a workforce agency's records can show it.</li>"
               "<li>New jobs are open to everyone, not held for displaced workers.</li>"
+              "<li>The national picture at the top is one newspaper's review of other people's research. It was not checked here.</li>"
               "<li>Job ads, prices and course lengths were checked against their source pages on 30 December 2026. Most ads first listed had closed, and closed ones are not shown. Ads close fast, so check again before advising anyone.</li></ul>")
     method = ("<p>Every destination must have grown from May 2023 to May 2025 and pay at least the old job's average. Then two tests apply. "
               "Growth: the gain must exceed the survey's own sampling error at 95% confidence, one-sided. "
@@ -156,10 +240,12 @@ def main() -> int:
               "Three routes were taken out by judgement because the job ads found ask for five or more years of other experience. "
               "Yearly openings are estimated: Richmond jobs times the national share of jobs that open each year, "
               "from federal projections for 2025 to 2035.</p>")
-    write_report(n, st, f)
+    write_report(n, st, f, {"cs": fell(cs), "bk": fell(bk), "rc": fell(rc), "trades": (
+        f"None of the {f('routes')} routes tested leads into a construction trade, so this report says nothing about data-center work."
+        if n47 == 0 else f"{n47} of the {f('routes')} routes tested lead into a construction trade.")})
     html = (ROOT / "scripts" / "routes_page_template.html").read_text()
     fill = {"headline": f"{f('routes_usable')} usable routes for {f('sources_usable')} of {f('sources')} shrinking jobs, and none yet for bookkeepers",
-            "intro": intro, "checks": "".join(checks), "needs": needs, "limits": limits, "method": method,
+            "standfirst": standfirst, "baseline": baseline, "intro": intro, "checks": "".join(checks), "needs": needs, "limits": limits, "method": method,
             "data": json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}
     for k, v in fill.items():
         html = html.replace("{{" + k + "}}", v, 1)

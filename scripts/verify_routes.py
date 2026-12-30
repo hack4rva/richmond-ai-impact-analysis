@@ -129,3 +129,10 @@ def verify_routes(check) -> None:
         for k in ("routes_pass", "routes_usable", "claims_gain_entry", "claims_gain_mean",
                   "clerical_openings_est"):
             check(f"routes page: {k} in text", f"{n[k]:,.0f}" in html, True)
+        dv = pd.read_csv(OUT / "decliners_vs_national.csv").set_index("occ_code")
+        for k in ("43-4051", "43-3031", "43-4171"):
+            check(f"routes page: {k} decline against national in text",
+                  f"{-dv.rva_pct[k]:.1f}% against {-dv.us_pct[k]:.1f}% nationally" in html, True)
+        check("routes page: construction routes statement",
+              "None of the 105 routes tested here leads into a construction trade" in html,
+              int((r.dst.astype(str).str[:2] == "47").sum()) == 0)

@@ -33,15 +33,23 @@ ul{margin:0;padding-left:18px}li{margin:4px 0}
 .stack{width:100%;border-collapse:collapse}.stack td,.stack th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
 details{margin-top:10px}summary{cursor:pointer;min-height:32px}
 .need li{margin:0 0 14px}
-@media(max-width:760px){.route{grid-template-columns:minmax(0,1fr)}}
+.pt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 40px;border-top:2px solid var(--ink);padding:18px 0 14px}
+.pt h3{grid-column:1/-1;margin-bottom:4px}.pt p{margin:0}
+.eye{font-size:13px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--soft);margin:0 0 4px!important}
+.why{border-top:2px solid var(--red);padding-top:18px;margin-top:8px}.why h3{margin-bottom:10px}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+.lede{font-size:18px}
+@media(max-width:760px){.route,.pt{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.bar,dl{grid-template-columns:7.5em minmax(0,1fr)}.stack thead{display:none}.stack tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}}
 </style></head><body>
-<header class="wrap top"><h1>{{headline}}</h1>{{intro}}</header>
+<header class="wrap top"><h1>{{headline}}</h1>{{standfirst}}</header>
+<section class="rule"><div class="wrap"><h2>Where things stand, December 2026</h2>{{baseline}}</div></section>
+<section class="rule"><div class="wrap"><h2>What this study found</h2>{{intro}}</div></section>
 <section class="finder"><div class="wrap"><label for="src">Shrinking job in the Richmond metro</label><select id="src"></select>
 <label class="chk"><input type="checkbox" id="only"> Show only routes that pass both tests and need two years of training or less</label><p id="sum" aria-live="polite"></p></div></section>
 <main><section class="wrap" id="list" aria-label="Routes"></section>
 <section class="rule"><div class="wrap"><h2>What the checks say</h2>{{checks}}</div></section>
-<section class="rule"><div class="wrap two"><div class="need"><h2>What we need from you</h2>{{needs}}</div><div><h2>What this does not show</h2>{{limits}}</div></div></section>
+<section class="rule"><div class="wrap two"><div><h2>What this does not show</h2>{{limits}}</div><div class="need" id="need"><h2>What we need from you</h2>{{needs}}</div></div></section>
 <section class="rule"><div class="wrap"><h2>How a route is tested</h2>{{method}}</div></section></main>
 <script type="application/json" id="data">{{data}}</script>
 <script>{
