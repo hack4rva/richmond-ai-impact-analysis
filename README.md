@@ -18,6 +18,7 @@ is transcribed by hand.
 | [AI Exposure and Employment Change](reports/ai-exposure-and-employment-change.pdf) | The main analysis: exposure distribution, employment change, wage structure, and a robustness battery |
 | [Technical Appendix](reports/technical-appendix.md) | Full occupation-level tables, generated directly from the data |
 | [Transition Capacity](reports/transition-capacity.pdf) | Whether declining occupations have adjacent, durable, better-paid destinations in this labor market |
+| [Tested Routes](reports/tested-routes.md) | Which routes out of the declining occupations hold up on growth, starting pay and training time |
 
 ## What the analysis finds
 
@@ -109,6 +110,11 @@ python3 scripts/cluster.py
 python3 scripts/instruments.py
 python3 scripts/thresholds.py
 python3 scripts/figures_pathways.py
+
+python3 scripts/routes.py              # candidate routes and the growth and starting-pay tests
+python3 scripts/route_facts.py         # adds training, cost and openings evidence
+python3 scripts/retitle_test.py        # open test: same work under other titles
+python3 scripts/build_routes_page.py   # route finder page and tested-routes report
 
 python3 scripts/verify.py              # must pass before anything is published
 python3 scripts/build_appendix.py

@@ -1,0 +1,151 @@
+{
+  "verdict": "undecided: receptionist work may well have moved into medical-secretary codes, but growth in close neighbours could cover at most about a third of the three losses together, and no employer was found saying it retitled this work.",
+  "confidence": "moderate that relabelling in the closest codes does not explain most of the customer service or bookkeeping loss; low on how much was relabelled",
+  "by_occupation": {
+    "43-4051 customer service": "not shown. Close neighbours gained 910 against 3,950 lost (23%). The wide list reaches 93%, and over half of that is medical secretaries. One close code, telemarketers, is missing for 2025.",
+    "43-3031 bookkeeping": "mostly not supported. Close neighbours gained 680 against 2,280 lost (30%, or 63% at the upper margin). The wide list adds 10 jobs.",
+    "43-4171 receptionists": "plausible, unconfirmed. Medical secretaries gained 1,900 against 1,340 lost. Across 356 metros the two codes move in opposite directions (rho -0.52)."
+  },
+  "data": "output/retitle_test.txt and output/retitle_test.csv, from scripts/retitle_test.py",
+  "limits": [
+    "The data figures are ceilings. They treat every added job in a neighbouring code as relabelled work.",
+    "The code list was fixed before its changes were computed, but some of those changes had already been seen in output/findings.txt, including medical secretaries.",
+    "Telemarketers were 860 in 2023 and have no published row in 2025. If they took all the unpublished sales jobs, the close-list ceiling would rise from 35% to 60% and the wide one from 65% to 79%.",
+    "The study already sets medical-secretary growth against the 1,290 general secretary jobs lost. Using it once leaves 610 for receptionists.",
+    "The single-code comparison across metros was added after the list results were seen. It shows a correlation, and growth in health care could produce part of it.",
+    "OEWS codes jobs by duties as well as title. A new employer title alone may leave the code unchanged.",
+    "No page was opened. All evidence is search result text, partly summarised by the search tool, and many links are job boards that copy postings.",
+    "Most postings are undated or later than May 2025, so they cannot date a change to 2023 to 2025.",
+    "Searches for retitling statements by Capital One, VCU Health, Dominion Energy, Truist, Elevance, the City of Richmond, Henrico, Chesterfield and the state found none. That does not show none exist."
+  ],
+  "evidence": [
+    {
+      "employer": "VCU Health",
+      "claim": "Patient Access Representative posting: the role handles reception, scheduling and registering patients for appointments or procedures. Receptionist duties under another title. The result does not say the title replaced receptionist.",
+      "url": "https://www.tealhq.com/job/patient-access-representative_7ea1af3aaeb4670e5a247b3a5debb22ff413e",
+      "date": "not shown for this posting; results as a group ran 2025 to 2026",
+      "basis": "search result text",
+      "strength": "moderate"
+    },
+    {
+      "employer": "Bon Secours",
+      "claim": "Patient Service Representative posting, Richmond: registers patients, collects co-pays, schedules and answers phones as front-office support. The result does not say the title is new.",
+      "url": "https://bsmhealth.dejobs.org/richmond-va/patient-service-representative/8A525A061D2B427D9CE0DE3D905465C0/job",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "moderate"
+    },
+    {
+      "employer": "Virginia Commonwealth University",
+      "claim": "A job advertised as Receptionist carries the university job title 19021N Customer Service Rep GA 1. Shows an employer's internal title can differ from the advertised one. The date in the link is after May 2025.",
+      "url": "https://www.career.com/job/virginia-commonwealth-university/receptionist/j202512291630001501492",
+      "date": "2025-12-29 (from the link)",
+      "basis": "search result text",
+      "strength": "moderate"
+    },
+    {
+      "employer": "Virginia Commonwealth University",
+      "claim": "VCU HR says working titles may, and often do, differ from the assigned university job title. General rule; it names none of the three occupations.",
+      "url": "https://insidehr.vcu.edu/guidelines/compensation/university-and-academic-professionals/program-administration/working-titles",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Virginia Department of General Services",
+      "claim": "Accounts Payable Technician, Richmond, has the state role title Administrative & Office Specialist III. Bookkeeping-type work sits under a general office role title. No sign this is recent.",
+      "url": "https://www.jobs.virginia.gov/jobs/accounts-payable-technician-pw034-richmond-virginia-united-states-1091c7a8-84ed-4f62-a8b5-5bb50c35e1ee",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "moderate"
+    },
+    {
+      "employer": "Capital One",
+      "claim": "Richmond phone service work is advertised as Customer Service Coordinator, card account servicing. The title still says customer service, and the date is after May 2025.",
+      "url": "https://www.capitalonecareers.com/job/richmond/work-from-home-customer-service-coordinator-card-account-servicing/1732/102471616832",
+      "date": "2026-10-26",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Capital One",
+      "claim": "An older Richmond listing used Customer Service Representative. Set beside the Coordinator postings this hints at a changed title. Capital One was not found saying so, and the change could predate 2023.",
+      "url": "https://lensa.com/full-time-work-at-home-customer-service-representative-jobs/richmond/jd/a68ee28172e56b18e791fb811ea0cb9a",
+      "date": "shown as about 2,778 days old",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Dominion Energy",
+      "claim": "Customer Contact Specialist II, Richmond: the central point of contact for the Customer Contact Operations Center, handling billing, payment and service questions. No former title is given.",
+      "url": "https://careers.dominionenergy.com/job/RICHMOND-Customer-Contact-Specialist-II-VA-23231/1421491400/",
+      "date": "not shown for this posting",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "City of Richmond",
+      "claim": "Public Utilities advertises Customer Care Specialist for its Customer Service Center. No result says it replaced another title.",
+      "url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/4176865",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Elevance Health (Anthem)",
+      "claim": "Richmond customer service work is advertised as Customer Care Representative. A close variant of the old title.",
+      "url": "https://careers.elevancehealth.com/customer-care-representative-i/job/25121E1AF6422440597C2ED04D36DB7E",
+      "date": "not confirmed for this link",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Truist",
+      "claim": "Universal Banker, Broad & Libbie branch, Richmond: branch transactions and client service. A search for a renaming found no Truist statement, and Teller was still listed as a Truist title.",
+      "url": "https://www.tealhq.com/job/universal-banker_7ea1aed62728288fdcc16e323272d89ccd880",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Wells Fargo",
+      "claim": "Personal Banker, Richmond River branch: frontline sales and service, including account openings and service requests. No link to a former service title.",
+      "url": "https://www.wellsfargojobs.com/en/jobs/r-584740/personal-banker-richmond-river/",
+      "date": "closing date shown as 2026-11-09, link not certain",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Markel",
+      "claim": "Payment Processing Associate, Richmond: applies payments and reconciles daily deposits. Overlaps bookkeeping duties; no former title given.",
+      "url": "https://builtin.com/job/payment-processing-associate/3536319",
+      "date": "removed 2024-11-27",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "Genworth",
+      "claim": "Evidence against retitling: a customer service manager posting in Richmond still describes supervising customer service representatives.",
+      "url": "https://www.themuse.com/jobs/genworth/manager-claims-customer-service",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "weak"
+    },
+    {
+      "employer": "O*NET (not an employer)",
+      "claim": "Reported job titles for medical secretaries (43-6013) include Medical Receptionist and Front Desk Receptionist. The same desk can plausibly be recorded in either code.",
+      "url": "https://www.onetonline.org/link/details/43-6013.00",
+      "date": "not shown",
+      "basis": "search result text",
+      "strength": "moderate"
+    }
+  ],
+  "employer_questions": [
+    "Between May 2023 and May 2025, did you change the job title or job code for customer service, bookkeeping or front desk staff?",
+    "If so, what were the old and new titles, when did it happen, and how many Richmond area staff did it cover?",
+    "Did the duties change, or only the title?",
+    "How many Richmond area staff did this work in May 2023 and in May 2025, under any title?",
+    "Did any of this work move to another site, a vendor or software in that period?",
+    "Which occupation code do you use for these jobs when you answer the federal wage survey, and did it change?"
+  ]
+}

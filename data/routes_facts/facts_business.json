@@ -1,0 +1,1277 @@
+[
+ {
+  "soc": "13-1031",
+  "title": "Claims Adjusters, Examiners, and Investigators",
+  "entry_education": "High school diploma or equivalent",
+  "bls_on_the_job_training": "Long-term on-the-job training; no prior related experience",
+  "national_employment_2025": 376100,
+  "months_training_min": 0,
+  "months_training_max": 9,
+  "months_basis": "Min = trainee job, trained while paid. Max = optional AIC certificate first. BLS long-term training means over 12 months on the job (general knowledge, unverified); that time is paid and not counted here.",
+  "cost_min": 0,
+  "cost_max": 2274,
+  "licence": "Virginia does not license company (staff) or independent adjusters. Only public adjusters need a licence: state exam and $50,000 surety bond for residents. Employers may still require another state's licence.",
+  "licence_basis": "https://www.scc.virginia.gov/regulated-industries/bureau-of-insurance/licensed-agent/public-adjusters/ (search result text)",
+  "training": [
+   {
+    "name": "Claims Adjuster Trainee programme",
+    "provider": "Progressive (employer-paid job)",
+    "cost": "$0; you are paid",
+    "months": null,
+    "url": "https://careers.progressive.com/search/job-level/entry-level/jobs",
+    "as_of": "2026-12-28",
+    "basis": "search result text",
+    "note": null
+   },
+   {
+    "name": "Associate in Claims (AIC)",
+    "provider": "The Institutes",
+    "cost": "$2,034-$2,274 for three online packages plus exams; exams alone $259-$339 each",
+    "months": 9,
+    "url": "https://umbrex.com/resources/professional-credentials-directory/aic/",
+    "as_of": "2026",
+    "basis": "search result text",
+    "note": "Third-party guides, which disagree: another says $900-$1,400. Time given as 6-9 or 9-12 months. Optional; no posting found requires it for a trainee."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Progressive",
+    "title": "Claims Adjuster Trainee",
+    "place": "Richmond, VA",
+    "pay": "$59,500-$63,500 a year per Indeed result text; a second search did not reproduce it, and an older copy covering Richmond said $52,500-$56,000",
+    "posted": "2026-12-28",
+    "url": null,
+    "requirements": "Not shown for the Richmond job. Progressive's other Virginia trainee postings ask for ONE of: three years relevant work experience; a bachelor's degree; two years plus an associate degree",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "open per result text on 2026-12-30",
+    "found_on": "https://careers.progressive.com/search/job-level/entry-level/jobs",
+    "note": "Whether customer-service years count as 'relevant' is not stated. Phone-based, not field work."
+   },
+   {
+    "employer": "Elevance Health (Anthem)",
+    "title": "Grievance/Appeals Analyst I",
+    "place": "Richmond, VA",
+    "pay": "$19.92-$24.90 an hour",
+    "posted": null,
+    "url": "https://careers.elevancehealth.com/grievance-appeal-analyst-1/job/4B44CF1E93353C55F9F9B79CBBB040C4",
+    "requirements": "High school diploma or GED and 3 years in grievances and appeals, claims, or customer service; equivalent mix accepted",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.ziprecruiter.com/co/Anthem/Jobs/-in-Richmond,VA",
+    "note": "Best stated match for customer service staff, but pays about $41,000-$52,000 a year (own arithmetic, 2,080 hours), below this occupation's usual pay, and may be classed as a claims clerk. The URL result showed a Nevada pay heading; the Richmond listing came from job boards."
+   },
+   {
+    "employer": "Capstone ISG",
+    "title": "Trainee Inside Property Adjuster",
+    "place": "Richmond, VA",
+    "pay": "not stated",
+    "posted": null,
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4571520/Capstone-ISG-Inc/Trainee-Inside-Property-Adjuster",
+    "requirements": "College degree or equivalent; customer service skills; able to obtain and keep adjuster licences",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": null,
+    "note": "Other Capstone listings ask only for a high school diploma or no experience."
+   },
+   {
+    "employer": "Hamilton Select",
+    "title": "Claims Adjuster (entry level/trainee)",
+    "place": "Richmond, VA",
+    "pay": null,
+    "posted": null,
+    "url": null,
+    "requirements": "Described as entry level/trainee to learn claims concepts; full requirements not seen",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.ziprecruiter.com/Jobs/Claims-Adjuster-Trainee/--in-Virginia",
+    "note": null
+   },
+   {
+    "employer": "Berkley",
+    "title": "Claims Representative (workers' compensation)",
+    "place": "Glen Allen, VA",
+    "pay": "$65,000-$95,000",
+    "posted": "2026-09-18",
+    "url": "https://www.claimsjobs.com/job/claims-representative-606511",
+    "requirements": "Adjuster licence in assigned states; related listings ask for a bachelor's degree or equivalent insurance work experience",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "posted over three months ago: may be closed",
+    "found_on": null,
+    "note": "Not entry level."
+   }
+  ],
+  "recent_closed_postings": [
+   {
+    "employer": "Virginia Employment Commission",
+    "title": "Claims Technician",
+    "place": "Henrico, VA",
+    "pay": "$37,500-$39,500",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/claims-technician-henrico-henrico-virginia-united-states",
+    "requirements": "Basic claims, accounting and office knowledge; strong customer service and data entry",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "closed 2026-09-08",
+    "found_on": null,
+    "note": null
+   },
+   {
+    "employer": "Virginia Employment Commission",
+    "title": "Claims Examiner (Benefit Payment Charge)",
+    "place": "Henrico, VA",
+    "pay": "$18.37 an hour",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/claims-examiner-benefit-payment-charge-henrico-virginia-united-states",
+    "requirements": "Strong customer service, claims processing, data entry and communication skills",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "closed 2026-08-12",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": {
+   "n": 59,
+   "source": "Glassdoor, 'claims adjuster', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-claims-adjuster-jobs-SRCH_IL.0,8_IM724_KO9,24.htm",
+   "as_of": "2026-10",
+   "note": "Includes senior jobs. Indeed page said 51, undated."
+  },
+  "national_annual_openings": 20900,
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "confirmed_twice": [
+   "entry_education",
+   "national_annual_openings",
+   "national_employment_2025",
+   "licence"
+  ],
+  "plain_note": "You can move into this work without a degree or a Virginia licence, but openings nationally are mostly replacements in a shrinking field, trainee ads want about three years of relevant work or a degree, and jobs that plainly accept customer service pay much less than the usual adjuster wage.",
+  "flags": [
+   "National jobs projected to fall 5.5% from 2025 to 2035, against reported growth in Richmond."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-1199",
+  "title": "Business Operations Specialists, All Other",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "None",
+  "national_employment_2025": 1157600,
+  "months_training_min": 0,
+  "months_training_max": 48,
+  "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
+  "cost_min": 0,
+  "cost_max": 71852,
+  "licence": "No state licence known",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Certified Associate in Project Management (CAPM) course, live online",
+    "provider": "Community College Workforce Alliance (CCWA)",
+    "cost": "$700 (self-paced version $1,500; 2025 catalog said $2,100)",
+    "months": 2,
+    "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "as_of": "2026 catalog",
+    "basis": "search result text",
+    "note": "Sections ran Jul 29-Sep 30 and Oct 10-Dec 12, 2026; more CAPM sessions listed Jan-Mar 2027 without a price. Which 2026 catalog file holds the price was unclear. Exam fee not found. Brightpoint lists project management among FastForward fields (student pays one third of tuition), but CAPM eligibility was not confirmed."
+   },
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Virginia Department of Motor Vehicles",
+    "title": "DSA Program Specialist (02849)",
+    "place": "Richmond, VA",
+    "pay": "$63,555-$73,088",
+    "posted": "closes 2027-01-04",
+    "url": "https://www.jobs.virginia.gov/jobs/dsa-program-specialist-02849-richmond-virginia-united-states",
+    "requirements": "Considerable knowledge of project management, outreach and negotiation; data analysis; legislative process; policies and procedures",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "open per result text on 2026-12-30",
+    "found_on": null,
+    "note": "No degree seen in the result text, but aimed at experienced programme staff."
+   },
+   {
+    "employer": "Capital One",
+    "title": "Sr. Business Analyst, Anti-Money Laundering",
+    "place": "Richmond, VA",
+    "pay": "$101,100-$115,400",
+    "posted": "2026-12-09",
+    "url": "https://zapply.jobs/jobs/8dcef425-a571-405a-b926-7c8046fadfd7/",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "posted this month; status not checked",
+    "found_on": null,
+    "note": "Senior role, not a first step. Requirements not seen."
+   },
+   {
+    "employer": "Monument Consulting",
+    "title": "Program Support Specialist",
+    "place": "Richmond, VA",
+    "pay": "$25.28-$27.88 an hour",
+    "posted": null,
+    "url": "https://www.ziprecruiter.com/c/Monument-Consulting/Job/Program-Support-Specialist/-in-Richmond,VA?jid=a0d9552c137437e5",
+    "requirements": "3-5+ years professional experience; college degree or equivalent experience",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "recent_closed_postings": [
+   {
+    "employer": "Virginia Department of Taxation",
+    "title": "Project Coordinator",
+    "place": "Richmond, VA",
+    "pay": "$65,000-$75,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/project-coordinator-richmond-virginia-united-states",
+    "requirements": "Experience in administrative or project coordination work; public sector or IT preferred; Microsoft Office",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "closed 2026-07-21",
+    "found_on": null,
+    "note": "Best evidence that administrative experience can count."
+   },
+   {
+    "employer": "Virginia Department of General Services",
+    "title": "Business Operations Specialist (EE013)",
+    "place": "Richmond, VA",
+    "pay": "$60,000-$70,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/business-operations-specialist-ee013-richmond-virginia-united-states",
+    "requirements": "Training coordination, business systems documentation, excellent customer service",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed June 2025",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": {
+   "n": 404,
+   "source": "Glassdoor, 'business operations support specialist', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-va-business-operations-support-specialist-jobs-SRCH_IL.0,11_IC1130198_KO12,50.htm",
+   "as_of": "2026-09",
+   "note": "Very loose keyword match; do not read as this occupation's openings. A narrower Glassdoor search showed 65 in October 2026."
+  },
+  "national_annual_openings": 98700,
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "This is a catch-all of many different jobs, so search for titles like project or programme coordinator; administrative experience has counted for some, but most ads want several years of coordination work or a degree, and no clear entry-level opening was found this month.",
+  "flags": [
+   "Catch-all code: there is no single job, training path or employer behind it."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-2081",
+  "title": "Tax Examiners and Collectors, and Revenue Agents",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "Moderate-term on-the-job training",
+  "national_employment_2025": 60100,
+  "months_training_min": 0,
+  "months_training_max": 48,
+  "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
+  "cost_min": 0,
+  "cost_max": 71852,
+  "licence": "No state licence known",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Accounting - Bookkeeping career studies certificate, 29 credits",
+    "provider": "Reynolds Community College",
+    "cost": "about $5,440 (29 x $187.60, own arithmetic; books extra)",
+    "months": null,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2126",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Business and accounting are not among the five G3 fields Reynolds lists, so do not count on G3 paying for this."
+   },
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [],
+  "recent_closed_postings": [
+   {
+    "employer": "Virginia Employment Commission",
+    "title": "Tax Examiner",
+    "place": "Chesterfield, Henrico, Petersburg or Richmond, VA",
+    "pay": "$39,000-$42,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/tax-examiner-chesterfield-virginia-united-states-henrico-petersburg-richmond-bf3b3e8a-291b-4da1-bb42-3ebaf10a8b07",
+    "requirements": "Accounting principles and payroll tax reporting; a sister ad asked for work with the public and reconciling information, tax or payroll experience a plus",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-03-05",
+    "found_on": null,
+    "note": "A Henrico version closed 2026-05-05."
+   },
+   {
+    "employer": "Chesterfield County Commissioner of the Revenue",
+    "title": "Tax Assessment Specialist (26-00817)",
+    "place": "Chesterfield, VA",
+    "pay": "$50,649-$59,513",
+    "posted": null,
+    "url": "https://www.governmentjobs.com/jobs/5349631-0/tax-assessment-specialist",
+    "requirements": "High school diploma or GED; associate degree preferred; one to three years local tax assessment or financial experience, or equivalent mix",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-05-31",
+    "found_on": null,
+    "note": "Work includes helping the public in person and by phone. A late-August repost gave $56,110-$65,930."
+   },
+   {
+    "employer": "Virginia Department of Taxation",
+    "title": "Business Tax Specialist",
+    "place": "Richmond, VA",
+    "pay": "up to $38,834",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/business-tax-specialist-richmond-virginia-united-states-b4643c9d-195e-497d-a627-2095e89ada90",
+    "requirements": "Time-sensitive work; computer use across systems; experience communicating with outside customers by phone and in writing",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "closed (this ad or its twin closed 2026-02-25, the other 2025-12-08)",
+    "found_on": null,
+    "note": "Tax return processing; may be classed as clerical."
+   },
+   {
+    "employer": "Virginia Department of Taxation",
+    "title": "Collections Representative",
+    "place": "Richmond, VA",
+    "pay": "commensurate with experience",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/collections-representative-richmond-virginia-united-states",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-05-06",
+    "found_on": null,
+    "note": "A 2025 collections ad paid up to $44,192."
+   },
+   {
+    "employer": "Virginia Department of Taxation",
+    "title": "Tax Examiner Sr.",
+    "place": "Richmond, VA",
+    "pay": "up to $50,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/tax-examiner-sr-richmond-virginia-united-states-4562d164-5777-4517-a362-9a89b697b9e5",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2025-07-13",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 4400,
+  "national_openings_url": "https://www.bls.gov/ooh/business-and-financial/tax-examiners-and-collectors-and-revenue-agents.htm",
+  "confirmed_twice": [
+   "entry_education",
+   "national_annual_openings"
+  ],
+  "plain_note": "Local tax offices have hired people with a high school diploma and some finance or public-facing experience, but no entry-level opening was found today, the field is small, and several recent state ads paid $39,000 to $50,000, little or no raise for many office workers.",
+  "flags": [
+   "No open entry-level Richmond posting found on 2026-12-30.",
+   "Advertised state pay ($38,834-$50,000) sits mostly below the $48,560 entry estimate in output/routes.csv; the customer service gain may vanish.",
+   "IRS ads found naming Richmond were senior revenue agent jobs. A seasonal IRS contact representative ad did not show Richmond.",
+   "National jobs projected to fall 1.0% from 2025 to 2035."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-2031",
+  "title": "Budget Analysts",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "None",
+  "national_employment_2025": 50400,
+  "months_training_min": 48,
+  "months_training_max": 48,
+  "months_basis": "Full-time bachelor's degree from scratch (general knowledge on length). Shorter if you already have college credit.",
+  "cost_min": 47182,
+  "cost_max": 71852,
+  "licence": "No state licence known",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   },
+   {
+    "name": "Accounting - Bookkeeping career studies certificate, 29 credits",
+    "provider": "Reynolds Community College",
+    "cost": "about $5,440 (29 x $187.60, own arithmetic; books extra)",
+    "months": null,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2126",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Business and accounting are not among the five G3 fields Reynolds lists, so do not count on G3 paying for this."
+   }
+  ],
+  "postings": [],
+  "recent_closed_postings": [
+   {
+    "employer": "Virginia Senate Finance & Appropriations Committee",
+    "title": "Assistant Legislative Fiscal Analyst",
+    "place": "Richmond, VA",
+    "pay": "$70,000-$80,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/assistant-legislative-fiscal-analyst-richmond-virginia-united-states-3b3a3675-4c93-4552-97c5-2bb76e7e1e57",
+    "requirements": "Bachelor's degree in an analytical field; two years in budget, financial or policy analysis; advanced Excel",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "application deadline 2026-10-16; page data says valid to 2027-01-07, so probably closed",
+    "found_on": null,
+    "note": null
+   },
+   {
+    "employer": "Virginia Department of Health",
+    "title": "Budget Analyst",
+    "place": "Richmond, VA",
+    "pay": "$69,863-$72,450",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/budget-analyst-richmond-virginia-united-states-4ce140c9-df59-45e3-8959-344f6c349184",
+    "requirements": "Education OR experience in financial analysis, fiscal management, budgeting or general accounting; advanced Excel",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-11-04",
+    "found_on": null,
+    "note": "Best evidence that accounting experience may stand in for a degree."
+   },
+   {
+    "employer": "Virginia Department of Motor Vehicles",
+    "title": "Budget Analyst Senior",
+    "place": "Richmond, VA",
+    "pay": "$81,668-$93,918",
+    "posted": null,
+    "url": null,
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-04-09",
+    "found_on": "https://www.jobs.virginia.gov/jobs/budget-analyst-senior-richmond-virginia-united-states",
+    "note": null
+   },
+   {
+    "employer": "City of Richmond",
+    "title": "Budget and Policy Analyst, Senior",
+    "place": "Richmond, VA",
+    "pay": "$82,289-$136,341",
+    "posted": "April 2026",
+    "url": "https://rvajobs.com/job/budget-and-policy-analyst-senior-the-city-of-richmond-budget",
+    "requirements": "Bachelor's degree; five years of professional experience",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "eight months old: assume closed",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": {
+   "n": 6,
+   "source": "Glassdoor, 'budget analyst', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-budget-analyst-jobs-SRCH_IL.0,8_IC1130198_KO9,23.htm",
+   "as_of": "2026-04",
+   "note": null
+  },
+  "national_annual_openings": 2900,
+  "national_openings_url": "https://www.bls.gov/ooh/business-and-financial/budget-analysts.htm",
+  "confirmed_twice": [
+   "entry_education",
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "This pays well but is a long shot for a bookkeeper without a degree: there are few openings, none was found open today, and most ads want a bachelor's degree or years of budget work plus strong Excel.",
+  "flags": [
+   "Very thin market: 6 Glassdoor listings in April 2026 and no open posting found on 2026-12-30.",
+   "No trainee or entry-level budget job found."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-1041",
+  "title": "Compliance Officers",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "Moderate-term on-the-job training",
+  "national_employment_2025": 436400,
+  "months_training_min": 0,
+  "months_training_max": 48,
+  "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
+  "cost_min": 0,
+  "cost_max": 71852,
+  "licence": "No state licence known for the occupation; broker-dealer jobs need FINRA exams, usually after hire",
+  "licence_basis": "FINRA part from search result text; rest general knowledge, unverified",
+  "training": [
+   {
+    "name": "Certified in Healthcare Compliance (CHC) exam",
+    "provider": "HCCA / Compliance Certification Board",
+    "cost": "$350 member, $450 non-member; $375/$475 from 2027-01-01",
+    "months": null,
+    "url": "https://open-exam-prep.com/blog/chc-certified-in-healthcare-compliance-exam-guide-2026",
+    "as_of": "2026",
+    "basis": "search result text",
+    "note": "Not a way in: needs one year of compliance work or 1,500 hours, plus 20 education credits, whose cost was not found."
+   },
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Virginia Department of Taxation",
+    "title": "Assistant Disclosure Officer - Privacy & Policy Compliance",
+    "place": "Richmond, VA",
+    "pay": "$80,000-$100,000",
+    "posted": "closes 2027-01-04",
+    "url": "https://www.jobs.virginia.gov/jobs/assistant-disclosure-officer-privacy-policy-compliance-richmond-virginia-united-states",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "open per result text on 2026-12-30",
+    "found_on": null,
+    "note": "Not entry level by its pay; requirements not shown."
+   },
+   {
+    "employer": "Davenport & Company",
+    "title": "Compliance Analyst",
+    "place": "Richmond, VA",
+    "pay": "$55,000-$65,000",
+    "posted": null,
+    "url": null,
+    "requirements": "SIE, Series 7 and 66 within one year of hire, Series 24 within two; securities, finance or audit experience preferred; Office skills",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.glassdoor.com/Job/richmond-va-regulatory-compliance-analyst-jobs-SRCH_IL.0,11_IC1130198_KO12,41.htm",
+    "note": "Best entry-type match: no degree seen in the result text."
+   }
+  ],
+  "recent_closed_postings": [
+   {
+    "employer": "University of Richmond",
+    "title": "Compliance Analyst",
+    "place": "Richmond, VA",
+    "pay": "$58,011-$76,877",
+    "posted": "2026-08-17",
+    "url": "https://careers.insidehighered.com/job/3541332/compliance-analyst/?TrackID=11",
+    "requirements": "Bachelor's degree in a related area; two years of experience; training facilitation",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "expired October 2026",
+    "found_on": null,
+    "note": "The two copies were posted 2026-08-06 and 2026-08-17; which URL has which date is unclear."
+   },
+   {
+    "employer": "Virginia Workers' Compensation Commission",
+    "title": "Insurance Compliance Analyst",
+    "place": "Richmond, VA",
+    "pay": "about $55,000-$82,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/insurance-compliance-analyst-richmond-virginia-united-states",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-08-07",
+    "found_on": null,
+    "note": null
+   },
+   {
+    "employer": "Virginia State Bar",
+    "title": "Regulatory Compliance Analyst",
+    "place": "Richmond, VA",
+    "pay": "up to $44,000",
+    "posted": "September 2025",
+    "url": "https://www.jobs.virginia.gov/jobs/regulatory-compliance-analyst-chesterfield-virginia-united-states-hanover-henrico-north-chesterfield-petersburg-richmond",
+    "requirements": "Ideal candidate has a bachelor's degree; detail and customer-service oriented; eligibility work preferred",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "expired 2025-12-18",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": {
+   "n": 121,
+   "source": "Glassdoor, 'compliance', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-compliance-jobs-SRCH_IL.0,8_IC1130198_KO9,19.htm",
+   "as_of": "2026-09",
+   "note": "Broad keyword. 'Regulatory compliance analyst' showed 41 the same month."
+  },
+  "national_annual_openings": 32700,
+  "national_openings_url": "https://www.bls.gov/ooh/business-and-financial/compliance-officers.htm",
+  "confirmed_twice": [
+   "entry_education",
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "Paralegals and medical records staff know rules and records, which helps, but most ads want a bachelor's degree or compliance experience, and the easier-entry jobs found paid about $44,000 to $65,000.",
+  "flags": [
+   "Entry pay may be below what paralegals already earn."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-2053",
+  "title": "Insurance Underwriters",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "Moderate-term on-the-job training",
+  "national_employment_2025": 125600,
+  "months_training_min": 0,
+  "months_training_max": 48,
+  "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
+  "cost_min": 0,
+  "cost_max": 71852,
+  "licence": "No state licence known for underwriters",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Hamilton Insurance Group",
+    "title": "Underwriting Operations Assistant",
+    "place": "Richmond, VA (hybrid)",
+    "pay": "$45,000-$60,000; another listing says $19.25-$26.50 an hour",
+    "posted": "2026-11-25",
+    "url": "https://freehire.me/jobs/underwriting-operations-assistant-hamilton-insurance-group-ftuythmf",
+    "requirements": "Data entry of policy transactions; commercial insurance experience preferred",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "still listed 2026-12-30 on another board",
+    "found_on": "https://jobfound.org/job/hamilton-insurance-group-is-hiring-for-underwriting-operations-assistant-richmond-va-hybrid-usa-30-december-2026",
+    "note": "Support job, a step toward underwriting, not an underwriter post."
+   },
+   {
+    "employer": "Kinsale Insurance",
+    "title": "Underwriting Assistant",
+    "place": "Richmond, VA 23230",
+    "pay": "$58,000-$62,000",
+    "posted": null,
+    "url": "https://builtin.com/job/underwriting-assistant/9766411",
+    "requirements": "No insurance experience needed, training given; 2-5 years data entry or related experience",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": null,
+    "note": "Support job, a step toward underwriting."
+   },
+   {
+    "employer": "Kinsale Insurance",
+    "title": "Associate Underwriter",
+    "place": "Richmond, VA",
+    "pay": null,
+    "posted": null,
+    "url": "https://www.ziprecruiter.com/c/Kinsale-Insurance/Job/Associate-Underwriter/-in-Richmond,VA?jid=c67cd3ee2fdd5a0d",
+    "requirements": "Bachelor's degree or equivalent experience preferred",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": null,
+    "note": null
+   },
+   {
+    "employer": "Berkley",
+    "title": "Underwriter Trainee (Edge)",
+    "place": "Glen Allen, VA",
+    "pay": "$85,000-$100,000 per one job board; not confirmed",
+    "posted": null,
+    "url": null,
+    "requirements": "Bachelor's degree in business, risk or insurance, or equivalent experience; formal and on-the-job training",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.indeed.com/q-Insurance-Underwriter-l-Henrico-County,-VA-jobs.html",
+    "note": null
+   }
+  ],
+  "recent_closed_postings": [],
+  "board_count": null,
+  "national_annual_openings": 6800,
+  "national_openings_url": "https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm",
+  "confirmed_twice": [],
+  "plain_note": "Insurance agents have a head start and local insurers do hire assistants and trainees, but trainee underwriter ads lean toward a bachelor's degree and software is taking over routine decisions.",
+  "flags": [
+   "National jobs projected to fall 4% from 2025 to 2035; BLS names automated underwriting software as the cause."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-1121",
+  "title": "Meeting, Convention, and Event Planners",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "None",
+  "national_employment_2025": 172100,
+  "months_training_min": null,
+  "months_training_max": 48,
+  "months_basis": "Max = full-time bachelor's degree (general knowledge on length). Min unknown: requirements were not visible in the local ads.",
+  "cost_min": null,
+  "cost_max": 71852,
+  "licence": "No state licence known",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Certified Meeting Professional (CMP) exam",
+    "provider": "Events Industry Council",
+    "cost": "$910 ($375 application plus $535 exam)",
+    "months": null,
+    "url": "https://www.greatevent.com/cmp-certification-cost/",
+    "as_of": "2026-12-24",
+    "basis": "search result text",
+    "note": "For people already working in events. No local event-planning course price was found."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Mosaic Catering + Events",
+    "title": "Sales and Event Coordinator",
+    "place": "Richmond, VA (Museum District)",
+    "pay": "$45,000-$60,000",
+    "posted": null,
+    "url": null,
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.indeed.com/q-event-planning-l-richmond,-va-jobs.html",
+    "note": null
+   },
+   {
+    "employer": "The Park RVA LLC",
+    "title": "Event Planner/Experience Coordinator",
+    "place": "Richmond, VA (near The Diamond)",
+    "pay": "$55,000-$75,000",
+    "posted": null,
+    "url": null,
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.indeed.com/q-Event-Planner-l-Richmond,-VA-jobs.html",
+    "note": null
+   }
+  ],
+  "recent_closed_postings": [
+   {
+    "employer": "Science Museum of Virginia",
+    "title": "Special Events Coordinator (state employees only)",
+    "place": "Richmond, VA",
+    "pay": "$47,000-$55,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/special-events-coordinator-richmond-virginia-united-states-59782833-7cc4-4eb7-9a0c-1a715b2bb95c",
+    "requirements": "Open only to current state employees",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-11-09",
+    "found_on": null,
+    "note": null
+   },
+   {
+    "employer": "VCU Development and Alumni Relations",
+    "title": "Event Support Coordinator",
+    "place": "Richmond, VA",
+    "pay": "$28,480-$32,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/event-support-coordinator-richmond-virginia-united-states",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "expired 2025-07-20",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": {
+   "n": 20,
+   "source": "Glassdoor, 'event coordinator', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-event-coordinator-jobs-SRCH_IL.0,8_IC1130198_KO9,26.htm",
+   "as_of": "2026-06",
+   "note": null
+  },
+  "national_annual_openings": 16800,
+  "national_openings_url": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm",
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "Secretaries already do much of this work, but starting jobs often pay no more than office work, evenings and weekends are common, and the local market is small.",
+  "flags": [
+   "'Evenings and weekends' in the plain note is general knowledge, unverified.",
+   "Exact source page for the two undated ads is uncertain."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "13-1075",
+  "title": "Labor Relations Specialists",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "None; under 5 years of related experience expected",
+  "national_employment_2025": 66300,
+  "months_training_min": 48,
+  "months_training_max": 84,
+  "months_basis": "Bachelor's degree, plus up to three years of HR or labor relations work as Dominion asks. HR specialists who already have both need little more.",
+  "cost_min": 47182,
+  "cost_max": 71852,
+  "licence": "No state licence known",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Graduate certificate in Human Resource Management, 18 hours",
+    "provider": "University of Richmond SPCS",
+    "cost": "about $14,040 (18 x $780, own arithmetic)",
+    "months": null,
+    "url": "https://spcs.richmond.edu/academics/certificates/graduate-certificate.html",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Graduate level: assume a bachelor's degree is needed first (general knowledge)."
+   },
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Dominion Energy",
+    "title": "Labor Relations Specialist",
+    "place": "Richmond, VA 23219",
+    "pay": "$65,500-$95,000",
+    "posted": null,
+    "url": "https://careers.dominionenergy.com/job/RICHMOND-Labor-Relations-Specialist-VA-23219/1413886100/",
+    "requirements": "2-3+ years in labor relations, HR or a related field; bachelor's preferred",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "page about five months old: may be closed",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "recent_closed_postings": [
+   {
+    "employer": "Virginia Department of Education",
+    "title": "Employee Relations Specialist",
+    "place": "Richmond, VA",
+    "pay": "up to $95,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/employee-relations-specialist-richmond-virginia-united-states-a7a1ffcf-abab-49dd-8011-71a1f49d9cee",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2025-12-31",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": {
+   "n": 42,
+   "source": "Glassdoor, 'employee relations', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-employee-relations-jobs-SRCH_IL.0,8_IC1130198_KO9,27.htm",
+   "as_of": "2026-07",
+   "note": "Broader than labor relations."
+  },
+  "national_annual_openings": 4800,
+  "national_openings_url": "https://www.bls.gov/ooh/business-and-financial/labor-relations-specialists.htm",
+  "confirmed_twice": [],
+  "plain_note": "This fits people already in human resources, who may gain little pay, and it is a small field that asks for two or more years of HR or union contract work.",
+  "flags": [],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "11-1021",
+  "title": "General and Operations Managers",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "None; 5 years or more of related experience",
+  "national_employment_2025": 3599000,
+  "months_training_min": 0,
+  "months_training_max": 108,
+  "months_basis": "Min = moving up from retail supervision with experience you have. Max = bachelor's degree plus the five years BLS lists.",
+  "cost_min": 0,
+  "cost_max": 71852,
+  "licence": "No state licence known",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Certified Associate in Project Management (CAPM) course, live online",
+    "provider": "Community College Workforce Alliance (CCWA)",
+    "cost": "$700 (self-paced version $1,500; 2025 catalog said $2,100)",
+    "months": 2,
+    "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "as_of": "2026 catalog",
+    "basis": "search result text",
+    "note": "Sections ran Jul 29-Sep 30 and Oct 10-Dec 12, 2026; more CAPM sessions listed Jan-Mar 2027 without a price. Which 2026 catalog file holds the price was unclear. Exam fee not found. Brightpoint lists project management among FastForward fields (student pays one third of tuition), but CAPM eligibility was not confirmed."
+   },
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [
+   {
+    "employer": "The Westin Richmond",
+    "title": "Assistant General Manager",
+    "place": "Richmond, VA",
+    "pay": "$75,000-$80,000 per ZipRecruiter",
+    "posted": "2026-12-10",
+    "url": "https://www.monster.com/job-openings/assistant-general-manager-richmond-va--060298e6-5ce1-4edd-a4f0-772f5bbd5eea",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "posted this month; status not checked",
+    "found_on": null,
+    "note": null
+   },
+   {
+    "employer": "Gold's Gym",
+    "title": "Assistant General Manager",
+    "place": "Henrico County, VA",
+    "pay": "$35,000-$55,000",
+    "posted": "2026-12-07",
+    "url": "https://www.learn4good.com/jobs/richmond/virginia/management_and_managerial/5710471014/e/",
+    "requirements": "High school diploma; customer service and sales experience; CPR within 30 days; evenings and weekends",
+    "accepts_clerical_experience": true,
+    "basis": "search result text",
+    "status": "posted this month; status not checked",
+    "found_on": null,
+    "note": "May pay less than a retail supervisor earns now."
+   },
+   {
+    "employer": "Amazon",
+    "title": "Operations Manager",
+    "place": "Richmond, VA",
+    "pay": "$91,000-$136,500",
+    "posted": null,
+    "url": null,
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": "https://www.ziprecruiter.com/Jobs/Operations-Manager/-in-Richmond,VA",
+    "note": "Exact source page uncertain."
+   }
+  ],
+  "recent_closed_postings": [],
+  "board_count": {
+   "n": 125,
+   "source": "Glassdoor, 'operations manager', Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-operations-manager-jobs-SRCH_IL.0,8_IC1130198_KO9,27.htm",
+   "as_of": "2026-12",
+   "note": null
+  },
+  "national_annual_openings": 285000,
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "confirmed_twice": [
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "Store supervisors can step into assistant manager jobs without a degree, but those can pay about what they earn now, and the well-paid jobs usually want five or more years of managing people and budgets.",
+  "flags": [
+   "The wage estimate is mostly for experienced managers; first-step jobs found pay far less."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "11-9199",
+  "title": "Managers, All Other",
+  "entry_education": "Bachelor's degree",
+  "bls_on_the_job_training": "None; under 5 years of related experience",
+  "national_employment_2025": 1340000,
+  "months_training_min": 48,
+  "months_training_max": 108,
+  "months_basis": "Bachelor's degree plus up to the five years BLS lists as the ceiling.",
+  "cost_min": 47182,
+  "cost_max": 71852,
+  "licence": "No state licence known for the group; some jobs inside it are licensed",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Project Management Professional (PMP) prep, evenings online",
+    "provider": "Community College Workforce Alliance (CCWA)",
+    "cost": "$1,200 (2025 catalog said $3,900); exam fee not found",
+    "months": null,
+    "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "as_of": "2026 catalog",
+    "basis": "search result text",
+    "note": "PMP itself needs years of project experience (general knowledge). Which 2026 catalog file holds the price was unclear."
+   },
+   {
+    "name": "Associate degree in business, then transfer to a bachelor's",
+    "provider": "Reynolds Community College, then VCU",
+    "cost": "about $47,182 tuition and mandatory fees: 60 credits at $187.60, then two years at $17,963 (own arithmetic at 2026-27 prices; assumes all credits transfer)",
+    "months": 48,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Capital One",
+    "title": "Manager, Data Analyst - Enterprise AML Advisory",
+    "place": "Richmond, VA",
+    "pay": "$149,800-$171,000",
+    "posted": "2026-12-01",
+    "url": "https://www.goparalegals.com/jobs/653987043-manager-data-analyst-enterprise-aml-advisory-at-capital-one",
+    "requirements": null,
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "posted this month; status not checked",
+    "found_on": null,
+    "note": "Experienced role; may be classed elsewhere. 'False' is a judgement from title and pay."
+   }
+  ],
+  "recent_closed_postings": [
+   {
+    "employer": "Virginia Department of Agriculture and Consumer Services",
+    "title": "Program Manager (OCG #01107)",
+    "place": "Richmond, VA",
+    "pay": "$90,000-$113,000",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/program-manager-ocg-01107-richmond-virginia-united-states",
+    "requirements": "High school diploma or GED plus a mix of education and experience in management or public administration",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "closed 2026-10-06",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 100900,
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "This is a mixed group of senior jobs, not an entry point; plan on several years in a specialist or programme role first.",
+  "flags": [
+   "Catch-all code with no single path; no entry-level opening found."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "23-1011",
+  "title": "Lawyers",
+  "entry_education": "Doctoral or professional degree",
+  "bls_on_the_job_training": "None",
+  "national_employment_2025": 863700,
+  "months_training_min": 84,
+  "months_training_max": 96,
+  "months_basis": "Bachelor's (4 years) plus law school (3) or Virginia's law reader route (sources say 3 or 4 years). Someone with a bachelor's needs 36-48 months. Cost min = degree, law reader fee and bar exam; max = VCU degree, University of Richmond law tuition and bar exam. Living costs excluded.",
+  "cost_min": 50257,
+  "cost_max": 252127,
+  "licence": "Must pass the Virginia bar exam and character review. The law reader programme lets some people study under a Virginia lawyer instead of attending law school.",
+  "licence_basis": "https://barexam.virginia.gov/faqall.html (search result text)",
+  "training": [
+   {
+    "name": "Law Reader Program",
+    "provider": "Virginia Board of Bar Examiners",
+    "cost": "$2,500 application fee",
+    "months": 48,
+    "url": "https://barexam.virginia.gov/lawreader-rules",
+    "as_of": "undated",
+    "basis": "search result text",
+    "note": "Three years per one source, four per the Administrative Code. At least 25 hours a week with a supervising lawyer. A bachelor's degree is required first (general knowledge, unverified)."
+   },
+   {
+    "name": "Juris Doctor",
+    "provider": "University of Richmond School of Law",
+    "cost": "$59,900 a year; about $179,700 for three years at that price",
+    "months": 36,
+    "url": "https://sharperstatements.com/how-to-get-into-richmond-law/",
+    "as_of": "2026-27 academic year",
+    "basis": "search result text",
+    "note": "Third-party page."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "City of Richmond",
+    "title": "Senior Assistant City Attorney",
+    "place": "Richmond, VA",
+    "pay": "$150,000-$165,000 expected",
+    "posted": "closing date: continuous",
+    "url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/5533886",
+    "requirements": "Bar membership assumed (general knowledge); requirements not shown",
+    "accepts_clerical_experience": false,
+    "basis": "search result text",
+    "status": "open until filled per result text; age unknown",
+    "found_on": null,
+    "note": null
+   }
+  ],
+  "recent_closed_postings": [],
+  "board_count": null,
+  "national_annual_openings": 28700,
+  "national_openings_url": "https://www.bls.gov/ooh/legal/lawyers.htm",
+  "confirmed_twice": [
+   "entry_education",
+   "national_annual_openings"
+  ],
+  "plain_note": "Paralegal work helps you know the field, but this means years of further study, possibly well over $100,000, and passing the bar, so it is not a quick answer to losing a job.",
+  "flags": [
+   "Treat this as a different career, not a reachable move for most displaced workers.",
+   "Bar exam fee of $575 comes from an old page."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ },
+ {
+  "soc": "33-3021",
+  "title": "Detectives and Criminal Investigators",
+  "entry_education": "High school diploma or equivalent",
+  "bls_on_the_job_training": "Moderate-term on-the-job training; under 5 years of related experience",
+  "national_employment_2025": 120500,
+  "months_training_min": null,
+  "months_training_max": null,
+  "months_basis": "Unknown: police detectives are normally promoted after years on patrol (general knowledge, unverified). Academy time is paid. Cost 0 covers the police route only.",
+  "cost_min": 0,
+  "cost_max": 0,
+  "licence": "Police must finish state-approved basic training: at least 480 academy hours, 100 field hours and a certification exam (DCJS), reportedly within 18 months of hire. Private investigators register with DCJS after a 60-hour course.",
+  "licence_basis": "https://law.lis.virginia.gov/admincode/title6/agency20/chapter20/section21/ (search result text)",
+  "training": [
+   {
+    "name": "Basic Police Academy (paid recruit job)",
+    "provider": "Henrico County Police Division",
+    "cost": "$0; starting salary $65,959",
+    "months": null,
+    "url": "https://joinpolice.henrico.gov/",
+    "as_of": "2026-12",
+    "basis": "search result text",
+    "note": "89th academy: apply by 2027-01-04, tentative start 2027-06-14. Length not found."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Virginia Office of the Attorney General",
+    "title": "Investigator, Consumer Protection",
+    "place": "Richmond, VA",
+    "pay": "$71,370-$79,300",
+    "posted": "closes 2027-01-10",
+    "url": "https://www.jobs.virginia.gov/jobs/investigator-consumer-protection-richmond-virginia-united-states",
+    "requirements": "Knowledge of consumer protection law, interviewing and resolving complaints; Word, Excel, databases; bachelor's or equivalent preferred",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "open per result text on 2026-12-30",
+    "found_on": null,
+    "note": "Civil investigator, may be classed as a compliance officer. Complaint handling is partly relevant."
+   },
+   {
+    "employer": "Henrico County Police Division",
+    "title": "Police recruit (89th academy)",
+    "place": "Henrico, VA",
+    "pay": "$65,959",
+    "posted": "apply by 2027-01-04",
+    "url": "https://joinpolice.henrico.gov/",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "open per result text on 2026-12-30",
+    "found_on": null,
+    "note": "Patrol officer job (33-3051), the usual first step."
+   },
+   {
+    "employer": "City of Richmond Police",
+    "title": "Police Officer 1 - Recruit",
+    "place": "Richmond, VA",
+    "pay": "$63,360",
+    "posted": null,
+    "url": "https://www.governmentjobs.com/careers/richmond/jobs/3788739-0/police-officer-1-recruit",
+    "requirements": "High school diploma or GED; age 21 by academy graduation",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "undated or age unclear: may be closed",
+    "found_on": null,
+    "note": "Patrol officer job, the usual first step."
+   },
+   {
+    "employer": "Virginia State Bar",
+    "title": "Investigator - Greater Richmond Region",
+    "place": "Richmond, VA",
+    "pay": "$73,000-$77,000",
+    "posted": "about October 2026",
+    "url": "https://www.jobs.virginia.gov/jobs/investigator-greater-richmond-region-richmond-virginia-united-states",
+    "requirements": "Law degree or broad exposure to legal matters; background check; writing sample",
+    "accepts_clerical_experience": null,
+    "basis": "search result text",
+    "status": "open until filled per result text",
+    "found_on": null,
+    "note": "Fits paralegals better than clerical staff. Not a police job."
+   }
+  ],
+  "recent_closed_postings": [],
+  "board_count": null,
+  "national_annual_openings": 7800,
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "confirmed_twice": [
+   "entry_education",
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "Police departments train you on full pay with a high school diploma, but you would normally start on patrol, pass fitness and background checks, and wait years for a detective post; paralegals should look at civil investigator jobs instead.",
+  "flags": [
+   "Local detective total is small and national growth is about flat.",
+   "Fitness checks and patrol-first promotion are general knowledge, unverified."
+  ],
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+ }
+]

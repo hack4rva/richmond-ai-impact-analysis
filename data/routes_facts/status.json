@@ -10,15 +10,23 @@
   },
   "text": "All five tests fixed in advance passed. The routes are ones real people take, more than the other growing, better-paid jobs on offer. The data is about 16 million US online resumes, 2002 to 2016 (Schubert, Stansbury and Taska). It is national, dated, and tilted to younger, degree-holding workers, so it does not show moves by displaced Richmond workers or what they earned."
  },
- "facts_pending": true,
+ "facts_pending": false,
  "needs": [
   [
    "Let Claude push to the repository",
-   "The branch claude/big-bet-2-routes exists only in this session, because GitHub refused the push: the Claude GitHub App has no access to hack4rva/richmond-ai-impact-analysis. An organization admin can install it. Until then the whole branch is attached here as a patch file."
+   "GitHub refused the push of claude/big-bet-2-routes: the Claude GitHub App has no access to hack4rva/richmond-ai-impact-analysis. An organization admin can install it. Until then the branch exists only in this session and in the patch file below, which applies with git am."
   ],
   [
-   "Allow the federal and Virginia sites",
-   "This environment blocks bls.gov, census.gov, onetcenter.org, ipums.org, vec.virginia.gov, virginiaworks.gov, reynolds.edu and most others. Openings, prices and layoff notices here come from search results, not from the pages themselves."
+   "Check every opening and price before using it",
+   "This environment blocks all the sites that hold them, so they were read as search results. To let a later run open the pages, allow www.bls.gov, api.census.gov, www.onetcenter.org, vec.virginia.gov, virginiaworks.gov, jobs.virginia.gov, reynolds.edu, brightpoint.edu and richmondbizsense.com."
+  ],
+  [
+   "Send three drafts, if you agree with them",
+   "One asks the state for layoff notices and unemployment claims by occupation. A second asks employers whether they retitled this work. A third asks the regional workforce board to record old job, new job and pay for people it helps. All are in docs/drafts on the branch. Nothing has been sent."
+  ],
+  [
+   "Ask the regional workforce board to follow people",
+   "The $20 million target needs real placements and wages. No federal file can supply them, so nothing can be counted until the board or another agency agrees."
   ]
  ]
 }

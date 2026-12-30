@@ -14,5 +14,12 @@
  "claims_gain_mean": 35400,
  "claims_gain_entry": 19820,
  "claims_added": 580,
- "clerical_new_jobs": 1410
+ "clerical_new_jobs": 1410,
+ "routes_usable": 14,
+ "sources_usable": 8,
+ "clerical_routes_usable": 5,
+ "clerical_openings_est": 780,
+ "clerical_openings_catch_all": 500,
+ "goal_moves": 580,
+ "goal_moves_entry_gain": 11495600
 }

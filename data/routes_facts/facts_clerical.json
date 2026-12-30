@@ -1,0 +1,1105 @@
+[
+ {
+  "soc": "43-4031",
+  "title": "Court, Municipal, and License Clerks",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "Long-term (more than 1 year), per BLS; paid, after hire",
+  "months_training_min": 0,
+  "months_training_max": 0,
+  "cost_min": 0,
+  "cost_max": 0,
+  "licence": "No licence found for deputy clerks in Virginia. Optional: Virginia Court Clerks' Association career development programme (60 contact hours). Some posts require fingerprint and criminal record checks.",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Training after hire, including Supreme Court of Virginia courses",
+    "provider": "Employer / Supreme Court of Virginia",
+    "cost": null,
+    "months": null,
+    "url": "https://www.governmentjobs.com/careers/hanovercountyva/jobs/newprint/5263954",
+    "as_of": null,
+    "basis": "search result text",
+    "note": "Postings mention state court courses taken after hire; cost to the worker not stated."
+   },
+   {
+    "name": "Master Deputy Circuit Court Clerk (Career Development Program)",
+    "provider": "Virginia Court Clerks' Association",
+    "cost": null,
+    "months": null,
+    "url": "https://vccaonline.org/wp-content/uploads/2022/03/VCCA-CAREER-DEVELOPMENT-PROGRAM-9-01-2015.pdf",
+    "as_of": "2015-09",
+    "basis": "search result text",
+    "note": "60 contact hours, for clerks already in post. Document is from 2015."
+   },
+   {
+    "name": "Law Foundations Career Studies Certificate (optional)",
+    "provider": "Reynolds Community College",
+    "cost": 3376.8,
+    "months": 9,
+    "url": "https://www.reynolds.edu/programs/program-pages/law-foundations-csc.html",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "18 credits, 2 full-time semesters. Cost is our calculation at $187.60 a credit; the programme page itself showed $180.90 ($3,256)."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Hanover County Circuit Court Clerk",
+    "title": "Deputy Clerk (CD), Land Records",
+    "place": "Hanover, VA",
+    "pay": "$50,000-$60,000 a year",
+    "posted": "2026-03-09",
+    "url": "https://www.governmentjobs.com/careers/hanovercountyva/jobs/newprint/5263954",
+    "requirements": "High school diploma or equivalent. Related experience: 1 year for Step 2, 3 years for Step 3. Clerk or paralegal certification preferred. Criminal record check with fingerprints.",
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "closing date shown as 'Continuous'; may still be open, not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Supreme Court of Virginia, Henrico General District Court",
+    "title": "Deputy Clerk",
+    "place": "Henrico, VA",
+    "pay": "$40,843 plus $4,000 county supplement",
+    "posted": "2026-10-31",
+    "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-henrico-general-district-court-richmond-virginia-united-states-43f32af4-5849-4549-8441-d348724f347b",
+    "requirements": "High school diploma; some college preferred. Fast, accurate data entry. Extensive customer service work. Court experience gets preference but is not required.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "closed 2026-11-09",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Supreme Court of Virginia, Chesterfield General District Court",
+    "title": "Deputy Clerk",
+    "place": "Chesterfield, VA",
+    "pay": "$40,843 a year",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-chesterfield-general-district-court-chesterfield-virginia-united-states-8837dca7-83f2-4c43-8458-2657815b313e",
+    "requirements": "High school diploma; excellent customer service; office software. Civil or law office experience preferred.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "closed 2026-11-09 in three searches; one search summary gave a closing date of 2027-01-01, so check",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Supreme Court of Virginia, Chesterfield General District Court",
+    "title": "Deputy Clerk",
+    "place": "Chesterfield, VA",
+    "pay": "$40,042 a year",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-chesterfield-gdc-chesterfield-virginia-united-states-98fa9653-f2c8-4ed8-9f2a-0e3acddfdeef",
+    "requirements": "High school diploma. Court experience highly desirable; retail cash handling preferred.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "closed 2026-03-13",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Court of Appeals of Virginia",
+    "title": "Deputy Clerk - Dockets",
+    "place": "Richmond, VA",
+    "pay": null,
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-dockets-richmond-virginia-united-states-f99b9992-d7db-4629-89bf-dd80cb9299f4",
+    "requirements": "Court or law office experience 'highly desirable but not essential'.",
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "closed 2026-07-08",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": {
+   "n": 9,
+   "source": "Glassdoor, 'court clerk' in Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-court-clerk-jobs-SRCH_IL.0,8_IC1130198_KO9,20.htm",
+   "as_of": "2025-11",
+   "note": "Over a year old."
+  },
+  "national_annual_openings": 17100,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "national_employment_2025": 187000,
+  "confirmed_twice": [
+   "national_annual_openings",
+   "entry_education"
+  ],
+  "plain_note": "This is the easiest of these moves for someone with front-desk experience: courts ask for a high school diploma and customer service, but posts open for only days at a time and state pay starts near $41,000.",
+  "caveats": [
+   "Only the Hanover post might still be open; no posting is dated December 2026.",
+   "Court listings recur through 2026, which suggests repeat hiring, not a large number of seats at once."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "25-4031",
+  "title": "Library Technicians",
+  "entry_education": "Postsecondary certificate (BLS); Richmond city posts ask for a high school diploma plus 1 year of public library support work",
+  "on_the_job_training": "None stated in the results for technicians; short-term for the related library assistant job",
+  "months_training_min": 0,
+  "months_training_max": null,
+  "cost_min": 0,
+  "cost_max": null,
+  "licence": "No licence found for library technicians. Virginia certifies some public librarians, a different job.",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Library Support Staff Certification",
+    "provider": "ALA-APA (national, by portfolio or courses)",
+    "cost": 350,
+    "months": null,
+    "url": "https://ala-apa.org/lssc/for-candidates/eligibility-and-cost/",
+    "as_of": null,
+    "basis": "search result text",
+    "note": "$325 for ALA members. Needs a high school diploma AND 1 year (1,820 hours) of library work in the last 5 years, so it does not help a newcomer. Course costs are extra. Up to 4 years to finish."
+   },
+   {
+    "name": "Library Technician certificate (out-of-state benchmark only)",
+    "provider": "Tarrant County College, Texas",
+    "cost": 1406,
+    "months": null,
+    "url": "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/library-technician/",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "19 credits at in-county Texas rates. A Virginia resident would pay more. No Virginia community college programme was found."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Brightpoint Community College",
+    "title": "Part-Time Library Assistant",
+    "place": "Chesterfield, VA",
+    "pay": "$17.00 an hour",
+    "posted": "2026-10-27",
+    "url": "https://www.jobs.virginia.gov/jobs/part-time-library-assistant-chesterfield-virginia-united-states-be4faacf-e96d-4e2f-b8b8-a541af3c3549",
+    "requirements": "From an earlier version of the same post: excellent customer service, communication, teamwork, background check; 20-29 hours a week.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "closed 2026-11-10",
+    "basis": "search result text"
+   },
+   {
+    "employer": "City of Richmond Public Library",
+    "title": "Library Technician, West End (part time)",
+    "place": "Richmond, VA",
+    "pay": "$41,600-$55,350 annual range",
+    "posted": "2026-05-17",
+    "url": "https://www.governmentjobs.com/jobs/5324306-0/library-technician-west-end-part-time",
+    "requirements": "Described as entry level; strong customer service. Screening asks about a diploma or GED and evening/weekend work.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "closed 2026-06-01",
+    "basis": "search result text"
+   },
+   {
+    "employer": "City of Richmond Public Library",
+    "title": "Library Technician, Hull Street (full time)",
+    "place": "Richmond, VA",
+    "pay": "$20.00-$26.61 an hour",
+    "posted": null,
+    "url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/5282144",
+    "requirements": "High school diploma or GED plus 1 year of public library support experience.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "closed 2026-04-07",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Reynolds Community College",
+    "title": "Library Assistant (part time)",
+    "place": "Henrico, VA",
+    "pay": "Up to $18 an hour",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/library-assistant-henrico-county-virginia-united-states",
+    "requirements": "Knowledge of library procedures; experience with circulation and stacks; Microsoft Office.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Reynolds Community College",
+    "title": "Library Specialist II",
+    "place": "Richmond, VA",
+    "pay": "Up to $44,000 a year",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/library-specialist-ii-richmond-virginia-united-states-cd588fbc-38a5-4c31-bcfe-c6016b0e1b1d",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": {
+   "n": 10,
+   "source": "Glassdoor, 'library assistant' in Richmond",
+   "url": "https://www.glassdoor.sg/Job/richmond-library-assistant-jobs-SRCH_IL.0,8_IC1130198_KO9,26.htm",
+   "as_of": "2026-11",
+   "note": "Covers assistants, a related but different occupation."
+  },
+  "national_annual_openings": 10800,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "national_employment_2025": 72800,
+  "confirmed_twice": [
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "The work suits people with front-desk skills, but full-time posts often want a year of library experience, many openings are part time, and the job is shrinking nationally.",
+  "caveats": [
+   "No open posting found.",
+   "The Hull Street page number was matched from a list of city bulletins and should be checked.",
+   "The regional growth used in the route rests on few jobs: about 380 in the metro."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "43-3051",
+  "title": "Payroll and Timekeeping Clerks",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "Moderate-term (1 to 12 months), per BLS",
+  "months_training_min": 0,
+  "months_training_max": 12,
+  "cost_min": 0,
+  "cost_max": 4224,
+  "licence": "No Virginia licence found or expected. The Fundamental Payroll Certification is voluntary.",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Accounting - Payroll and Taxation Career Studies Certificate",
+    "provider": "Reynolds Community College",
+    "cost": 4127.2,
+    "months": 9,
+    "url": "https://www.reynolds.edu/programs/program-pages/payroll-taxation-csc.html",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "22 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit, before books. Not on the G3 field lists seen."
+   },
+   {
+    "name": "Accounting Career Studies Certificate",
+    "provider": "Brightpoint Community College",
+    "cost": 4224,
+    "months": 12,
+    "url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1448&returnto=1159",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "24 credits, one year; lists payroll clerk as a target job. Cost is our calculation at $176 a credit."
+   },
+   {
+    "name": "Fundamental Payroll Certification exam",
+    "provider": "PayrollOrg",
+    "cost": 459,
+    "months": null,
+    "url": "https://payroll.org/certification/certification/fundamental-payroll-certification-(fpc)",
+    "as_of": "2026",
+    "basis": "search result text",
+    "note": "No experience needed. Fee is disputed: $459 non-member / $359 member in two secondary sources; others say $395/$320 (older) or $480/$370. Check the candidate handbook. Study materials extra."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "CarMax",
+    "title": "Sr. Coordinator, Payroll",
+    "place": "Richmond, VA",
+    "pay": "$52,000-$72,800 a year",
+    "posted": "2026-12-07",
+    "url": "https://carmax.wd1.myworkdayjobs.com/en-US/External/job/Sr-Coordinator--Payroll_JR-190874",
+    "requirements": "High school diploma; 3+ years of business experience including 2+ years of account reconciliation; intermediate Excel. Payroll certification: one search says preferred, another says required.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "posted this month; probably open, not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Randstad client",
+    "title": "Multi-State Payroll Specialist (temp to perm)",
+    "place": "Richmond, VA",
+    "pay": "$24-$29 an hour",
+    "posted": null,
+    "url": "https://www.randstadusa.com/jobs/308/ab_5081073/multi-state-payroll-specialist_richmond/",
+    "requirements": "At least 3 years of high-volume, multi-state payroll.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Randstad client",
+    "title": "Payroll Specialist (temp to perm)",
+    "place": "Richmond, VA",
+    "pay": "$24-$28 an hour",
+    "posted": null,
+    "url": "https://www.randstadusa.com/jobs/308/ab_4897501/payroll-specialist_richmond/",
+    "requirements": "2 years of payroll processing.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Robert Half client",
+    "title": "Payroll Specialist (temporary)",
+    "place": "Richmond, VA",
+    "pay": "$26-$30 an hour",
+    "posted": "2026-06-30",
+    "url": "https://www.roberthalf.com/us/en/job/richmond-va/payroll-specialist/04310-0013463812-usen",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "six months old; probably filled",
+    "basis": "search result text"
+   },
+   {
+    "employer": "LHH client",
+    "title": "Payroll Specialist (3-month temporary, hybrid)",
+    "place": "Richmond, VA",
+    "pay": "$29-$34 an hour",
+    "posted": "2025-12",
+    "url": "https://www.lhh.com/en-us/search-jobs/payroll-specialist-richmond-virginia/us_en_27_849189_3108817",
+    "requirements": "At least 1 year of payroll; Workday experience required.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "a year old; probably filled",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 11400,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "national_employment_2025": 159600,
+  "confirmed_twice": [
+   "national_annual_openings",
+   "entry_education",
+   "on_the_job_training"
+  ],
+  "plain_note": "BLS says a diploma is enough, but every Richmond post with stated requirements asked for prior payroll or accounting work, so a bookkeeper has a fair chance and a receptionist would need a certificate or an internal move first.",
+  "caveats": [
+   "National employment is projected to fall 15.9% over 2025-35, one of the steepest drops in this list.",
+   "A Robert Half payroll administrator post ($23.75-$27.50 an hour, temporary, late December 2026) appeared without its own URL."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "43-6012",
+  "title": "Legal Secretaries and Administrative Assistants",
+  "entry_education": "High school diploma or equivalent (BLS); in O*NET's survey 48% said a two-year degree is required and 17% a diploma",
+  "on_the_job_training": "Moderate-term, per BLS",
+  "months_training_min": 0,
+  "months_training_max": 12,
+  "cost_min": 0,
+  "cost_max": 3377,
+  "licence": "No licence found; Virginia does not license paralegals, and nothing specific to legal secretaries turned up.",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Legal Secretary Career Diploma (online)",
+    "provider": "Penn Foster",
+    "cost": 989,
+    "months": 10,
+    "url": "https://www.pennfoster.edu/programs/legal/legal-secretary-career-diploma",
+    "as_of": "2026-12",
+    "basis": "search result text",
+    "note": "List price ($860 tuition plus $129 registration); $799 paid in full under an offer ending 2026-12-29. 5 months fast track, 10 average. Private online school; no evidence found that Richmond firms ask for it."
+   },
+   {
+    "name": "Law Foundations Career Studies Certificate",
+    "provider": "Reynolds Community College",
+    "cost": 3376.8,
+    "months": 9,
+    "url": "https://www.reynolds.edu/programs/program-pages/law-foundations-csc.html",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "18 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit; the page showed $180.90 ($3,256)."
+   },
+   {
+    "name": "Paralegal Studies AAS",
+    "provider": "Reynolds Community College",
+    "cost": 11443.6,
+    "months": 24,
+    "url": "https://www.reynolds.edu/programs/program-pages/paralegal-studies-aas.html",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "61 credits, 5 full-time semesters. Cost is our calculation at $187.60 a credit. Meets the two-year degree some firms ask for."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Hirschler Fleischer",
+    "title": "Litigation Legal Administrative Assistant",
+    "place": "Richmond, VA",
+    "pay": "$55,000-$80,000 a year",
+    "posted": "2026-12-06",
+    "url": "https://www.goparalegals.com/jobs/657549215-litigation-legal-administrative-assistant-at-hirschler-fleischer",
+    "requirements": "At least 2 years of administrative support at a law firm or similar setting.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "posted this month; probably open, not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Whiteford",
+    "title": "Legal Administrative Assistant - Commercial Real Estate",
+    "place": "Richmond, VA",
+    "pay": "$72,000-$80,000 a year",
+    "posted": "2026-09-23",
+    "url": "https://www.goparalegals.com/jobs/600638758-legal-administrative-assistant-commercial-real-estate-at-whiteford",
+    "requirements": "2-5+ years as a legal administrative assistant or similar.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "three months old; not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Williams Mullen",
+    "title": "Legal Administrative Assistant - Trusts & Estates",
+    "place": "Richmond, VA",
+    "pay": "$62,000-$78,000 a year",
+    "posted": null,
+    "url": "https://www.goparalegals.com/jobs/651357231-legal-administrative-assistant-trusts-estates-at-williams-mullen-clark-dobbins-pc",
+    "requirements": "3-5 years of experience; two-year degree or equivalent.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "City of Richmond, City Attorney's Office",
+    "title": "Legal Secretary",
+    "place": "Richmond, VA",
+    "pay": "$48,048-$67,267 a year",
+    "posted": "2025-09",
+    "url": "https://jobs.justia.jobs/job/e27bbd30e282737bce8784a66627d1bd",
+    "requirements": "Six months of relevant clerical experience.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "over a year old; closed, shown as an example of an entry route",
+    "basis": "search result text"
+   },
+   {
+    "employer": "McDonald, Sutton & DuVal",
+    "title": "Legal Secretary/Assistant",
+    "place": "Richmond, VA 23230",
+    "pay": "From about $46,500 a year",
+    "posted": null,
+    "url": "https://www.indeed.com/viewjob?jk=4678dd61a4207d78",
+    "requirements": "Prior experience a plus, not required.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "date not found; may be old",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": {
+   "n": 62,
+   "source": "Glassdoor, 'legal secretary' in Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-legal-secretary-jobs-SRCH_IL.0,8_IC1130198_KO9,24.htm",
+   "as_of": "2026-10",
+   "note": "Loose keyword match. Undated Indeed pages showed 67 to 87."
+  },
+  "national_annual_openings": 18100,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "national_employment_2025": 157600,
+  "confirmed_twice": [
+   "national_annual_openings",
+   "entry_education"
+  ],
+  "plain_note": "Pay is good, but the large firms ask for two to five years in a law office, so start with a small firm, a city or state legal office, or a legal receptionist job.",
+  "caveats": [
+   "Small firms said to take people without legal experience (PJI Law $20.19-$24.04 an hour; Voelkel Law Firm $22-$25; Marrs & Henry part time $19-$22) appeared only on list pages, without a posting URL or date.",
+   "Voluntary NALS exams were closed to new individual applicants as of November 2026, per one secondary source."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "41-1012",
+  "title": "First-Line Supervisors of Non-Retail Sales Workers",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "None, but less than 5 years of related work experience is required, per BLS",
+  "months_training_min": 0,
+  "months_training_max": null,
+  "cost_min": 0,
+  "cost_max": null,
+  "licence": "No general licence found. Insurance sales manager posts require an active Virginia property and casualty licence; vehicle sales needs a Motor Vehicle Dealer Board salesperson licence.",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Business Management AAS",
+    "provider": "Reynolds Community College",
+    "cost": 11443.6,
+    "months": 24,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2275",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "Cost is our calculation: 61 credits (16+15+15+15) x $187.60, before books. Not confirmed by the college; months is four full-time semesters over about two years."
+   },
+   {
+    "name": "Promotion from a sales or customer service team lead post",
+    "provider": "Employer",
+    "cost": 0,
+    "months": null,
+    "url": null,
+    "as_of": null,
+    "basis": "general knowledge, unverified",
+    "note": "The usual route; the time it takes was not found."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Bridgestone Retail Operations",
+    "title": "Sales Supervisor",
+    "place": "Richmond, VA",
+    "pay": "$20.87-$32.61 an hour",
+    "posted": "2026-12-04",
+    "url": "https://www.dreamworkhq.com/job/d801315c-d055-42c3-bd17-f1ca5d01cdf2",
+    "requirements": "High school diploma, valid driver's licence, strong customer service. The listing contradicts itself on whether supervisory experience is required or preferred.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "posted this month; probably open. A tyre and car-care store, so it may count as retail supervision (41-1011)",
+    "basis": "search result text"
+   },
+   {
+    "employer": "SimpliSafe",
+    "title": "Inbound Sales Supervisor (hybrid)",
+    "place": "Richmond, VA",
+    "pay": "$62,000-$83,000 a year",
+    "posted": "2026-09",
+    "url": "https://www.dreamworkhq.com/job/ab38cb33-5abd-45d1-a901-2d028fdf495e",
+    "requirements": "2+ years of sales management experience, leading a sales team directly or indirectly.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "about three months old; not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Virginia Farm Bureau",
+    "title": "Inside Sales Manager",
+    "place": "Richmond, VA",
+    "pay": null,
+    "posted": null,
+    "url": "https://talents.vaia.com/companies/virginia-farm-bureau/inside-sales-manager-62274666/",
+    "requirements": "Active property and casualty licence and proven inside sales management.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "listing valid to 2026-12-11; probably closed",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": {
+   "n": 17,
+   "source": "Glassdoor, 'inside sales manager' in Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-va-inside-sales-manager-jobs-SRCH_IL.0,11_IM724_KO12,32.htm",
+   "as_of": "2025-11",
+   "note": "Over a year old and only one of the job titles in this occupation."
+  },
+  "national_annual_openings": 21700,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "national_employment_2025": 311900,
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "A call-centre worker can reach this by leading a team first, but it is a promotion and not an entry job: the real sales-team posts want about two years of managing sales staff.",
+  "caveats": [
+   "The route compares average pay of a front-line job with that of a supervisor; the first step is likely to pay much less.",
+   "Only three usable postings found."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "43-9051",
+  "title": "Mail Clerks and Mail Machine Operators, Except Postal Service",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "Short-term, per BLS",
+  "months_training_min": 0,
+  "months_training_max": 0,
+  "cost_min": 0,
+  "cost_max": 0,
+  "licence": "None found or expected.",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "On-the-job training",
+    "provider": "Employer",
+    "cost": 0,
+    "months": null,
+    "url": null,
+    "as_of": null,
+    "basis": "general knowledge, unverified",
+    "note": "No course needed before applying; training happens after hire."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Maximus",
+    "title": "Mailroom Clerk",
+    "place": "Richmond, VA",
+    "pay": "$16.00 an hour",
+    "posted": null,
+    "url": "https://www.jobleads.com/us/job/mailroom-clerk--richmond--e81ac9d5c6eb316a6466295d76cebecda",
+    "requirements": "High school diploma or GED; 0-2 years of relevant experience.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "page says active; date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Westminster Canterbury Richmond",
+    "title": "Print & Mailroom Clerk (day shift)",
+    "place": "Richmond, VA",
+    "pay": "$30,000-$40,000 a year",
+    "posted": null,
+    "url": "https://www.jobleads.com/us/job/print-mailroom-clerk-day-shift--richmond--e6b259c781cbeaf594de914d4050f0887",
+    "requirements": "Lift 25 lb; printing and postage equipment experience desired.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "about eight months old; probably filled",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Virginia Department of Taxation",
+    "title": "Print and Mail Services Assistant",
+    "place": "Richmond, VA",
+    "pay": null,
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/print-and-mail-services-assistant-richmond-virginia-united-states",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "closed 2026-05-29",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 4700,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "national_employment_2025": 57800,
+  "confirmed_twice": [
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "You could start with no training, but local pay is about $16 to $18 an hour, few posts open, and the work is shrinking.",
+  "caveats": [],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "43-4151",
+  "title": "Order Clerks",
+  "entry_education": "Some college, no degree",
+  "on_the_job_training": "Short-term, per BLS",
+  "months_training_min": 0,
+  "months_training_max": null,
+  "cost_min": 0,
+  "cost_max": null,
+  "licence": "None found or expected.",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "On-the-job training",
+    "provider": "Employer",
+    "cost": 0,
+    "months": null,
+    "url": null,
+    "as_of": null,
+    "basis": "general knowledge, unverified",
+    "note": "No course needed before applying; training happens after hire."
+   },
+   {
+    "name": "Certified Logistics Technician (CLT)",
+    "provider": "Brightpoint Community College (FastForward)",
+    "cost": null,
+    "months": 0.7,
+    "url": "https://fastforwardva.org/training/certified-logistics-technician-clt-3/",
+    "as_of": "2026-08",
+    "basis": "search result text",
+    "note": "Ran 5-24 Aug 2026; next date not found. Certified Logistics Associate must be done first. No Richmond price found. FastForward: student pays one-third or less."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Alfa Laval",
+    "title": "Capital Order Administrator (hybrid)",
+    "place": "Richmond, VA",
+    "pay": "$24.00-$31.25 an hour",
+    "posted": "2026-12",
+    "url": "https://www.dreamworkhq.com/job/a5da6cf1-e933-4625-b97c-56abf49c09b6",
+    "requirements": "1+ years in customer service, order management or a related role; attention to detail.",
+    "accepts_clerical_experience": true,
+    "status_2026_12_30": "posted this month; probably open, not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Alfa Laval",
+    "title": "Fulfillment Specialist",
+    "place": "Richmond, VA",
+    "pay": "$26-$33 an hour",
+    "posted": "2026-11",
+    "url": "https://www.dreamworkhq.com/job/f8aea7c7-3ded-49c2-b7cb-5abea9fd219b",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Alfa Laval",
+    "title": "Order Planner",
+    "place": "Richmond, VA",
+    "pay": "$47,000-$65,000 a year",
+    "posted": "2026-11",
+    "url": "https://www.dreamworkhq.com/job/e33e5a1e-19bd-4ef6-aee0-f31559a1a675",
+    "requirements": "Associate degree in business, engineering or supply chain; 1-2 years in a similar manufacturing role.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "not confirmed",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 6300,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+  "national_employment_2025": 78900,
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "Customer service experience counts directly here and one employer is hiring at $24 an hour or more, but the job is projected to shrink 17.5% nationally by 2035 as ordering moves online.",
+  "caveats": [
+   "All three postings are from one employer."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "43-5053",
+  "title": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+  "entry_education": "No formal credential",
+  "on_the_job_training": "Short-term (less than 1 month)",
+  "months_training_min": 0,
+  "months_training_max": 0,
+  "cost_min": 0,
+  "cost_max": 0,
+  "licence": "No state licence. USPS requires age 18 (or 16 with a diploma), US citizenship or permanent residency, background check, medical assessment, drug screening and an online entry test (476 for clerks, 475 for mail handlers; pass mark reported as 70).",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Online entry assessment, then training after hire",
+    "provider": "US Postal Service",
+    "cost": 0,
+    "months": null,
+    "url": "https://about.usps.com/careers/global/pdf/vea-guide.pdf",
+    "as_of": null,
+    "basis": "general knowledge, unverified",
+    "note": "That the test is free is from general knowledge. It must be finished within 72 hours of the email invitation (search result text)."
+   }
+  ],
+  "postings": [],
+  "board_count": null,
+  "national_annual_openings": 7300,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "national_employment_2025": 101200,
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "No degree or office experience is needed, but you must pass a test and checks, and new hires start in temporary posts with long, irregular hours.",
+  "caveats": [
+   "Openings at the Richmond processing centre in Sandston (clerk $21.44, handler assistant $19.02 an hour) were last seen in March 2026, on list pages without a posting URL. None found since.",
+   "The $58,470 national median reflects career staff, not starting pay."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "43-5071",
+  "title": "Shipping, Receiving, and Inventory Clerks",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "Short-term, per BLS",
+  "months_training_min": 0,
+  "months_training_max": 1.5,
+  "cost_min": 0,
+  "cost_max": null,
+  "licence": "No state licence. Many posts want forklift certification, normally given by the employer.",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "On-the-job and forklift training",
+    "provider": "Employer",
+    "cost": 0,
+    "months": null,
+    "url": null,
+    "as_of": null,
+    "basis": "general knowledge, unverified",
+    "note": "No course needed before applying; training happens after hire."
+   },
+   {
+    "name": "Certified Logistics Technician (CLT)",
+    "provider": "Brightpoint Community College (FastForward)",
+    "cost": null,
+    "months": 0.7,
+    "url": "https://fastforwardva.org/training/certified-logistics-technician-clt-3/",
+    "as_of": "2026-08",
+    "basis": "search result text",
+    "note": "Ran 5-24 Aug 2026; next date not found. Certified Logistics Associate must be done first. No Richmond price found. FastForward: student pays one-third or less."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "KSB",
+    "title": "Shipping/Receiving Clerk",
+    "place": "Richmond, VA",
+    "pay": "$16.75-$19.75 an hour",
+    "posted": "2026-02-25",
+    "url": "https://www.ziprecruiter.com/c/Ksb/Job/Shipping-Receiving-Clerk/-in-Richmond,VA?jid=1487b5cf38950d74",
+    "requirements": "High school diploma; 1 year in a warehouse; forklift certification or ability to get it; lift 50 lb.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "listing expired 2026-04-25",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Virginia Museum of Fine Arts",
+    "title": "Receiving Warehouse Specialist",
+    "place": "Richmond, VA",
+    "pay": "$16.00 an hour",
+    "posted": null,
+    "url": "https://www.jobs.virginia.gov/jobs/receiving-warehouse-specialist-richmond-virginia-united-states-003a8f81-eb11-44ce-a0bb-545034452adc",
+    "requirements": null,
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "closed in 2025",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 61300,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.onetonline.org/link/summary/43-5071.00",
+  "national_employment_2025": 827700,
+  "confirmed_twice": [
+   "national_annual_openings",
+   "national_employment_2025"
+  ],
+  "plain_note": "This is the largest pool of jobs here and pays about $17 to $23 an hour, but posts want a year of warehouse work, lifting up to 50 lb and often a forklift certificate.",
+  "caveats": [
+   "CTR Group ($21-$22 an hour, posted 2026-09-05, 1-2 years of shipping experience) appeared on a list page only.",
+   "No open posting found with its own URL."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "11-2022",
+  "title": "Sales Managers",
+  "entry_education": "Bachelor's degree",
+  "on_the_job_training": "None, but less than 5 years of related work experience is required, per BLS",
+  "months_training_min": null,
+  "months_training_max": null,
+  "cost_min": null,
+  "cost_max": null,
+  "licence": "No general licence. Car dealership posts need a Motor Vehicle Dealer Board salesperson licence (exam; licence fee capped at $50 plus $10 a year).",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Business Management AAS",
+    "provider": "Reynolds Community College",
+    "cost": 11443.6,
+    "months": 24,
+    "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2275",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "Cost is our calculation: 61 credits (16+15+15+15) x $187.60, before books. Not confirmed by the college; months is four full-time semesters over about two years."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Capital One",
+    "title": "Area Sales Manager - Richmond (auto finance)",
+    "place": "Richmond, VA",
+    "pay": "$112,600-$150,100 a year",
+    "posted": "2026-12-21",
+    "url": "https://www.capitalonecareers.com/job/richmond/area-sales-manager-richmond-va/1732/101449406176",
+    "requirements": "High school diploma or GED; 1+ year in financial services or business-to-business sales. Bachelor's preferred.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "posted this month on one site, about 89 days old on another; probably open. Reads as a field sales job, not managing staff",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Rick Hendrick Chevrolet Buick GMC",
+    "title": "Sales Manager",
+    "place": "Richmond, VA",
+    "pay": "$43,888 base plus commission",
+    "posted": "2026-12-01",
+    "url": "https://www.dreamworkhq.com/job/3faa3e4d-acb7-4683-b6cd-c1494e8d8f10",
+    "requirements": "5+ years of experience; automotive background.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "posted this month; probably open, not confirmed",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 47300,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/ooh/management/sales-managers.htm",
+  "national_employment_2025": 650100,
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "This is not a direct move from office or customer service work: it takes years in sales and usually a bachelor's degree, so treat it as a long-term goal.",
+  "caveats": [
+   "The large pay gain in the route should not be shown as something a displaced clerk can expect."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "49-1011",
+  "title": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "None, but less than 5 years of related work experience is required, per BLS",
+  "months_training_min": null,
+  "months_training_max": null,
+  "cost_min": null,
+  "cost_max": null,
+  "licence": "Depends on the trade. Electrical and HVAC work for the public needs a Virginia tradesman licence (about $172 application plus exam, per secondary sources, 2026); refrigerant work needs EPA certification.",
+  "licence_basis": "search result text",
+  "training": [
+   {
+    "name": "Residential Electricity Career Studies Certificate (learn the trade first)",
+    "provider": "Brightpoint Community College",
+    "cost": null,
+    "months": null,
+    "url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1432&returnto=1159",
+    "as_of": "2026-27",
+    "basis": "search result text",
+    "note": "Credits and price not found. $176 a credit plus possible course fees. Skilled trades are a G3 field, so tuition may be covered for lower incomes (Brightpoint lists $124,800 for a household of four in 2026-27)."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Chesterfield County",
+    "title": "Automotive Maintenance Supervisor",
+    "place": "Chesterfield, VA",
+    "pay": null,
+    "posted": null,
+    "url": "https://www.governmentjobs.com/careers/chesterfieldco/jobs/5219176/automotive-maintenance-supervisor",
+    "requirements": "Diploma or GED; 5 years of automotive experience including 1 as lead; commercial driver's licence; state inspection certification within nine months.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Palms Associates (Lakefield Apartments)",
+    "title": "Maintenance Supervisor",
+    "place": "Richmond, VA",
+    "pay": "$35-$38 an hour",
+    "posted": null,
+    "url": "https://www.dreamworkhq.com/job/adcaeb5e-0883-42be-a9c1-03a4bfa89a94",
+    "requirements": "HVAC certification; 4+ years of hands-on maintenance and supervision; on call.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Gates Hudson",
+    "title": "Floating Maintenance Supervisor",
+    "place": "Richmond, VA",
+    "pay": "$55,000-$70,000 a year",
+    "posted": null,
+    "url": "https://www.dreamworkhq.com/job/1570353a-dc66-4b72-bc97-5a324b089dca",
+    "requirements": "1-3 years as a maintenance supervisor.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": {
+   "n": 212,
+   "source": "Glassdoor, 'maintenance manager' in Richmond",
+   "url": "https://www.glassdoor.com/Job/richmond-maintenance-manager-jobs-SRCH_IL.0,8_IC1130198_KO9,28.htm",
+   "as_of": "2026-09",
+   "note": "Loose keyword match; managers, not only supervisors."
+  },
+  "national_annual_openings": 48900,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.bls.gov/emp/tables/top-skills-by-detailed-occupation.htm",
+  "national_employment_2025": 629000,
+  "confirmed_twice": [
+   "national_annual_openings"
+  ],
+  "plain_note": "Employers want several years of hands-on repair work and often a trade certificate, so office experience alone will not get you in.",
+  "caveats": [
+   "Breaks as a route for clerical workers unless they already have trade experience."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ },
+ {
+  "soc": "51-1011",
+  "title": "First-Line Supervisors of Production and Operating Workers",
+  "entry_education": "High school diploma or equivalent",
+  "on_the_job_training": "None, but less than 5 years of related work experience is required, per BLS",
+  "months_training_min": null,
+  "months_training_max": null,
+  "cost_min": null,
+  "cost_max": null,
+  "licence": "None found or expected.",
+  "licence_basis": "general knowledge, unverified",
+  "training": [
+   {
+    "name": "Manufacturing Technician Level 1",
+    "provider": "CCWA / Reynolds (FastForward)",
+    "cost": null,
+    "months": 1.5,
+    "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "as_of": "2026-07",
+    "basis": "search result text",
+    "note": "Ran 22 Sep-5 Nov 2026. Price unclear: search text shows $400, $578 and $1,550 near this course without saying which is its fee."
+   }
+  ],
+  "postings": [
+   {
+    "employer": "Hill Phoenix",
+    "title": "Plant 1 Supervisor Production, Line 2, 2nd shift",
+    "place": "Richmond, VA",
+    "pay": null,
+    "posted": "2026-12-22",
+    "url": "https://www.dreamworkhq.com/job/1fad1709-5182-4b7a-996c-a494f434252c",
+    "requirements": "3+ years of leadership and 5+ years in manufacturing; Lean or Six Sigma preferred.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "posted this month; probably open, not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Hill Phoenix",
+    "title": "Supervisor, Production - Package P1, 1st shift",
+    "place": "Richmond, VA",
+    "pay": "$59,508-$95,213 a year",
+    "posted": null,
+    "url": "https://www.dreamworkhq.com/job/bfca599a-3a8b-4f25-b7ae-71cd8e5a35f4",
+    "requirements": "5+ years in manufacturing; weekend and extended hours.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "date not found",
+    "basis": "search result text"
+   },
+   {
+    "employer": "ABB",
+    "title": "Production Supervisor",
+    "place": "Richmond, VA",
+    "pay": "$68,600-$109,760 a year",
+    "posted": "2026-11",
+    "url": "https://www.dreamworkhq.com/job/da7052c9-768a-4b2d-8638-86e0f0f9c9a0",
+    "requirements": "Bachelor's degree; 2+ years of manufacturing.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "about 39 days old; not confirmed",
+    "basis": "search result text"
+   },
+   {
+    "employer": "Open Plan Systems",
+    "title": "Production Supervisor",
+    "place": "Richmond, VA",
+    "pay": "$40,000-$50,000 a year",
+    "posted": "2026-10-03",
+    "url": "https://www.dreamworkhq.com/job/9a0435a5-e7bb-4990-9552-8463483df5ba",
+    "requirements": "High school diploma or GED; 2-5 years of experience recommended.",
+    "accepts_clerical_experience": null,
+    "status_2026_12_30": "about three months old; not confirmed",
+    "basis": "search result text"
+   }
+  ],
+  "board_count": null,
+  "national_annual_openings": 61000,
+  "national_openings_period": "2025-35 annual average",
+  "national_openings_url": "https://www.onetonline.org/link/summary/51-1011.00",
+  "national_employment_2025": 679900,
+  "confirmed_twice": [
+   "national_employment_2025"
+  ],
+  "plain_note": "Plants ask for two to five years on a factory floor, so an office worker would have to start in a production job and work up.",
+  "caveats": [
+   "Breaks as a direct route for clerical workers.",
+   "Annual openings figure comes from O*NET only."
+  ],
+  "as_of": "2026-12-30",
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+ }
+]
