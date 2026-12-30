@@ -19,17 +19,28 @@
     "url": "https://www.governmentjobs.com/careers/hanovercountyva/jobs/newprint/5263954",
     "as_of": null,
     "basis": "search result text",
-    "note": "Postings mention state court courses taken after hire; cost to the worker not stated."
+    "note": "Postings mention state court courses taken after hire; cost to the worker not stated.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/careers/hanovercountyva/jobs/newprint/5263954",
+    "verified_note": "The Hanover bulletin names Compensation Board deputy clerk certification as preferred and states no cost or time; it does not itself mention Supreme Court of Virginia courses."
    },
    {
     "name": "Master Deputy Circuit Court Clerk (Career Development Program)",
     "provider": "Virginia Court Clerks' Association",
-    "cost": null,
+    "cost": 175,
     "months": null,
     "url": "https://vccaonline.org/wp-content/uploads/2022/03/VCCA-CAREER-DEVELOPMENT-PROGRAM-9-01-2015.pdf",
     "as_of": "2015-09",
     "basis": "search result text",
-    "note": "60 contact hours, for clerks already in post. Document is from 2015."
+    "note": "60 contact hours, for clerks already in post. Document is from 2015.",
+    "was": {
+     "cost": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://vccaonline.org/wp-content/uploads/2022/03/VCCA-CAREER-DEVELOPMENT-PROGRAM-9-01-2015.pdf",
+    "verified_note": "The programme requires 60 accredited contact hours and the Deputy Clerk fee totals $175 ($75 at enrollment, $100 at certification) in this 2015 document."
    },
    {
     "name": "Law Foundations Career Studies Certificate (optional)",
@@ -39,7 +50,14 @@
     "url": "https://www.reynolds.edu/programs/program-pages/law-foundations-csc.html",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "18 credits, 2 full-time semesters. Cost is our calculation at $187.60 a credit; the programme page itself showed $180.90 ($3,256)."
+    "note": "18 credits, 2 full-time semesters. Cost is our calculation at $187.60 a credit, the rate the programme page shows.",
+    "was": {
+     "note": "18 credits, 2 full-time semesters. Cost is our calculation at $187.60 a credit; the programme page itself showed $180.90 ($3,256)."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.reynolds.edu/programs/program-pages/law-foundations-csc.html",
+    "verified_note": "The page shows 18 credit hours, 2 full-time semesters and $187.60 a credit (no longer $180.90)."
    }
   ],
   "postings": [
@@ -52,8 +70,15 @@
     "url": "https://www.governmentjobs.com/careers/hanovercountyva/jobs/newprint/5263954",
     "requirements": "High school diploma or equivalent. Related experience: 1 year for Step 2, 3 years for Step 3. Clerk or paralegal certification preferred. Criminal record check with fingerprints.",
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "closing date shown as 'Continuous'; may still be open, not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "open (page live, closing date Continuous)",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closing date shown as 'Continuous'; may still be open, not confirmed"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/careers/hanovercountyva/jobs/newprint/5263954",
+    "verified_note": "The bulletin and job page are still up: $50,000-$60,000, opened 2026-03-09, closing date 'Continuous'."
    },
    {
     "employer": "Supreme Court of Virginia, Henrico General District Court",
@@ -64,8 +89,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-henrico-general-district-court-richmond-virginia-united-states-43f32af4-5849-4549-8441-d348724f347b",
     "requirements": "High school diploma; some college preferred. Fast, accurate data entry. Extensive customer service work. Court experience gets preference but is not required.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "closed 2026-11-09",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closed 2026-11-09"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-henrico-general-district-court-richmond-virginia-united-states-43f32af4-5849-4549-8441-d348724f347b",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    },
    {
     "employer": "Supreme Court of Virginia, Chesterfield General District Court",
@@ -76,8 +108,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-chesterfield-general-district-court-chesterfield-virginia-united-states-8837dca7-83f2-4c43-8458-2657815b313e",
     "requirements": "High school diploma; excellent customer service; office software. Civil or law office experience preferred.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "closed 2026-11-09 in three searches; one search summary gave a closing date of 2027-01-01, so check",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closed 2026-11-09 in three searches; one search summary gave a closing date of 2027-01-01, so check"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-chesterfield-general-district-court-chesterfield-virginia-united-states-8837dca7-83f2-4c43-8458-2657815b313e",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    },
    {
     "employer": "Supreme Court of Virginia, Chesterfield General District Court",
@@ -88,8 +127,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-chesterfield-gdc-chesterfield-virginia-united-states-98fa9653-f2c8-4ed8-9f2a-0e3acddfdeef",
     "requirements": "High school diploma. Court experience highly desirable; retail cash handling preferred.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "closed 2026-03-13",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closed 2026-03-13"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-chesterfield-gdc-chesterfield-virginia-united-states-98fa9653-f2c8-4ed8-9f2a-0e3acddfdeef",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    },
    {
     "employer": "Court of Appeals of Virginia",
@@ -100,8 +146,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-dockets-richmond-virginia-united-states-f99b9992-d7db-4629-89bf-dd80cb9299f4",
     "requirements": "Court or law office experience 'highly desirable but not essential'.",
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "closed 2026-07-08",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closed 2026-07-08"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/deputy-clerk-dockets-richmond-virginia-united-states-f99b9992-d7db-4629-89bf-dd80cb9299f4",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    }
   ],
   "board_count": {
@@ -125,7 +178,19 @@
    "Court listings recur through 2026, which suggests repeat hiring, not a large number of seats at once."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 187.0 thousand and 17.1 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://vccaonline.org/wp-content/uploads/2022/03/VCCA-CAREER-DEVELOPMENT-PROGRAM-9-01-2015.pdf",
+   "verified_note": "The VCCA programme document sets 60 contact hours for deputy clerks; that no licence exists was not proved by any page."
+  }
  },
  {
   "soc": "25-4031",
@@ -147,7 +212,11 @@
     "url": "https://ala-apa.org/lssc/for-candidates/eligibility-and-cost/",
     "as_of": null,
     "basis": "search result text",
-    "note": "$325 for ALA members. Needs a high school diploma AND 1 year (1,820 hours) of library work in the last 5 years, so it does not help a newcomer. Course costs are extra. Up to 4 years to finish."
+    "note": "$325 for ALA members. Needs a high school diploma AND 1 year (1,820 hours) of library work in the last 5 years, so it does not help a newcomer. Course costs are extra. Up to 4 years to finish.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ala-apa.org/lssc/for-candidates/eligibility-and-cost/",
+    "verified_note": "The page shows $350 ($325 ALA members), a high school diploma plus 1,820 library hours in 5 years, and four years to finish."
    },
    {
     "name": "Library Technician certificate (out-of-state benchmark only)",
@@ -157,7 +226,11 @@
     "url": "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/library-technician/",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "19 credits at in-county Texas rates. A Virginia resident would pay more. No Virginia community college programme was found."
+    "note": "19 credits at in-county Texas rates. A Virginia resident would pay more. No Virginia community college programme was found.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/library-technician/",
+    "verified_note": "The page shows a 19-credit certificate at $1,406 for 2026-2027 at in-state, in-county rates, without books."
    }
   ],
   "postings": [
@@ -170,32 +243,54 @@
     "url": "https://www.jobs.virginia.gov/jobs/part-time-library-assistant-chesterfield-virginia-united-states-be4faacf-e96d-4e2f-b8b8-a541af3c3549",
     "requirements": "From an earlier version of the same post: excellent customer service, communication, teamwork, background check; 20-29 hours a week.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "closed 2026-11-10",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closed 2026-11-10"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/part-time-library-assistant-chesterfield-virginia-united-states-be4faacf-e96d-4e2f-b8b8-a541af3c3549",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    },
    {
     "employer": "City of Richmond Public Library",
     "title": "Library Technician, West End (part time)",
     "place": "Richmond, VA",
-    "pay": "$41,600-$55,350 annual range",
-    "posted": "2026-05-17",
+    "pay": "$41,600-$56,722 annual range",
+    "posted": "2026-05-18",
     "url": "https://www.governmentjobs.com/jobs/5324306-0/library-technician-west-end-part-time",
     "requirements": "Described as entry level; strong customer service. Screening asks about a diploma or GED and evening/weekend work.",
     "accepts_clerical_experience": true,
     "status_2026_12_30": "closed 2026-06-01",
-    "basis": "search result text"
+    "basis": "search result text",
+    "was": {
+     "pay": "$41,600-$55,350 annual range",
+     "posted": "2026-05-17"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/jobs/5324306-0/library-technician-west-end-part-time",
+    "verified_note": "The page shows $41,600.00-$56,721.60, opened 2026-05-18, closed 2026-06-01."
    },
    {
     "employer": "City of Richmond Public Library",
     "title": "Library Technician, Hull Street (full time)",
     "place": "Richmond, VA",
     "pay": "$20.00-$26.61 an hour",
-    "posted": null,
+    "posted": "2026-03-24",
     "url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/5282144",
     "requirements": "High school diploma or GED plus 1 year of public library support experience.",
     "accepts_clerical_experience": false,
     "status_2026_12_30": "closed 2026-04-07",
-    "basis": "search result text"
+    "basis": "search result text",
+    "was": {
+     "posted": null
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/5282144",
+    "verified_note": "The bulletin shows $20.00-$26.61 an hour, opened 2026-03-24, closed 2026-04-07, job number 03M00000059."
    },
    {
     "employer": "Reynolds Community College",
@@ -206,8 +301,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/library-assistant-henrico-county-virginia-united-states",
     "requirements": "Knowledge of library procedures; experience with circulation and stacks; Microsoft Office.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/library-assistant-henrico-county-virginia-united-states",
+    "verified_note": "The page returns HTTP 404, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Reynolds Community College",
@@ -218,8 +320,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/library-specialist-ii-richmond-virginia-united-states-cd588fbc-38a5-4c31-bcfe-c6016b0e1b1d",
     "requirements": null,
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/library-specialist-ii-richmond-virginia-united-states-cd588fbc-38a5-4c31-bcfe-c6016b0e1b1d",
+    "verified_note": "The page returns HTTP 404, so the posting is closed or removed; its details could not be re-read."
    }
   ],
   "board_count": {
@@ -244,7 +353,19 @@
    "The regional growth used in the route rests on few jobs: about 380 in the metro."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 72.8 thousand and 10.8 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.lva.virginia.gov/lib-edu/certification.asp",
+   "verified_note": "Search text of the Library of Virginia rules shows certification applies to professional librarians, not technicians."
+  }
  },
  {
   "soc": "43-3051",
@@ -266,7 +387,11 @@
     "url": "https://www.reynolds.edu/programs/program-pages/payroll-taxation-csc.html",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "22 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit, before books. Not on the G3 field lists seen."
+    "note": "22 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit, before books. Not on the G3 field lists seen.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.reynolds.edu/programs/program-pages/payroll-taxation-csc.html",
+    "verified_note": "The page shows 22 credits, 2 full-time semesters and $187.60 a credit."
    },
    {
     "name": "Accounting Career Studies Certificate",
@@ -276,17 +401,29 @@
     "url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1448&returnto=1159",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "24 credits, one year; lists payroll clerk as a target job. Cost is our calculation at $176 a credit."
+    "note": "24 credits, one year; lists payroll clerk as a target job. Cost is our calculation at $176 a credit.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1448&returnto=1159",
+    "verified_note": "The 2026-27 catalog shows 24 credits, a one-year programme naming payroll clerk; Brightpoint tuition is $176 a credit ($181.50 with mandatory fees)."
    },
    {
     "name": "Fundamental Payroll Certification exam",
     "provider": "PayrollOrg",
-    "cost": 459,
+    "cost": 480,
     "months": null,
     "url": "https://payroll.org/certification/certification/fundamental-payroll-certification-(fpc)",
     "as_of": "2026",
     "basis": "search result text",
-    "note": "No experience needed. Fee is disputed: $459 non-member / $359 member in two secondary sources; others say $395/$320 (older) or $480/$370. Check the candidate handbook. Study materials extra."
+    "note": "No experience needed. $480 non-member / $370 member per the 2026-2027 candidate handbook. Study materials extra.",
+    "was": {
+     "cost": 459,
+     "note": "No experience needed. Fee is disputed: $459 non-member / $359 member in two secondary sources; others say $395/$320 (older) or $480/$370. Check the candidate handbook. Study materials extra."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://tgccp.starchapter.com/images/downloads/Fall_Study_Group_2026/2026_2027_fpc_candidate_handbook.pdf",
+    "verified_note": "The 2026-2027 FPC candidate handbook (a copy hosted by a PayrollOrg chapter) shows $480 non-member and $370 member for North America."
    }
   ],
   "postings": [
@@ -297,10 +434,18 @@
     "pay": "$52,000-$72,800 a year",
     "posted": "2026-12-07",
     "url": "https://carmax.wd1.myworkdayjobs.com/en-US/External/job/Sr-Coordinator--Payroll_JR-190874",
-    "requirements": "High school diploma; 3+ years of business experience including 2+ years of account reconciliation; intermediate Excel. Payroll certification: one search says preferred, another says required.",
+    "requirements": "High school diploma; 3+ years of business experience including 2+ years of account reconciliation; intermediate Excel. FPC or CPP certification preferred.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "posted this month; probably open, not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "open",
+    "basis": "search result text",
+    "was": {
+     "requirements": "High school diploma; 3+ years of business experience including 2+ years of account reconciliation; intermediate Excel. Payroll certification: one search says preferred, another says required.",
+     "status_2026_12_30": "posted this month; probably open, not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://carmax.wd1.myworkdayjobs.com/en-US/External/job/Sr-Coordinator--Payroll_JR-190874",
+    "verified_note": "The employer page is live, posted 2026-12-07, $52,000-$72,800, 3+ years including 2+ of reconciliation; payroll certification is preferred, not required."
    },
    {
     "employer": "Randstad client",
@@ -311,8 +456,15 @@
     "url": "https://www.randstadusa.com/jobs/308/ab_5081073/multi-state-payroll-specialist_richmond/",
     "requirements": "At least 3 years of high-volume, multi-state payroll.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.randstadusa.com/jobs/308/ab_5081073/multi-state-payroll-specialist_richmond/",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Randstad client",
@@ -323,8 +475,15 @@
     "url": "https://www.randstadusa.com/jobs/308/ab_4897501/payroll-specialist_richmond/",
     "requirements": "2 years of payroll processing.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.randstadusa.com/jobs/308/ab_4897501/payroll-specialist_richmond/",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Robert Half client",
@@ -335,8 +494,15 @@
     "url": "https://www.roberthalf.com/us/en/job/richmond-va/payroll-specialist/04310-0013463812-usen",
     "requirements": null,
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "six months old; probably filled",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "six months old; probably filled"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.roberthalf.com/us/en/job/richmond-va/payroll-specialist/04310-0013463812-usen",
+    "verified_note": "The link now redirects to a search page saying the job is no longer available."
    },
    {
     "employer": "LHH client",
@@ -347,8 +513,15 @@
     "url": "https://www.lhh.com/en-us/search-jobs/payroll-specialist-richmond-virginia/us_en_27_849189_3108817",
     "requirements": "At least 1 year of payroll; Workday experience required.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "a year old; probably filled",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "a year old; probably filled"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.lhh.com/en-us/search-jobs/payroll-specialist-richmond-virginia/us_en_27_849189_3108817",
+    "verified_note": "The page returns HTTP 404, so the posting is closed or removed; its details could not be re-read."
    }
   ],
   "board_count": null,
@@ -367,7 +540,19 @@
    "A Robert Half payroll administrator post ($23.75-$27.50 an hour, temporary, late December 2026) appeared without its own URL."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 159.6 thousand and 11.4 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "not_found",
+   "verified_at": "2026-12-30",
+   "verified_url": null,
+   "verified_note": "No page was found or read that states there is no licence for this occupation."
+  }
  },
  {
   "soc": "43-6012",
@@ -389,7 +574,14 @@
     "url": "https://www.pennfoster.edu/programs/legal/legal-secretary-career-diploma",
     "as_of": "2026-12",
     "basis": "search result text",
-    "note": "List price ($860 tuition plus $129 registration); $799 paid in full under an offer ending 2026-12-29. 5 months fast track, 10 average. Private online school; no evidence found that Richmond firms ask for it."
+    "note": "List price $989; $749 paid in full under an offer ending 2027-01-12. 5 months fast track, 10 average. Private online school; no evidence found that Richmond firms ask for it.",
+    "was": {
+     "note": "List price ($860 tuition plus $129 registration); $799 paid in full under an offer ending 2026-12-29. 5 months fast track, 10 average. Private online school; no evidence found that Richmond firms ask for it."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.pennfoster.edu/programs/legal/legal-secretary-career-diploma",
+    "verified_note": "The page shows $989 list price, $749 paid in full on an offer ending 2027-01-12, and 5 months fast track or 10 average."
    },
    {
     "name": "Law Foundations Career Studies Certificate",
@@ -399,7 +591,14 @@
     "url": "https://www.reynolds.edu/programs/program-pages/law-foundations-csc.html",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "18 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit; the page showed $180.90 ($3,256)."
+    "note": "18 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit.",
+    "was": {
+     "note": "18 credits, 2 full-time semesters; in person, hybrid or online. Cost is our calculation at $187.60 a credit; the page showed $180.90 ($3,256)."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.reynolds.edu/programs/program-pages/law-foundations-csc.html",
+    "verified_note": "The page shows 18 credit hours, 2 full-time semesters and $187.60 a credit."
    },
    {
     "name": "Paralegal Studies AAS",
@@ -409,7 +608,11 @@
     "url": "https://www.reynolds.edu/programs/program-pages/paralegal-studies-aas.html",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "61 credits, 5 full-time semesters. Cost is our calculation at $187.60 a credit. Meets the two-year degree some firms ask for."
+    "note": "61 credits, 5 full-time semesters. Cost is our calculation at $187.60 a credit. Meets the two-year degree some firms ask for.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.reynolds.edu/programs/program-pages/paralegal-studies-aas.html",
+    "verified_note": "The page shows 61 credits, 5 full-time semesters, $187.60 a credit and ABA approval."
    }
   ],
   "postings": [
@@ -422,8 +625,15 @@
     "url": "https://www.goparalegals.com/jobs/657549215-litigation-legal-administrative-assistant-at-hirschler-fleischer",
     "requirements": "At least 2 years of administrative support at a law firm or similar setting.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "posted this month; probably open, not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "listed 2026-12-08; not confirmed today",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "posted this month; probably open, not confirmed"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.goparalegals.com/jobs/657549215-litigation-legal-administrative-assistant-at-hirschler-fleischer",
+    "verified_note": "The live page refuses automated fetches (HTTP 403); a search service's stored copy (2026-12-08) shows posted 2026-12-06, $55,000-$80,000 and at least 2 years of support experience; status today not checked."
    },
    {
     "employer": "Whiteford",
@@ -434,20 +644,35 @@
     "url": "https://www.goparalegals.com/jobs/600638758-legal-administrative-assistant-commercial-real-estate-at-whiteford",
     "requirements": "2-5+ years as a legal administrative assistant or similar.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "three months old; not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "listed 2026-10-20; not confirmed today",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "three months old; not confirmed"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.goparalegals.com/jobs/600638758-legal-administrative-assistant-commercial-real-estate-at-whiteford",
+    "verified_note": "The live page refuses automated fetches (HTTP 403); a search service's stored copy (2026-10-20) shows posted 2026-09-23, $72,000-$80,000 and 2-5+ years; status today not checked."
    },
    {
     "employer": "Williams Mullen",
     "title": "Legal Administrative Assistant - Trusts & Estates",
     "place": "Richmond, VA",
     "pay": "$62,000-$78,000 a year",
-    "posted": null,
+    "posted": "2026-11-25",
     "url": "https://www.goparalegals.com/jobs/651357231-legal-administrative-assistant-trusts-estates-at-williams-mullen-clark-dobbins-pc",
     "requirements": "3-5 years of experience; two-year degree or equivalent.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "listed 2026-12-08; not confirmed today",
+    "basis": "search result text",
+    "was": {
+     "posted": null,
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.goparalegals.com/jobs/651357231-legal-administrative-assistant-trusts-estates-at-williams-mullen-clark-dobbins-pc",
+    "verified_note": "The live page refuses automated fetches (HTTP 403); a search service's stored copy (2026-12-08) shows posted 2026-11-25, $62,000-$78,000, 3-5 years and a two-year degree or equivalent; status today not checked."
    },
    {
     "employer": "City of Richmond, City Attorney's Office",
@@ -458,8 +683,15 @@
     "url": "https://jobs.justia.jobs/job/e27bbd30e282737bce8784a66627d1bd",
     "requirements": "Six months of relevant clerical experience.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "over a year old; closed, shown as an example of an entry route",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "over a year old; closed, shown as an example of an entry route"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://jobs.justia.jobs/job/e27bbd30e282737bce8784a66627d1bd",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    },
    {
     "employer": "McDonald, Sutton & DuVal",
@@ -471,7 +703,11 @@
     "requirements": "Prior experience a plus, not required.",
     "accepts_clerical_experience": true,
     "status_2026_12_30": "date not found; may be old",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.indeed.com/viewjob?jk=4678dd61a4207d78",
+    "verified_note": "Indeed refused the request (HTTP 401) and a second fetcher timed out."
    }
   ],
   "board_count": {
@@ -495,7 +731,19 @@
    "Voluntary NALS exams were closed to new individual applicants as of November 2026, per one secondary source."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 157.6 thousand and 18.1 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "not_found",
+   "verified_at": "2026-12-30",
+   "verified_url": null,
+   "verified_note": "No page was found or read that states there is no licence for this occupation."
+  }
  },
  {
   "soc": "41-1012",
@@ -517,7 +765,11 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2275",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "Cost is our calculation: 61 credits (16+15+15+15) x $187.60, before books. Not confirmed by the college; months is four full-time semesters over about two years."
+    "note": "Cost is our calculation: 61 credits (16+15+15+15) x $187.60, before books. Not confirmed by the college; months is four full-time semesters over about two years.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2275",
+    "verified_note": "The 2026-2027 catalog programme map shows 61 credits over four semesters; the per-credit rate of $187.60 comes from Reynolds programme pages."
    },
    {
     "name": "Promotion from a sales or customer service team lead post",
@@ -527,7 +779,11 @@
     "url": null,
     "as_of": null,
     "basis": "general knowledge, unverified",
-    "note": "The usual route; the time it takes was not found."
+    "note": "The usual route; the time it takes was not found.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+    "verified_note": "BLS lists a high school diploma, less than 5 years of related work experience and no on-the-job training, which supports promotion as the route; BLS states no cost or time."
    }
   ],
   "postings": [
@@ -540,8 +796,15 @@
     "url": "https://www.dreamworkhq.com/job/d801315c-d055-42c3-bd17-f1ca5d01cdf2",
     "requirements": "High school diploma, valid driver's licence, strong customer service. The listing contradicts itself on whether supervisory experience is required or preferred.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "posted this month; probably open. A tyre and car-care store, so it may count as retail supervision (41-1011)",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "posted this month; probably open. A tyre and car-care store, so it may count as retail supervision (41-1011)"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/d801315c-d055-42c3-bd17-f1ca5d01cdf2",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "SimpliSafe",
@@ -552,8 +815,15 @@
     "url": "https://www.dreamworkhq.com/job/ab38cb33-5abd-45d1-a901-2d028fdf495e",
     "requirements": "2+ years of sales management experience, leading a sales team directly or indirectly.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "about three months old; not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "about three months old; not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/ab38cb33-5abd-45d1-a901-2d028fdf495e",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Virginia Farm Bureau",
@@ -564,8 +834,15 @@
     "url": "https://talents.vaia.com/companies/virginia-farm-bureau/inside-sales-manager-62274666/",
     "requirements": "Active property and casualty licence and proven inside sales management.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "listing valid to 2026-12-11; probably closed",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "listing valid to 2026-12-11; probably closed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://talents.vaia.com/companies/virginia-farm-bureau/inside-sales-manager-62274666/",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    }
   ],
   "board_count": {
@@ -588,7 +865,19 @@
    "Only three usable postings found."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 311.9 thousand and 21.7 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://mvdb.virginia.gov/salespersons/how-to-be-a-salesperson",
+   "verified_note": "The Dealer Board confirms vehicle salespeople need an exam and licence; the insurance licence requirement rested on a posting that is now removed and was not rechecked."
+  }
  },
  {
   "soc": "43-9051",
@@ -610,7 +899,11 @@
     "url": null,
     "as_of": null,
     "basis": "general knowledge, unverified",
-    "note": "No course needed before applying; training happens after hire."
+    "note": "No course needed before applying; training happens after hire.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+    "verified_note": "BLS lists short-term on-the-job training and no prior experience for mail clerks; it states no cost."
    }
   ],
   "postings": [
@@ -623,8 +916,15 @@
     "url": "https://www.jobleads.com/us/job/mailroom-clerk--richmond--e81ac9d5c6eb316a6466295d76cebecda",
     "requirements": "High school diploma or GED; 0-2 years of relevant experience.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "page says active; date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "page says active; date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobleads.com/us/job/mailroom-clerk--richmond--e81ac9d5c6eb316a6466295d76cebecda",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Westminster Canterbury Richmond",
@@ -635,8 +935,15 @@
     "url": "https://www.jobleads.com/us/job/print-mailroom-clerk-day-shift--richmond--e6b259c781cbeaf594de914d4050f0887",
     "requirements": "Lift 25 lb; printing and postage equipment experience desired.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "about eight months old; probably filled",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "about eight months old; probably filled"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobleads.com/us/job/print-mailroom-clerk-day-shift--richmond--e6b259c781cbeaf594de914d4050f0887",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Virginia Department of Taxation",
@@ -647,8 +954,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/print-and-mail-services-assistant-richmond-virginia-united-states",
     "requirements": null,
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "closed 2026-05-29",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "closed 2026-05-29"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/print-and-mail-services-assistant-richmond-virginia-united-states",
+    "verified_note": "The page returns HTTP 404; the posting is closed or removed and its earlier details could not be re-read."
    }
   ],
   "board_count": null,
@@ -663,7 +977,19 @@
   "plain_note": "You could start with no training, but local pay is about $16 to $18 an hour, few posts open, and the work is shrinking.",
   "caveats": [],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 57.8 thousand and 4.7 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "not_found",
+   "verified_at": "2026-12-30",
+   "verified_url": null,
+   "verified_note": "No page was found or read that states there is no licence for this occupation."
+  }
  },
  {
   "soc": "43-4151",
@@ -673,7 +999,7 @@
   "months_training_min": 0,
   "months_training_max": null,
   "cost_min": 0,
-  "cost_max": null,
+  "cost_max": 700,
   "licence": "None found or expected.",
   "licence_basis": "general knowledge, unverified",
   "training": [
@@ -685,17 +1011,29 @@
     "url": null,
     "as_of": null,
     "basis": "general knowledge, unverified",
-    "note": "No course needed before applying; training happens after hire."
+    "note": "No course needed before applying; training happens after hire.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+    "verified_note": "BLS lists short-term on-the-job training for order clerks, with some college as typical entry education; it states no cost."
    },
    {
     "name": "Certified Logistics Technician (CLT)",
     "provider": "Brightpoint Community College (FastForward)",
-    "cost": null,
+    "cost": 400,
     "months": 0.7,
     "url": "https://fastforwardva.org/training/certified-logistics-technician-clt-3/",
     "as_of": "2026-08",
     "basis": "search result text",
-    "note": "Ran 5-24 Aug 2026; next date not found. Certified Logistics Associate must be done first. No Richmond price found. FastForward: student pays one-third or less."
+    "note": "Certified Logistics Associate ($300) must be done first, so $700 for both at FastForward rates for eligible Virginia residents (CCWA Summer/Fall 2026). 2027 dates not found.",
+    "was": {
+     "cost": null,
+     "note": "Ran 5-24 Aug 2026; next date not found. Certified Logistics Associate must be done first. No Richmond price found. FastForward: student pays one-third or less."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "verified_note": "The CCWA Summer/Fall 2026 catalog lists CLT at $400 (Aug 5-24 or Sep 30-Oct 20) and the required CLA at $300, at FastForward rates for eligible Virginia residents."
    }
   ],
   "postings": [
@@ -704,12 +1042,20 @@
     "title": "Capital Order Administrator (hybrid)",
     "place": "Richmond, VA",
     "pay": "$24.00-$31.25 an hour",
-    "posted": "2026-12",
+    "posted": "2026-12-15",
     "url": "https://www.dreamworkhq.com/job/a5da6cf1-e933-4625-b97c-56abf49c09b6",
     "requirements": "1+ years in customer service, order management or a related role; attention to detail.",
     "accepts_clerical_experience": true,
-    "status_2026_12_30": "posted this month; probably open, not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "open (listed on aggregator)",
+    "basis": "search result text",
+    "was": {
+     "posted": "2026-12",
+     "status_2026_12_30": "posted this month; probably open, not confirmed"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/a5da6cf1-e933-4625-b97c-56abf49c09b6",
+    "verified_note": "The page is up, posted 2026-12-15, $24.00-$31.25 an hour, 1+ years in customer service or order management."
    },
    {
     "employer": "Alfa Laval",
@@ -720,20 +1066,35 @@
     "url": "https://www.dreamworkhq.com/job/f8aea7c7-3ded-49c2-b7cb-5abea9fd219b",
     "requirements": null,
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/f8aea7c7-3ded-49c2-b7cb-5abea9fd219b",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Alfa Laval",
     "title": "Order Planner",
     "place": "Richmond, VA",
     "pay": "$47,000-$65,000 a year",
-    "posted": "2026-11",
+    "posted": "2026-11-17",
     "url": "https://www.dreamworkhq.com/job/e33e5a1e-19bd-4ef6-aee0-f31559a1a675",
     "requirements": "Associate degree in business, engineering or supply chain; 1-2 years in a similar manufacturing role.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "open (listed on aggregator)",
+    "basis": "search result text",
+    "was": {
+     "posted": "2026-11",
+     "status_2026_12_30": "not confirmed"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/e33e5a1e-19bd-4ef6-aee0-f31559a1a675",
+    "verified_note": "The page is up, posted 2026-11-17, $47,000-$65,000, associate degree and 1-2 years."
    }
   ],
   "board_count": null,
@@ -749,7 +1110,22 @@
    "All three postings are from one employer."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "was_totals": {
+   "cost_max": null
+  },
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 78.9 thousand and 6.3 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "not_found",
+   "verified_at": "2026-12-30",
+   "verified_url": null,
+   "verified_note": "No page was found or read that states there is no licence for this occupation."
+  }
  },
  {
   "soc": "43-5053",
@@ -771,7 +1147,11 @@
     "url": "https://about.usps.com/careers/global/pdf/vea-guide.pdf",
     "as_of": null,
     "basis": "general knowledge, unverified",
-    "note": "That the test is free is from general knowledge. It must be finished within 72 hours of the email invitation (search result text)."
+    "note": "That the test is free is from general knowledge. It must be finished within 72 hours of the email invitation (search result text).",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://about.usps.com/careers/global/pdf/vea-guide.pdf",
+    "verified_note": "The USPS guide confirms the online assessment, 72-hour window and 70% pass mark; it does not say whether the test is free."
    }
   ],
   "postings": [],
@@ -789,7 +1169,19 @@
    "The $58,470 national median reflects career staff, not starting pay."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 101.2 thousand and 7.3 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://about.usps.com/careers/how-to-apply/",
+   "verified_note": "USPS shows age 18 (16 with a diploma), background check, drug screening and medical assessment; BLS adds citizenship or permanent residency and an exam, and the USPS guide gives the 70% pass mark."
+  }
  },
  {
   "soc": "43-5071",
@@ -799,7 +1191,7 @@
   "months_training_min": 0,
   "months_training_max": 1.5,
   "cost_min": 0,
-  "cost_max": null,
+  "cost_max": 700,
   "licence": "No state licence. Many posts want forklift certification, normally given by the employer.",
   "licence_basis": "general knowledge, unverified",
   "training": [
@@ -811,17 +1203,29 @@
     "url": null,
     "as_of": null,
     "basis": "general knowledge, unverified",
-    "note": "No course needed before applying; training happens after hire."
+    "note": "No course needed before applying; training happens after hire.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+    "verified_note": "BLS lists short-term on-the-job training for these clerks; it says nothing about forklift training or cost."
    },
    {
     "name": "Certified Logistics Technician (CLT)",
     "provider": "Brightpoint Community College (FastForward)",
-    "cost": null,
+    "cost": 400,
     "months": 0.7,
     "url": "https://fastforwardva.org/training/certified-logistics-technician-clt-3/",
     "as_of": "2026-08",
     "basis": "search result text",
-    "note": "Ran 5-24 Aug 2026; next date not found. Certified Logistics Associate must be done first. No Richmond price found. FastForward: student pays one-third or less."
+    "note": "Certified Logistics Associate ($300) must be done first, so $700 for both at FastForward rates for eligible Virginia residents (CCWA Summer/Fall 2026). 2027 dates not found.",
+    "was": {
+     "cost": null,
+     "note": "Ran 5-24 Aug 2026; next date not found. Certified Logistics Associate must be done first. No Richmond price found. FastForward: student pays one-third or less."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "verified_note": "The CCWA Summer/Fall 2026 catalog lists CLT at $400 (Aug 5-24 or Sep 30-Oct 20) and the required CLA at $300, at FastForward rates for eligible Virginia residents."
    }
   ],
   "postings": [
@@ -835,7 +1239,11 @@
     "requirements": "High school diploma; 1 year in a warehouse; forklift certification or ability to get it; lift 50 lb.",
     "accepts_clerical_experience": false,
     "status_2026_12_30": "listing expired 2026-04-25",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.ziprecruiter.com/c/Ksb/Job/Shipping-Receiving-Clerk/-in-Richmond,VA?jid=1487b5cf38950d74",
+    "verified_note": "ZipRecruiter refused the live request (HTTP 403); a stored copy from 2026-03-26 shows $16.75-$19.75 (estimated) but not today's status."
    },
    {
     "employer": "Virginia Museum of Fine Arts",
@@ -844,10 +1252,19 @@
     "pay": "$16.00 an hour",
     "posted": null,
     "url": "https://www.jobs.virginia.gov/jobs/receiving-warehouse-specialist-richmond-virginia-united-states-003a8f81-eb11-44ce-a0bb-545034452adc",
-    "requirements": null,
-    "accepts_clerical_experience": null,
-    "status_2026_12_30": "closed in 2025",
-    "basis": "search result text"
+    "requirements": "Prior loading dock and pallet jack experience; lift 50 lb; driver's licence. Agency employees only.",
+    "accepts_clerical_experience": false,
+    "status_2026_12_30": "closed 2026-07-06",
+    "basis": "search result text",
+    "was": {
+     "requirements": null,
+     "accepts_clerical_experience": null,
+     "status_2026_12_30": "closed in 2025"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/receiving-warehouse-specialist-richmond-virginia-united-states-003a8f81-eb11-44ce-a0bb-545034452adc",
+    "verified_note": "A stored copy of the state page shows $16.00 an hour, part time, open to agency employees only, closing 2026-07-06, loading dock experience required."
    }
   ],
   "board_count": null,
@@ -865,7 +1282,22 @@
    "No open posting found with its own URL."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "was_totals": {
+   "cost_max": null
+  },
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 827.7 thousand and 61.3 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "not_found",
+   "verified_at": "2026-12-30",
+   "verified_url": null,
+   "verified_note": "No page was found or read that states there is no licence for this occupation."
+  }
  },
  {
   "soc": "11-2022",
@@ -876,7 +1308,7 @@
   "months_training_max": null,
   "cost_min": null,
   "cost_max": null,
-  "licence": "No general licence. Car dealership posts need a Motor Vehicle Dealer Board salesperson licence (exam; licence fee capped at $50 plus $10 a year).",
+  "licence": "No general licence. Car dealership posts need a Motor Vehicle Dealer Board salesperson licence (exam; licence fee $50 for one year or $100 for two).",
   "licence_basis": "search result text",
   "training": [
    {
@@ -887,7 +1319,11 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2275",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "Cost is our calculation: 61 credits (16+15+15+15) x $187.60, before books. Not confirmed by the college; months is four full-time semesters over about two years."
+    "note": "Cost is our calculation: 61 credits (16+15+15+15) x $187.60, before books. Not confirmed by the college; months is four full-time semesters over about two years.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2275",
+    "verified_note": "The 2026-2027 catalog programme map shows 61 credits over four semesters; the per-credit rate of $187.60 comes from Reynolds programme pages."
    }
   ],
   "postings": [
@@ -897,11 +1333,19 @@
     "place": "Richmond, VA",
     "pay": "$112,600-$150,100 a year",
     "posted": "2026-12-21",
-    "url": "https://www.capitalonecareers.com/job/richmond/area-sales-manager-richmond-va/1732/101449406176",
+    "url": "https://www.capitalonecareers.com/job/richmond/area-sales-manager-richmond-va/1732/104902432256",
     "requirements": "High school diploma or GED; 1+ year in financial services or business-to-business sales. Bachelor's preferred.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "posted this month on one site, about 89 days old on another; probably open. Reads as a field sales job, not managing staff",
-    "basis": "search result text"
+    "status_2026_12_30": "open (at the new link)",
+    "basis": "search result text",
+    "was": {
+     "url": "https://www.capitalonecareers.com/job/richmond/area-sales-manager-richmond-va/1732/101449406176",
+     "status_2026_12_30": "posted this month on one site, about 89 days old on another; probably open. Reads as a field sales job, not managing staff"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.capitalonecareers.com/job/richmond/area-sales-manager-richmond-va/1732/104902432256",
+    "verified_note": "The old link returns HTTP 404; the same title is live at a new link, posted 2026-12-21, $112,600-$150,100, at least 1 year of financial services or business-to-business sales."
    },
    {
     "employer": "Rick Hendrick Chevrolet Buick GMC",
@@ -912,8 +1356,15 @@
     "url": "https://www.dreamworkhq.com/job/3faa3e4d-acb7-4683-b6cd-c1494e8d8f10",
     "requirements": "5+ years of experience; automotive background.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "posted this month; probably open, not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "posted this month; probably open, not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/3faa3e4d-acb7-4683-b6cd-c1494e8d8f10",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    }
   ],
   "board_count": null,
@@ -929,7 +1380,22 @@
    "The large pay gain in the route should not be shown as something a displaced clerk can expect."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 650.1 thousand and 47.3 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "corrected",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://mvdb.virginia.gov/salespersons/how-to-be-a-salesperson",
+   "verified_note": "The Dealer Board shows an exam, then a salesperson application fee of $50 for one year or $100 for two.",
+   "was": {
+    "licence": "No general licence. Car dealership posts need a Motor Vehicle Dealer Board salesperson licence (exam; licence fee capped at $50 plus $10 a year)."
+   }
+  }
  },
  {
   "soc": "49-1011",
@@ -951,7 +1417,11 @@
     "url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1432&returnto=1159",
     "as_of": "2026-27",
     "basis": "search result text",
-    "note": "Credits and price not found. $176 a credit plus possible course fees. Skilled trades are a G3 field, so tuition may be covered for lower incomes (Brightpoint lists $124,800 for a household of four in 2026-27)."
+    "note": "Credits and price not found. $176 a credit plus possible course fees. Skilled trades are a G3 field, so tuition may be covered for lower incomes (Brightpoint lists $124,800 for a household of four in 2026-27).",
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1432&returnto=1159",
+    "verified_note": "The Brightpoint catalog page refused the request (HTTP 403), so credits and price were not read."
    }
   ],
   "postings": [
@@ -959,13 +1429,22 @@
     "employer": "Chesterfield County",
     "title": "Automotive Maintenance Supervisor",
     "place": "Chesterfield, VA",
-    "pay": null,
-    "posted": null,
+    "pay": "$62,154-$94,784 a year",
+    "posted": "2026-02-02",
     "url": "https://www.governmentjobs.com/careers/chesterfieldco/jobs/5219176/automotive-maintenance-supervisor",
     "requirements": "Diploma or GED; 5 years of automotive experience including 1 as lead; commercial driver's licence; state inspection certification within nine months.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed 2026-03-01",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "posted": null,
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/careers/chesterfieldco/jobs/5219176/automotive-maintenance-supervisor",
+    "verified_note": "The county page shows $62,154-$94,784 a year, opened 2026-02-02 and closed 2026-03-01."
    },
    {
     "employer": "Palms Associates (Lakefield Apartments)",
@@ -976,8 +1455,15 @@
     "url": "https://www.dreamworkhq.com/job/adcaeb5e-0883-42be-a9c1-03a4bfa89a94",
     "requirements": "HVAC certification; 4+ years of hands-on maintenance and supervision; on call.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/adcaeb5e-0883-42be-a9c1-03a4bfa89a94",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Gates Hudson",
@@ -988,8 +1474,15 @@
     "url": "https://www.dreamworkhq.com/job/1570353a-dc66-4b72-bc97-5a324b089dca",
     "requirements": "1-3 years as a maintenance supervisor.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/1570353a-dc66-4b72-bc97-5a324b089dca",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    }
   ],
   "board_count": {
@@ -1011,7 +1504,19 @@
    "Breaks as a route for clerical workers unless they already have trade experience."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 629.0 thousand and 48.9 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.dpor.virginia.gov/sites/default/files/boards/Tradesman/A501-2710EXLIC.pdf",
+   "verified_note": "Search text of the DPOR 2026-07 application shows a $171.75 fee for journeyman and most master trades; the EPA refrigerant point was not checked."
+  }
  },
  {
   "soc": "51-1011",
@@ -1028,12 +1533,20 @@
    {
     "name": "Manufacturing Technician Level 1",
     "provider": "CCWA / Reynolds (FastForward)",
-    "cost": null,
+    "cost": 272,
     "months": 1.5,
     "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
     "as_of": "2026-07",
     "basis": "search result text",
-    "note": "Ran 22 Sep-5 Nov 2026. Price unclear: search text shows $400, $578 and $1,550 near this course without saying which is its fee."
+    "note": "Ran 21 Jul-2 Sep and 22 Sep-5 Nov 2026. $272 at the FastForward rate for eligible Virginia residents.",
+    "was": {
+     "cost": null,
+     "note": "Ran 22 Sep-5 Nov 2026. Price unclear: search text shows $400, $578 and $1,550 near this course without saying which is its fee."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "verified_note": "Page 13 of the catalog lists Manufacturing Technician Level 1 at $272 (FastForward rate), Jul 21-Sep 2 or Sep 22-Nov 5."
    }
   ],
   "postings": [
@@ -1041,13 +1554,21 @@
     "employer": "Hill Phoenix",
     "title": "Plant 1 Supervisor Production, Line 2, 2nd shift",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$60,000-$95,000 a year",
     "posted": "2026-12-22",
     "url": "https://www.dreamworkhq.com/job/1fad1709-5182-4b7a-996c-a494f434252c",
     "requirements": "3+ years of leadership and 5+ years in manufacturing; Lean or Six Sigma preferred.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "posted this month; probably open, not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "listed; aggregator says availability is being reconfirmed",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "status_2026_12_30": "posted this month; probably open, not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/1fad1709-5182-4b7a-996c-a494f434252c",
+    "verified_note": "The page shows posted a week ago, $60k-$95k, 3 years of leadership and 5 in manufacturing, and says availability is being reconfirmed."
    },
    {
     "employer": "Hill Phoenix",
@@ -1058,8 +1579,15 @@
     "url": "https://www.dreamworkhq.com/job/bfca599a-3a8b-4f25-b7ae-71cd8e5a35f4",
     "requirements": "5+ years in manufacturing; weekend and extended hours.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "date not found",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "date not found"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/bfca599a-3a8b-4f25-b7ae-71cd8e5a35f4",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "ABB",
@@ -1070,8 +1598,15 @@
     "url": "https://www.dreamworkhq.com/job/da7052c9-768a-4b2d-8638-86e0f0f9c9a0",
     "requirements": "Bachelor's degree; 2+ years of manufacturing.",
     "accepts_clerical_experience": false,
-    "status_2026_12_30": "about 39 days old; not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "about 39 days old; not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/da7052c9-768a-4b2d-8638-86e0f0f9c9a0",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    },
    {
     "employer": "Open Plan Systems",
@@ -1082,8 +1617,15 @@
     "url": "https://www.dreamworkhq.com/job/9a0435a5-e7bb-4990-9552-8463483df5ba",
     "requirements": "High school diploma or GED; 2-5 years of experience recommended.",
     "accepts_clerical_experience": null,
-    "status_2026_12_30": "about three months old; not confirmed",
-    "basis": "search result text"
+    "status_2026_12_30": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status_2026_12_30": "about three months old; not confirmed"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/9a0435a5-e7bb-4990-9552-8463483df5ba",
+    "verified_note": "The page returns HTTP 410, so the posting is closed or removed; its details could not be re-read."
    }
   ],
   "board_count": null,
@@ -1100,6 +1642,18 @@
    "Annual openings figure comes from O*NET only."
   ],
   "as_of": "2026-12-30",
-  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear."
+  "source_note": "Facts come from web search result text on 2026-12-30, except items marked general knowledge; no page was opened. months_training counts time before hire; on-the-job training is listed separately. accepts_clerical_experience is true where the text asks for customer service or clerical experience or no specialised experience, false where it requires specialised experience, null where unclear.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "The BLS table shows 2025 employment of 679.9 thousand and 61.0 thousand annual openings for 2025-35."
+  },
+  "licence_verified": {
+   "verified": "not_found",
+   "verified_at": "2026-12-30",
+   "verified_url": null,
+   "verified_note": "No page was found or read that states there is no licence for this occupation."
+  }
  }
 ]

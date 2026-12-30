@@ -29,7 +29,7 @@ src,dst,openings_est,months_min,short_entry,blocked,usable
 23-2011,13-1031,100.0,0.0,True,False,False
 23-2011,33-3021,30.0,,False,False,False
 23-2011,43-6012,60.0,0.0,True,False,False
-29-2072,29-1141,820.0,20.0,True,False,True
+29-2072,29-1141,820.0,24.0,True,False,True
 29-2072,13-1041,220.0,0.0,True,False,True
 29-2072,29-1171,130.0,78.0,False,False,False
 29-2072,11-9111,170.0,24.0,True,False,False
@@ -60,7 +60,7 @@ src,dst,openings_est,months_min,short_entry,blocked,usable
 43-9021,43-3051,40.0,0.0,True,False,False
 43-9021,43-5053,80.0,0.0,True,False,True
 43-9021,43-5071,330.0,0.0,True,False,False
-29-9021,29-1141,820.0,20.0,True,False,True
+29-9021,29-1141,820.0,24.0,True,False,True
 29-9021,13-1041,220.0,0.0,True,False,True
 29-9021,11-9199,160.0,48.0,False,False,False
 29-9021,11-9111,170.0,24.0,True,False,False

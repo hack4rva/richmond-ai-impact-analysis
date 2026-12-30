@@ -3,11 +3,11 @@
   "soc": "29-1141",
   "title": "Registered Nurses",
   "entry_education": "Bachelor's degree is BLS's typical entry education; no on-the-job training. In Virginia an associate degree in nursing also leads to the licence, and the Richmond postings found accept it.",
-  "months_training_min": 20,
+  "months_training_min": 24,
   "months_training_max": 36,
   "cost_min": 12600,
   "cost_max": 17000,
-  "estimate_basis": "Community college route only: 67 credits x $187.60 = $12,569, plus about $4,000 of programme items from an older Reynolds catalogue total. 4 to 5 semesters, plus time for prerequisites and waiting for a place. The Bon Secours BSN costs much more.",
+  "estimate_basis": "Community college route only: 67 credits x $187.60 = $12,569, plus about $4,000 of programme items from an older Reynolds catalogue total. 4 to 5 semesters, plus time for prerequisites and waiting for a place. The Bon Secours BSN costs much more. [Checked 2026-12-30: Brightpoint calls its programme two years, so the minimum is 24 months, not 20.]",
   "licence": "Licence required: Virginia Board of Nursing, approved programme plus the NCLEX-RN exam; exam application fee $190. A complete applicant with a Board letter may practise while waiting to test.",
   "training": [
    {
@@ -17,16 +17,27 @@
     "months": 24,
     "url": "https://www.reynolds.edu/programs/program-pages/nursing-aas.html",
     "as_of": "2026-27 academic year",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.reynolds.edu/programs/program-pages/nursing-aas.html",
+    "verified_note": "The page says 67 credit hours, 2 years (5 full-time semesters) and $187.60 per credit in-state."
    },
    {
     "name": "Nursing AAS, 67 credits",
     "provider": "Brightpoint Community College",
     "cost": "G3 eligible; its own price was not found",
-    "months": 20,
+    "months": 24,
     "url": "https://www.brightpoint.edu/majors/nursing-aas",
     "as_of": null,
-    "basis": "search result text"
+    "basis": "search result text",
+    "was": {
+     "months": 20
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.brightpoint.edu/preview_degree_planner.php?catoid=12&poid=1467&returnto=1159&print",
+    "verified_note": "The programme page calls it a two-year degree (not 20 months) and the degree planner shows 67 minimum credits; no price is shown."
    },
    {
     "name": "BSN",
@@ -35,7 +46,11 @@
     "months": null,
     "url": "https://www.bsmcon.edu/sites/default/files/assets/files/CON%20BSN%20Tuition%20%26%20Fees%2026-27_0.pdf",
     "as_of": "2026-03-27",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.bsmcon.edu/sites/default/files/assets/files/CON%20BSN%20Tuition%20%26%20Fees%2026-27_0.pdf",
+    "verified_note": "The 2026-27 sheet shows $525 tuition and $100 fees per credit; it also totals the 120-credit pre-licensure BSN at $46,250 in tuition and fees."
    }
   ],
   "postings": [
@@ -43,25 +58,41 @@
     "employer": "HCA Virginia, Johnston-Willis Hospital",
     "title": "New Grad RN Resident, Neuroscience Unit",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$32.14 to $48.20 an hour (HCA estimate)",
     "posted": "2026-10-15",
     "url": "https://careers.hcahealthcare.com/jobs/18005043-new-grad-rn-resident-neuroscience-unit",
     "requirements": "Associate or bachelor's degree in nursing; RN licence or graduate nurse status; BLS within 30 days; no experience required",
     "accepts_clerical_experience": null,
-    "status": "Flexible start dates stated. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "status": "Flexible start dates stated. Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/18005043-new-grad-rn-resident-neuroscience-unit",
+    "verified_note": "The posting shows an HCA hourly wage estimate of $32.14 to $48.20 and the stated requirements, with no closed notice; no posting date is shown, so 2026-10-15 is unconfirmed."
    },
    {
     "employer": "VCU Health",
     "title": "New Graduate RN, Cellular Immunotherapies and Transplant Inpatient Unit",
     "place": "Richmond, VA",
     "pay": "$34.00 to $49.50 an hour (Clinical Nurse I)",
-    "posted": "About four months before the search",
+    "posted": "2026-12-09",
     "url": "https://careers.vcuhealth.org/us/en/job/R45854/New-Graduate-Registered-Nurse-RN-Cellular-Immunotherapies-and-Transplant-Inpatient-Unit-Rotating",
     "requirements": "RN licence; diploma or associate degree in nursing; RNs without a bachelor's must start an RN-to-BSN within two years",
     "accepts_clerical_experience": null,
-    "status": "Bonus deadline of 2026-10-31 has passed. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open (bonus for offers accepted by 2026-12-31)",
+    "basis": "search result text",
+    "was": {
+     "posted": "About four months before the search",
+     "status": "Bonus deadline of 2026-10-31 has passed. Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R45854/New-Graduate-Registered-Nurse-RN-Cellular-Immunotherapies-and-Transplant-Inpatient-Unit-Rotating",
+    "verified_note": "The live page shows posted 2026-12-09, $34.00 to $49.50 for Clinical Nurse I and a $2,000 bonus for offers accepted by 2026-12-31."
    },
    {
     "employer": "HCA Healthcare",
@@ -72,32 +103,57 @@
     "url": "https://hirevets.shrm.org/jobs/new-grad-rn-residency/6a6af0f3c091e5714ea75584",
     "requirements": "New nursing graduates",
     "accepts_clerical_experience": null,
-    "status": "Aggregator copy; which listing states the pay is not certain. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Aggregator copy; which listing states the pay is not certain. Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://hirevets.shrm.org/jobs/new-grad-rn-residency/6a6af0f3c091e5714ea75584",
+    "verified_note": "The aggregator now says \"Job not found or is no longer active\", so pay and posting date cannot be checked; HCA has its own 2027 residency posting at careers.hcahealthcare.com/jobs/18022687-new-grad-rn-residency (seen in search, not opened)."
    },
    {
     "employer": "HCA Virginia, Johnston-Willis Hospital",
     "title": "New Grad RN Resident",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$32.14 to $48.20 an hour (HCA estimate)",
     "posted": null,
     "url": "https://careers.hcahealthcare.com/jobs/17014979-new-grad-rn-resident",
     "requirements": "Associate or bachelor's degree in nursing; RN licence or graduate nurse status; BLS within 30 days; ACLS within one year",
     "accepts_clerical_experience": null,
-    "status": "Mentions 2025 to 2026 start dates, so may be old. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused the fetch (403); a cached copy dated 2026-12-07 showed no closed notice",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "status": "Mentions 2025 to 2026 start dates, so may be old. Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/17014979-new-grad-rn-resident",
+    "verified_note": "A cached copy shows the requirements, text about hiring for 2025 and 2026 residencies and an estimate of $32.14 to $48.20 an hour."
    },
    {
     "employer": "VCU Health",
     "title": "New Graduate RN, Cardiology (R46373)",
     "place": "Richmond, VA",
-    "pay": null,
-    "posted": null,
-    "url": null,
+    "pay": "$34.00 to $49.50 an hour (Clinical Nurse I)",
+    "posted": "2026-12-22",
+    "url": "https://careers.vcuhealth.org/us/en/job/R46373/New-Graduate-RN-Cardiology-Rotating",
     "requirements": "New graduates; cohorts January, February and March 2027",
     "accepts_clerical_experience": null,
-    "status": "Seen only in a results listing, so no posting link. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open",
+    "basis": "search result text",
+    "was": {
+     "url": null,
+     "posted": null,
+     "pay": null,
+     "status": "Seen only in a results listing, so no posting link. Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R46373/New-Graduate-RN-Cardiology-Rotating",
+    "verified_note": "The posting is live with January to March 2027 cohorts, posted date 2026-12-22, and Clinical Nurse I pay of $34.00 to $49.50 (read from the page data)."
    }
   ],
   "board_count": {
@@ -115,7 +171,16 @@
    "entry associate degree accepted by employers",
    "Reynolds tuition rate"
   ],
-  "plain_note": "Demand is large and new graduates are hired, but you must first get into a nursing programme, finish science prerequisites and about two years of study with clinical shifts, and pass a licence exam."
+  "plain_note": "Demand is large and new graduates are hired, but you must first get into a nursing programme, finish science prerequisites and about two years of study with clinical shifts, and pass a licence exam.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 3,465,400 employed and 180,800 openings a year. Licence confirmed: 18VAC90-19-30 lists the $190 RN exam application and 18VAC90-19-110 allows practice with a Board authorization letter, for up to 90 days."
+  },
+  "was_totals": {
+   "months_training_min": 20
+  }
  },
  {
   "soc": "29-1171",
@@ -135,7 +200,11 @@
     "months": 42,
     "url": "https://nursing.vcu.edu/academics/dnp/family-nurse-practitioner/",
     "as_of": "2026-27 bulletin",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://nursing.vcu.edu/academics/dnp/family-nurse-practitioner/",
+    "verified_note": "The page says part-time, three and a half years, ten semesters, and the 2026-27 bulletin (seen by search) gives 65 credits; no price is shown and fall 2026 admission is closed."
    }
   ],
   "postings": [
@@ -148,8 +217,15 @@
     "url": "https://careers.hcahealthcare.com/jobs/15762370-primary-care-advanced-practice-provider",
     "requirements": "Board certified; at least 2 years of experience; Virginia licence or able to get one",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused the fetch (403); a cached copy dated 2025-09-13 showed no closed notice",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/15762370-primary-care-advanced-practice-provider",
+    "verified_note": "A cached copy from 2025-09-13 shows board certification, 2 years of experience and Virginia licensure; it is too old to show whether the job is still open."
    },
    {
     "employer": "HCA Virginia, Parham Doctors' Hospital",
@@ -160,8 +236,15 @@
     "url": "https://careers.hcahealthcare.com/jobs/12417972-outpatient-employed-bariatric-surgery-app-opportunity-in-richmond-virginia",
     "requirements": "Board certification; bariatric or weight-loss experience preferred",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused the fetch (403); a cached copy dated 2026-10-15 showed no closed notice",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/12417972-outpatient-employed-bariatric-surgery-app-opportunity-in-richmond-virginia",
+    "verified_note": "A cached copy, now titled Surgery Bariatric Nurse Practitioner, shows board certification required and bariatric experience preferred."
    },
    {
     "employer": "Virginia Department of Health, Richmond City Health District",
@@ -172,8 +255,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/certified-nurse-practitioner-senior-richmond-virginia-united-states",
     "requirements": "Experienced NP",
     "accepts_clerical_experience": false,
-    "status": "Closed 2026-06-19",
-    "basis": "search result text"
+    "status": "closed 2026-06-26",
+    "basis": "search result text",
+    "was": {
+     "status": "Closed 2026-06-19"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/certified-nurse-practitioner-senior-richmond-virginia-united-states",
+    "verified_note": "A cached copy shows hiring range $85,828 to $114,876 and closing date 2026-06-26, not 06-19."
    }
   ],
   "board_count": {
@@ -189,7 +279,13 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "This is a second career step for people who are already registered nurses, so from an office or computer job it means roughly six to eight years of study; it is not a realistic direct move."
+  "plain_note": "This is a second career step for people who are already registered nurses, so from an office or computer job it means roughly six to eight years of study; it is not a realistic direct move.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 336,300 employed and 29,400 openings a year. Licence confirmed: 18VAC90-30-86 sets three years (1,800 hours a year) before autonomous practice."
+  }
  },
  {
   "soc": "29-1071",
@@ -197,19 +293,28 @@
   "entry_education": "Master's degree (basis: general knowledge, unverified)",
   "months_training_min": 51,
   "months_training_max": 75,
-  "cost_min": 119974,
+  "cost_min": 136897,
   "cost_max": 159194,
-  "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then a 27-month programme: $90,780 tuition + $1,100 equipment (school's class of 2027 sheet) or $123,268 (third-party profile). Upper end adds time to build patient care hours. Living costs excluded.",
+  "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then a 27-month programme: $90,780 tuition + $1,100 equipment (school's class of 2027 sheet) or $123,268 (third-party profile). Upper end adds time to build patient care hours. Living costs excluded. [Checked 2026-12-30: South University's official tuition is $107,703 (174 quarter credits), so the minimum is $28,094 + $107,703 + $1,100 = $136,897. The $123,268 upper figure matches the school's own total with fees.]",
   "licence": "Virginia Board of Medicine licence: accredited programme and NCCPA certification exam, then a practice agreement with a physician.",
   "training": [
    {
-    "name": "MS in Physician Assistant Studies, 89 credits",
+    "name": "MS in Physician Assistant Studies, 174 quarter credits",
     "provider": "South University, Richmond (Glen Allen)",
-    "cost": "$1,020 per credit, $90,780 tuition plus a $1,100 equipment fee and other fees; a third-party profile says $123,268 in all",
+    "cost": "$11,967 a quarter, $107,703 total tuition; $123,268 with registration, graduation, textbook, technology and clinical fees; plus about $1,100 for instruments and $225 for memberships",
     "months": 27,
     "url": "https://www.southuniversity.edu/richmond/physician-assistant-ms",
-    "as_of": "2025-26 rates",
-    "basis": "search result text"
+    "as_of": "Rates effective 2026-09-01",
+    "basis": "search result text",
+    "was": {
+     "name": "MS in Physician Assistant Studies, 89 credits",
+     "cost": "$1,020 per credit, $90,780 tuition plus a $1,100 equipment fee and other fees; a third-party profile says $123,268 in all",
+     "as_of": "2025-26 rates"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.southuniversity.edu/richmond/physician-assistant-ms",
+    "verified_note": "The page says 27 months, 174 quarter credits (not 89) and $107,703 tuition at $11,967 a quarter from 2026-09-01; with listed fees it is $123,268, plus about $1,325 for instruments and memberships."
    }
   ],
   "postings": [
@@ -222,8 +327,15 @@
     "url": "https://careers.hcahealthcare.com/jobs/15762370-primary-care-advanced-practice-provider",
     "requirements": "Board certified; at least 2 years of experience; Virginia licence or able to get one",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused the fetch (403); a cached copy dated 2025-09-13 showed no closed notice",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/15762370-primary-care-advanced-practice-provider",
+    "verified_note": "Same page as the nurse practitioner entry: cached 2025-09-13, too old to show status."
    },
    {
     "employer": "HCA Virginia, Parham Doctors' Hospital",
@@ -234,8 +346,15 @@
     "url": "https://careers.hcahealthcare.com/jobs/12417972-outpatient-employed-bariatric-surgery-app-opportunity-in-richmond-virginia",
     "requirements": "Board certification; bariatric or weight-loss experience preferred",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused the fetch (403); a cached copy dated 2026-10-15 showed no closed notice",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/12417972-outpatient-employed-bariatric-surgery-app-opportunity-in-richmond-virginia",
+    "verified_note": "Cached copy shows PA or NP, board certification required, bariatric experience preferred."
    }
   ],
   "board_count": null,
@@ -243,7 +362,16 @@
   "national_employment_2025": 168900,
   "national_openings_url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm",
   "confirmed_twice": [],
-  "plain_note": "You would need a bachelor's degree, science courses, patient care hours and a full-time 27-month programme costing over $90,000, and the openings found locally want licensed people with experience."
+  "plain_note": "You would need a bachelor's degree, science courses, patient care hours and a full-time 27-month programme costing over $90,000, and the openings found locally want licensed people with experience.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 168,900 employed and 11,500 openings a year. Licence confirmed: Code 54.1-2951.1 and following require the NCCPA exam and a practice agreement."
+  },
+  "was_totals": {
+   "cost_min": 119974
+  }
  },
  {
   "soc": "29-2031",
@@ -263,16 +391,27 @@
     "months": 1.5,
     "url": "https://ccwatraining.org/training-for-individuals/career-paths/healthcare/ekg-technician",
     "as_of": "Next class listed 2027-02-19 to 2027-04-03",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/training-for-individuals/career-paths/healthcare/ekg-technician",
+    "verified_note": "The page shows 70 hours, $1,800 and a class from 2027-02-19 to 2027-04-03, with help for the last third of tuition on application; the $1,300 catalogue price was not checked."
    },
    {
     "name": "BS in Clinical Radiation Sciences, sonography concentration",
     "provider": "VCU",
     "cost": "Programme price not found",
-    "months": null,
+    "months": 36,
     "url": "https://news.vcu.edu/article/VCU_to_offer_states_first_baccalaureate_concentration_in_sonography",
     "as_of": null,
-    "basis": "search result text"
+    "basis": "search result text",
+    "was": {
+     "months": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://news.vcu.edu/article/VCU_to_offer_states_first_baccalaureate_concentration_in_sonography",
+    "verified_note": "The VCU news article (an older one, about the first cohort) describes a three-year track for newcomers and a two-year track for certified radiologic technologists; no price is given."
    },
    {
     "name": "Invasive and Noninvasive Cardiovascular Technology (not commutable)",
@@ -281,7 +420,11 @@
     "months": 17,
     "url": "https://muschealth.org/health-professionals/education/cardiovascular-technology",
     "as_of": null,
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://muschealth.org/health-professionals/education/cardiovascular-technology",
+    "verified_note": "The page says $24,000 tuition for the 17-month programme."
    }
   ],
   "postings": [
@@ -294,20 +437,35 @@
     "url": "https://careers.bsmhealth.org/us/en/job/R280080/Monitor-Tech-St-Mary-s-Hospital",
     "requirements": "No education requirement; EKG or telemetry experience preferred, not required; pass an EKG rhythm exam by the end of orientation; 12-hour shifts",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.bsmhealth.org/us/en/job/R280080/Monitor-Tech-St-Mary-s-Hospital",
+    "verified_note": "The page returns 410 and says the job has been filled."
    },
    {
     "employer": "HCA Virginia, Chippenham Hospital",
     "title": "Monitor Technician",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$14.83 to $20.77 an hour (HCA estimate)",
     "posted": "2026-05-24",
     "url": "https://careers.hcahealthcare.com/jobs/17013991-monitor-technician",
     "requirements": "High school diploma or GED; EKG course and monitor exam preferred (another copy says required)",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed (page says no longer active)",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/17013991-monitor-technician",
+    "verified_note": "A cached copy says the posting is no longer active and shows an estimate of $14.83 to $20.77 an hour."
    },
    {
     "employer": "HCA Healthcare",
@@ -318,8 +476,15 @@
     "url": "https://hirevets.shrm.org/jobs/monitor-technician/6ab76904c16625258ca8235e",
     "requirements": "Working knowledge of heart rhythms; EKG course and monitor exam; monitor experience preferred",
     "accepts_clerical_experience": null,
-    "status": "Aggregator copy. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open on the aggregator; not checked with HCA",
+    "basis": "search result text",
+    "was": {
+     "status": "Aggregator copy. Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://hirevets.shrm.org/jobs/monitor-technician/6ab76904c16625258ca8235e",
+    "verified_note": "The aggregator page is still up, shows $14.83 to $17.80 and the requirements for Johnston-Willis, and says only \"published 3 months ago\", so no exact date."
    },
    {
     "employer": "HCA Healthcare (Chippenham Hospital per Indeed)",
@@ -330,20 +495,35 @@
     "url": "https://hirevets.shrm.org/jobs/ekg-technician/6aab8ddf7c5275bfc8f69303",
     "requirements": "High school diploma; six months of hospital patient care; BLS; EKG experience preferred",
     "accepts_clerical_experience": false,
-    "status": "Aggregator copy. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Aggregator copy. Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://hirevets.shrm.org/jobs/ekg-technician/6aab8ddf7c5275bfc8f69303",
+    "verified_note": "The aggregator now says the job is not found or no longer active, so pay, date and requirements cannot be checked."
    },
    {
     "employer": "VCU Health",
     "title": "Invasive Cardiovascular Tech I/II, EP Lab",
     "place": "Richmond, VA",
     "pay": "$31.42 to $61.09 an hour across levels I to III",
-    "posted": null,
+    "posted": "2026-12-15",
     "url": "https://careers.vcuhealth.org/us/en/job/R46242/Invasive-Cardiovascular-Tech-I-II-EP-Lab-Days",
     "requirements": "RCIS or RCES, or a health science graduate who gets one within two years",
     "accepts_clerical_experience": false,
-    "status": "Bonus deadline of 2026-10-31 has passed. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open (incentive for offers accepted before 2027-01-31)",
+    "basis": "search result text",
+    "was": {
+     "posted": null,
+     "status": "Bonus deadline of 2026-10-31 has passed. Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R46242/Invasive-Cardiovascular-Tech-I-II-EP-Lab-Days",
+    "verified_note": "The live page shows posted 2026-12-15, $31.42 to $61.09 and a $20,000 incentive for offers accepted before 2027-01-31."
    }
   ],
   "board_count": {
@@ -360,7 +540,13 @@
    "national_annual_openings",
    "Bon Secours Monitor Tech requirements"
   ],
-  "plain_note": "You can get in as a heart monitor or EKG technician with little or no training, but those jobs pay about $14 to $25 an hour; the pay that makes this route look good belongs to cath lab and echo jobs that need a specialist credential."
+  "plain_note": "You can get in as a heart monitor or EKG technician with little or no training, but those jobs pay about $14 to $25 an hour; the pay that makes this route look good belongs to cath lab and echo jobs that need a specialist credential.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 64,500 employed and 3,400 openings a year. The statement that no licence exists could not be confirmed from an official page."
+  }
  },
  {
   "soc": "29-2099",
@@ -380,7 +566,11 @@
     "months": null,
     "url": "https://support.aasm.org/a-step",
     "as_of": "2026",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://comprehensivesleepcare.com/a-step-course-overview/",
+    "verified_note": "A provider page confirms an 80-hour course but shows no price, so $3,000 to $3,500 is unconfirmed; the cited AASM help page returned 404 and Stanford describes 26 follow-on modules, not 14."
    },
    {
     "name": "On-the-job sleep technologist traineeship",
@@ -389,7 +579,11 @@
     "months": 18,
     "url": "https://careers.vcuhealth.org/us/en/job/R34455/Polysom-Tech-Trainee-Center-for-Sleep-Medicine-Nights",
     "as_of": null,
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R34455/Polysom-Tech-Trainee-Center-for-Sleep-Medicine-Nights",
+    "verified_note": "The VCU posting says the job has been filled; the 18-month limit matches 18VAC85-140-45 (licence needed after 18 months of traineeship)."
    }
   ],
   "postings": [
@@ -402,8 +596,15 @@
     "url": null,
     "requirements": "Basic computer skills and ability to learn sleep lab software; CPR within 30 days; sleep technologist credential (RPSGT) within 12 months of hire",
     "accepts_clerical_experience": null,
-    "status": "Seen only on job board results pages from about April to July 2026, so no posting link. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: no page could be opened; an ADP listing seen in search showed a trainee opening",
+    "basis": "search result text",
+    "was": {
+     "status": "Seen only on job board results pages from about April to July 2026, so no posting link. Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.linkedin.com/jobs/view/sleep-technologist-trainee-at-pulmonary-associates-of-richmond-4443879995",
+    "verified_note": "Search text of a LinkedIn copy confirms the credential within 12 months, but no page showed $20 to $22 (a search summary of other copies reported $25.25 to $34.75, not opened)."
    },
    {
     "employer": "VCU Health",
@@ -414,8 +615,15 @@
     "url": "https://careers.vcuhealth.org/us/en/job/R34455/Polysom-Tech-Trainee-Center-for-Sleep-Medicine-Nights",
     "requirements": "High school diploma or college transcript; BLS; basic PC skills; one year of healthcare work preferred; Virginia sleep technologist licence within 18 months",
     "accepts_clerical_experience": null,
-    "status": "Low job number suggests an older posting. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Low job number suggests an older posting. Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R34455/Polysom-Tech-Trainee-Center-for-Sleep-Medicine-Nights",
+    "verified_note": "The page returns 410: the job has been filled."
    },
    {
     "employer": "VCU Health",
@@ -426,8 +634,15 @@
     "url": "https://careers.vcuhealth.org/us/en/job/R45433/Polysom-Tech-Trainee-Pediatric-Sleep-Center-Nights",
     "requirements": "High school diploma or college transcript; a job board copy says an accredited sleep programme is required",
     "accepts_clerical_experience": null,
-    "status": "Sources disagree on requirements and pay. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Sources disagree on requirements and pay. Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R45433/Polysom-Tech-Trainee-Pediatric-Sleep-Center-Nights",
+    "verified_note": "The page returns 410: the job has been filled, and the posting date cannot be checked."
    },
    {
     "employer": "VCU Health",
@@ -438,8 +653,15 @@
     "url": "https://careers.vcuhealth.org/us/en/job/R41388/EEG-Technologist-Electroneurodiagnostics",
     "requirements": "High school diploma or equivalent; BLS. Similar VCU entry jobs also ask for a year of patient care or six months in a supervised programme",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R41388/EEG-Technologist-Electroneurodiagnostics",
+    "verified_note": "The page returns 410: the job has been filled."
    },
    {
     "employer": "Atlantic Vision Partners",
@@ -450,8 +672,15 @@
     "url": "https://www.dreamworkhq.com/job/30eca4a4-13d3-4ae5-b8e2-7a65d652845e",
     "requirements": "On-site training and paid certification; no experience requirement seen in the Richmond copies, though a Forest, VA copy asks for two years",
     "accepts_clerical_experience": null,
-    "status": "Freshest entry posting found. A neighbouring job: ophthalmic technicians are normally coded 29-2057, not 29-2099 (general knowledge, unverified).",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Freshest entry posting found. A neighbouring job: ophthalmic technicians are normally coded 29-2057, not 29-2099 (general knowledge, unverified)."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.dreamworkhq.com/job/30eca4a4-13d3-4ae5-b8e2-7a65d652845e",
+    "verified_note": "The page returns 410; search found other Atlantic Vision Partners technician ads at $17 to $22 but not this Richmond one."
    }
   ],
   "board_count": null,
@@ -463,7 +692,13 @@
    "entry_education",
    "trainee exemption from licence"
   ],
-  "plain_note": "This is a label for many small jobs, not one job: a sleep technologist traineeship is the clearest way in for someone with office skills, but expect night shifts, few openings and a credential to earn within 12 to 18 months."
+  "plain_note": "This is a label for many small jobs, not one job: a sleep technologist traineeship is the clearest way in for someone with office skills, but expect night shifts, few openings and a credential to earn within 12 to 18 months.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 185,600 employed and 12,400 openings a year. Sleep licence and trainee exemption confirmed in Code 54.1-2957.15 and 18VAC85-140-45; no page confirms the EEG or patient representative statement."
+  }
  },
  {
   "soc": "11-9111",
@@ -483,7 +718,11 @@
     "months": 24,
     "url": "https://www.vcu.edu/online/programs/bs-health-services/",
     "as_of": "2026-27 academic year",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.vcu.edu/online/programs/bs-health-services/",
+    "verified_note": "The page offers the B.S. online and sfs.vcu.edu shows 2026-27 resident tuition of $14,047 ($17,963 with fees per VCU News); the 24-month length is not stated on the programme page."
    },
    {
     "name": "MS in Health Administration, hybrid",
@@ -492,7 +731,11 @@
     "months": 22,
     "url": "https://ha.chp.vcu.edu/programs/msha-program/",
     "as_of": "Undated, probably old",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ha.chp.vcu.edu/programs/msha-program/",
+    "verified_note": "The page says 22 months and about $47,000 in-state tuition, and asks for 3 to 5 years of experience."
    }
   ],
   "postings": [
@@ -505,20 +748,35 @@
     "url": "https://careers.hcahealthcare.com/jobs/18389182-practice-manager-iii",
     "requirements": "Bachelor's in health or business administration, or equivalent education and experience; three to five years in healthcare or a clinic",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/18389182-practice-manager-iii",
+    "verified_note": "The posting shows $70,408 to $112,736 and the stated education and experience, with no closed notice."
    },
    {
     "employer": "HCA Virginia, Commonwealth OB/GYN Specialists",
     "title": "Practice Manager",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$53,560 to $85,800 (HCA estimate)",
     "posted": "2026-01-15",
     "url": "https://careers.hcahealthcare.com/jobs/17223037-practice-manager",
     "requirements": "At least three years in healthcare; bachelor's preferred, experience can substitute",
     "accepts_clerical_experience": null,
-    "status": "Nearly a year old. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed (page says no longer active)",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "status": "Nearly a year old. Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/17223037-practice-manager",
+    "verified_note": "The page says the posting is no longer active; it showed $53,560 to $85,800."
    },
    {
     "employer": "Bon Secours, Tuckahoe Orthopaedics and Physical Therapy",
@@ -529,32 +787,55 @@
     "url": "https://careers.bsmhealth.org/us/en/job/R221578/Practice-Manager-%C2%A0Physician-Office-Tuckahoe-Orthopaedics-Physical-Therapy",
     "requirements": "Associate degree in management or related; medical records system and billing knowledge; bachelor's and one to three years of leadership preferred",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.bsmhealth.org/us/en/job/R221578/Practice-Manager-%C2%A0Physician-Office-Tuckahoe-Orthopaedics-Physical-Therapy",
+    "verified_note": "The page returns 410: the job has been filled."
    },
    {
     "employer": "HCA Virginia, Chippenham Hospital",
     "title": "Patient Access Manager",
     "place": "Richmond, VA",
     "pay": null,
-    "posted": "2026-02-18",
+    "posted": "2026-01-20",
     "url": "https://careers.hcahealthcare.com/jobs/17241954-patient-access-manager",
     "requirements": "Bachelor's in business or equivalent work experience; three years in the area, two of them in healthcare management",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused the fetch (403); a cached copy dated 2026-02-21 showed no closed notice",
+    "basis": "search result text",
+    "was": {
+     "posted": "2026-02-18",
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/17241954-patient-access-manager",
+    "verified_note": "A cached copy gives posting start date 2026-01-20, not 02-18, with the stated requirements."
    },
    {
     "employer": "VCU Health",
     "title": "Patient Access Supervisor, One Capital Square, Remote",
     "place": "Richmond, VA",
     "pay": null,
-    "posted": null,
+    "posted": "2026-09-07",
     "url": "https://bebee.com/us/jobs/patient-access-supervisor-one-capital-square-remote-vcu-health-va--appcast-13509_81494488",
     "requirements": "One year as a supervisor or manager plus two years of healthcare patient scheduling or registration",
     "accepts_clerical_experience": true,
-    "status": "Aggregator copy, probably closed 2026-10-20. A stepping-stone supervisor job, probably not coded 11-9111; the clerical experience must be in healthcare.",
-    "basis": "search result text"
+    "status": "unknown: aggregator copy still up; employer listing not found",
+    "basis": "search result text",
+    "was": {
+     "posted": null,
+     "status": "Aggregator copy, probably closed 2026-10-20. A stepping-stone supervisor job, probably not coded 11-9111; the clerical experience must be in healthcare."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://bebee.com/us/jobs/patient-access-supervisor-one-capital-square-remote-vcu-health-va--appcast-13509_81494488",
+    "verified_note": "The aggregator shows date 2026-09-07 and requires 1 or more years supervising plus 2 years of healthcare scheduling or registration; it shows nothing about closing on 2026-10-20."
    }
   ],
   "board_count": {
@@ -564,13 +845,20 @@
    "as_of": "2026-12",
    "note": "Includes dental and other practices."
   },
-  "national_annual_openings": 62100,
+  "national_annual_openings": 62300,
   "national_employment_2025": 640400,
   "national_openings_url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
   "confirmed_twice": [
    "national_annual_openings (62,100 and 62,300 seen)"
   ],
-  "plain_note": "Practice manager jobs exist at about $70,000 and up, but nearly all want three or more years inside healthcare, so the realistic path is a front-desk, scheduling or billing job first, then supervisor, then manager."
+  "plain_note": "Practice manager jobs exist at about $70,000 and up, but nearly all want three or more years inside healthcare, so the realistic path is a front-desk, scheduling or billing job first, then supervisor, then manager.",
+  "was_openings": 62100,
+  "occupation_verified": {
+   "verified": "corrected",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 shows 640,400 employed and 62,300 openings a year, not 62,100. Code 54.1-3102 confirms nursing home and assisted living administrator licences."
+  }
  },
  {
   "soc": "29-1127",
@@ -578,28 +866,45 @@
   "entry_education": "Master's degree; supervised clinical fellowship after it (basis: general knowledge, unverified)",
   "months_training_min": 57,
   "months_training_max": 69,
-  "cost_min": 50619,
+  "cost_min": 52124,
   "cost_max": 80554,
-  "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then about 24 to 36 months for the master's and 9 for the clinical fellowship (durations: general knowledge, unverified). Master's cost runs from $22,525 to $44,628 because sources disagree. Someone who already has a bachelor's skips the first part.",
+  "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then about 24 to 36 months for the master's and 9 for the clinical fellowship (durations: general knowledge, unverified). Master's cost runs from $22,525 to $44,628 because sources disagree. Someone who already has a bachelor's skips the first part. [Checked 2026-12-30: Longwood's official figure is $25,707, so the lowest master's figure is now JMU's unconfirmed $24,030: $28,094 + $24,030 = $52,124. JMU is not taking applications now.]",
   "licence": "Virginia Board of Audiology and Speech-Language Pathology licence. A provisional licence covers the supervised clinical fellowship; a school-only licence is open to people with a master's in the field.",
   "training": [
    {
     "name": "MS in Speech-Language Pathology, online",
     "provider": "James Madison University",
     "cost": "$24,030 in-state per a third-party comparison; another site says $44,628; requires a six-week placement in Harrisonburg",
-    "months": null,
+    "months": 36,
     "url": "https://www.jmu.edu/chbs/csd/online_ms/",
-    "as_of": "2026-27, third-party",
-    "basis": "search result text"
+    "as_of": "Not accepting applications as of 2026-12-30; cost figures third-party",
+    "basis": "search result text",
+    "was": {
+     "months": null,
+     "as_of": "2026-27, third-party"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jmu.edu/chbs/csd/online_ms/",
+    "verified_note": "The page says three years (9 semesters) and that the programme is not accepting applications at this time; neither $24,030 nor $44,628 appears on it."
    },
    {
     "name": "MS in Speech-Language Pathology",
     "provider": "Longwood University",
-    "cost": "$22,525 in-state per a third-party comparison; another site says $44,537",
-    "months": null,
+    "cost": "$25,707 estimated in-state (53 credits at $485)",
+    "months": 24,
     "url": "https://www.longwood.edu/slp",
-    "as_of": "2026-27, third-party",
-    "basis": "search result text"
+    "as_of": "Current page, read 2026-12-30",
+    "basis": "search result text",
+    "was": {
+     "cost": "$22,525 in-state per a third-party comparison; another site says $44,537",
+     "months": null,
+     "as_of": "2026-27, third-party"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.longwood.edu/slp",
+    "verified_note": "The page says a two-year programme, 53 credits at $485 in-state, $25,707 estimated (five to six semesters with a CSD degree, eight to nine without)."
    }
   ],
   "postings": [
@@ -608,12 +913,20 @@
     "title": "Speech Therapist, Acute Care Pediatrics, PRN",
     "place": "Richmond, VA",
     "pay": "$60.00 an hour",
-    "posted": null,
+    "posted": "2026-12-09",
     "url": "https://careers.vcuhealth.org/us/en/job/R43558/Speech-Therapist-Acute-Care-Pediatrics-PRN",
     "requirements": "Master's; Virginia licence or eligible; ASHA certificate or clinical fellowship candidate",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open",
+    "basis": "search result text",
+    "was": {
+     "posted": null,
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.vcuhealth.org/us/en/job/R43558/Speech-Therapist-Acute-Care-Pediatrics-PRN",
+    "verified_note": "The live page shows posted 2026-12-09, $60.00 an hour and the stated requirements."
    },
    {
     "employer": "HCA Virginia, Johnston-Willis Hospital",
@@ -624,8 +937,15 @@
     "url": "https://careers.hcahealthcare.com/jobs/17012323-speech-therapist",
     "requirements": "Master's from an accredited programme; Virginia licence",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "open",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.hcahealthcare.com/jobs/17012323-speech-therapist",
+    "verified_note": "The posting shows $32.95 to $49.42, part-time, at Johnston-Willis with no closed notice."
    },
    {
     "employer": "Henrico County Public Schools",
@@ -637,7 +957,11 @@
     "requirements": null,
     "accepts_clerical_experience": false,
     "status": "Closed 2026-08-28",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.topschooljobs.org/job/2474667/speech-pathologist/?TrackID=10",
+    "verified_note": "A cached copy shows $63,134 minimum, posted 2026-08-13, closing 2026-08-28, BASLP licence required."
    }
   ],
   "board_count": {
@@ -653,7 +977,16 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "Jobs are plentiful and some employers take people in their first supervised year, but you need a specialised master's degree with competitive entry, so it suits people who already have a bachelor's and can study for two to three years."
+  "plain_note": "Jobs are plentiful and some employers take people in their first supervised year, but you need a specialised master's degree with competitive entry, so it suits people who already have a bachelor's and can study for two to three years.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 193,400 employed and 12,500 openings a year. Code 54.1-2603 and 54.1-2604 confirm the licence, the school-only licence and the provisional licence."
+  },
+  "was_totals": {
+   "cost_min": 50619
+  }
  },
  {
   "soc": "19-1041",
@@ -673,7 +1006,11 @@
     "months": null,
     "url": "https://bulletin.vcu.edu/graduate/p-health/public-health-mph-conc-epidemiology",
     "as_of": "2026-27 academic year",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://sfs.vcu.edu/financial-aid/how-aid-works/understanding-cost-of-attendance/",
+    "verified_note": "VCU lists $18,528 a year for resident master's students (half is $9,264), and the bulletin shows the MPH needs at least 45 credits."
    }
   ],
   "postings": [
@@ -686,20 +1023,36 @@
     "url": "https://www.jobs.virginia.gov/jobs/epidemiologist-richmond-virginia-united-states-ba4cd211-7e38-4425-a8d9-27b47fc8c14b",
     "requirements": "Training or experience in public health, epidemiology or biostatistics; statistical software; disease databases",
     "accepts_clerical_experience": false,
-    "status": "One search says valid to 2027-01-04, another says a posting with the same pay closed 2026-10-14; check at once.",
-    "basis": "search result text"
+    "status": "closed 2026-10-14",
+    "basis": "search result text",
+    "was": {
+     "status": "One search says valid to 2027-01-04, another says a posting with the same pay closed 2026-10-14; check at once."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/epidemiologist-richmond-virginia-united-states-ba4cd211-7e38-4425-a8d9-27b47fc8c14b",
+    "verified_note": "A cached copy shows the same pay and closing date 2026-10-14; no 2027-01-04 date appears."
    },
    {
     "employer": "Virginia Department of Health",
     "title": "Epidemiologist Mid-Level (Scientist II)",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$73,000 to $78,000",
     "posted": null,
     "url": "https://www.jobs.virginia.gov/jobs/epidemiologist-mid-level-respiratory-disease-and-vaccine-preventable-disease-richmond-virginia-united-states",
-    "requirements": null,
+    "requirements": "Training or experience in public health, epidemiology or biostatistics; statistical, survey and geospatial software",
     "accepts_clerical_experience": false,
-    "status": "Closed, apparently 2026-10-13",
-    "basis": "search result text"
+    "status": "closed 2026-10-13",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "requirements": null,
+     "status": "Closed, apparently 2026-10-13"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/epidemiologist-mid-level-respiratory-disease-and-vaccine-preventable-disease-richmond-virginia-united-states",
+    "verified_note": "A cached copy shows Scientist II, hiring range $73,000 to $78,000, closing 2026-10-13."
    }
   ],
   "board_count": null,
@@ -709,7 +1062,13 @@
   "confirmed_twice": [
    "national_employment_2025"
   ],
-  "plain_note": "This is a tiny field with about 100 jobs in the metro and mostly one employer, the state health department; health data experience helps, but you would normally need a master's in public health."
+  "plain_note": "This is a tiny field with about 100 jobs in the metro and mostly one employer, the state health department; health data experience helps, but you would normally need a master's in public health.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 12,800 employed and 800 openings a year. No-licence statement not confirmed from any source."
+  }
  },
  {
   "soc": "25-4022",
@@ -729,7 +1088,11 @@
     "months": null,
     "url": "https://online.odu.edu/programs/library-and-information-studies",
     "as_of": "Fall 2026 rates",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://online.odu.edu/academics/programs/library-and-information-studies",
+    "verified_note": "The page shows 30 credit hours, ALA accreditation and $672 per credit for Virginia residents."
    },
    {
     "name": "BS in Health Services, online, last two years",
@@ -738,7 +1101,11 @@
     "months": 24,
     "url": "https://www.vcu.edu/online/programs/bs-health-services/",
     "as_of": "2026-27 academic year",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.vcu.edu/online/programs/bs-health-services/",
+    "verified_note": "Same VCU page as for managers: online B.S. exists; tuition confirmed on sfs.vcu.edu; length not stated."
    }
   ],
   "postings": [
@@ -751,8 +1118,15 @@
     "url": "https://vcujobs.com/jobs/creative-technologies-librarian-vcu-main-campus-virginia-united-states",
     "requirements": "ALA-accredited graduate degree or a graduate degree in another suitable field",
     "accepts_clerical_experience": false,
-    "status": "Open until filled; review began 2026-11-30",
-    "basis": "search result text"
+    "status": "open",
+    "basis": "search result text",
+    "was": {
+     "status": "Open until filled; review began 2026-11-30"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://vcujobs.com/jobs/creative-technologies-librarian-vcu-main-campus-virginia-united-states",
+    "verified_note": "The live page says not less than $65,000, review from 2026-11-30 until filled; the posting date is not shown."
    },
    {
     "employer": "Chesterfield County Public Library",
@@ -763,8 +1137,15 @@
     "url": null,
     "requirements": "Not shown; the county's similar jobs ask for an ALA master's",
     "accepts_clerical_experience": null,
-    "status": "Reviews began 2026-12-14 for a mid to late January 2027 start. Seen only on the Virginia Library Association job list, so no posting link.",
-    "basis": "search result text"
+    "status": "closed or removed (not on the list today)",
+    "basis": "search result text",
+    "was": {
+     "status": "Reviews began 2026-12-14 for a mid to late January 2027 start. Seen only on the Virginia Library Association job list, so no posting link."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.vla.org/jobline",
+    "verified_note": "The job list shows only a part-time bilingual librarian ($29.88 to $35.12, deadline 2026-11-15), not an opening with review from 2026-12-14."
    },
    {
     "employer": "Henrico County Public Schools",
@@ -776,7 +1157,11 @@
     "requirements": "Current teaching certificate with library media endorsement; master's in library science preferred",
     "accepts_clerical_experience": false,
     "status": "Closed 2026-12-18",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.topschooljobs.org/job/2500671/middle-school-librarian-214-day-/?TrackID=10",
+    "verified_note": "A cached copy shows posted 2026-11-20, $61,683 to $85,645, closed 2026-12-18."
    },
    {
     "employer": "Chesterfield County Public Library",
@@ -787,8 +1172,15 @@
     "url": "https://www.vla.org/index.php?option=com_content&view=article&id=2985%3Aoutreach-librarian--chesterfield-public-library&catid=26%3Avirginialibraryassociation-jobline&Itemid=249",
     "requirements": "ALA master's, able to get the state certificate, one year of related experience; people short of the minimum may be hired as trainees at 5% less",
     "accepts_clerical_experience": null,
-    "status": "Closed 2026-07-19",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Closed 2026-07-19"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.vla.org/index.php?option=com_content&view=article&id=2985%3Aoutreach-librarian--chesterfield-public-library&catid=26%3Avirginialibraryassociation-jobline&Itemid=249",
+    "verified_note": "The cited page is gone (404); a search summary said the deadline was 2026-07-19 but no page was opened."
    },
    {
     "employer": "VCU Libraries",
@@ -799,8 +1191,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/a36c6ed2-b105-4511-87f1-d70b0de808be",
     "requirements": null,
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/a36c6ed2-b105-4511-87f1-d70b0de808be",
+    "verified_note": "The state page and the VCU Libraries page for this job both return 404."
    }
   ],
   "board_count": {
@@ -818,7 +1217,13 @@
    "national_employment_2025",
    "ALA master's needed for the state certificate"
   ],
-  "plain_note": "Secretarial skills get you library assistant work (about $17 to $23 an hour in Chesterfield), not a librarian post, which needs a master's degree by state rule in most public libraries, and only a few jobs come up at a time."
+  "plain_note": "Secretarial skills get you library assistant work (about $17 to $23 an hour in Chesterfield), not a librarian post, which needs a master's degree by state rule in most public libraries, and only a few jobs come up at a time.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 142,300 employed and 12,600 openings a year. Code 42.1-15.1 confirms the 15,000 threshold and exemptions; the school endorsement statement was not checked."
+  }
  },
  {
   "soc": "11-9032",
@@ -838,7 +1243,11 @@
     "months": null,
     "url": "https://bulletin.vcu.edu/graduate/school-education/educational-leadership/educational-leadership-med-concentration-administration-supervision/",
     "as_of": "2026-27 academic year",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://bulletin.vcu.edu/graduate/school-education/educational-leadership/educational-leadership-med-concentration-administration-supervision/",
+    "verified_note": "The bulletin says 33 credit hours and the FY2027 budget plan shows $834 per credit for off-campus master's students."
    }
   ],
   "postings": [
@@ -851,8 +1260,15 @@
     "url": "https://www.indeed.com/viewjob?jk=dc053c06c688f40e",
     "requirements": "Five years of full-time classroom teaching, two years of leadership, postgraduate professional licence with administration and supervision endorsement or eligible",
     "accepts_clerical_experience": false,
-    "status": "For the current school year. Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "unknown: live page refused (401)",
+    "basis": "search result text",
+    "was": {
+     "status": "For the current school year. Not confirmed open; check with the employer."
+    },
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.indeed.com/viewjob?jk=dc053c06c688f40e",
+    "verified_note": "Indeed refused today (401); a cached copy from 2026-02-11 showed posted 2026-02-02, open until filled, and an older salary of $85,566 to $131,589, so the recorded pay was left alone."
    }
   ],
   "board_count": null,
@@ -862,7 +1278,13 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "This is a promotion for experienced teachers: a middle school teacher needs a master's, an endorsement and three to five years in the classroom, and nobody can enter from an office job."
+  "plain_note": "This is a promotion for experienced teachers: a middle school teacher needs a master's, an endorsement and three to five years in the classroom, and nobody can enter from an office job.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 343,800 employed and 20,600 openings a year. 8VAC20-23-620 confirms master's, three years of experience and the school leaders assessment (there are also alternate routes)."
+  }
  },
  {
   "soc": "11-9033",
@@ -882,7 +1304,11 @@
     "months": null,
     "url": "https://bulletin.vcu.edu/graduate/school-education/educational-leadership/educational-leadership-med-concentration-higher-ed-admin/",
     "as_of": "2026-27 academic year",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://bulletin.vcu.edu/graduate/school-education/educational-leadership/educational-leadership-med-concentration-higher-ed-admin/",
+    "verified_note": "The bulletin says 30 credit hours and the FY2027 budget plan shows $834 per credit."
    }
   ],
   "postings": [
@@ -890,13 +1316,21 @@
     "employer": "Virginia Commonwealth University",
     "title": "Assistant Director for Health Promotion",
     "place": "Richmond, VA",
-    "pay": null,
+    "pay": "$65,000 to $67,000",
     "posted": "2026-10-16",
     "url": "https://www.jobs.virginia.gov/jobs/assistant-director-for-health-promotion-vcu-main-campus-virginia-united-states",
     "requirements": "Master's in public health, higher education or related; three to five years of experience",
     "accepts_clerical_experience": false,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "pay": null,
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/assistant-director-for-health-promotion-vcu-main-campus-virginia-united-states",
+    "verified_note": "A cached copy from 2026-10-16 showed $65,000 to $67,000; the page now returns 404 here and on vcujobs.com."
    },
    {
     "employer": "Virginia Commonwealth University",
@@ -905,10 +1339,18 @@
     "pay": "$65,000 to $67,000",
     "posted": "2026-10-15",
     "url": "https://www.jobs.virginia.gov/jobs/assistant-director-for-fitness-vcu-main-campus-virginia-united-states",
-    "requirements": null,
+    "requirements": "Master's in recreation, exercise science or related field and 3 to 5 years of experience, or equivalent",
     "accepts_clerical_experience": null,
-    "status": "Not confirmed open; check with the employer.",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "requirements": null,
+     "status": "Not confirmed open; check with the employer."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/assistant-director-for-fitness-vcu-main-campus-virginia-united-states",
+    "verified_note": "A cached copy showed $65,000 to $67,000 and a master's plus 3 to 5 years or equivalent; the page now returns 404 here and on vcujobs.com."
    },
    {
     "employer": "Virginia Commonwealth University",
@@ -920,7 +1362,11 @@
     "requirements": null,
     "accepts_clerical_experience": null,
     "status": "Closed 2026-09-29",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://jobs.chronicle.com/job/38039037/assistant-registrar-registrar-services/",
+    "verified_note": "The page says the job has expired and was posted 2026-09-11; the closing date 09-29 is not shown."
    },
    {
     "employer": "Virginia Commonwealth University",
@@ -932,7 +1378,11 @@
     "requirements": "Three or more years of professional admissions experience; managing staff",
     "accepts_clerical_experience": false,
     "status": "Closed 2026-04-14; internal applicants only",
-    "basis": "search result text"
+    "basis": "search result text",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://jobs.chronicle.com/job/37948483/assistant-director-admissions-operations/?TrackID=10",
+    "verified_note": "The page says expired, posted 2026-02-06, internal VCU candidates only; the closing date 04-14 is not shown."
    }
   ],
   "board_count": null,
@@ -940,7 +1390,13 @@
   "national_employment_2025": 231800,
   "national_openings_url": "https://www.onetonline.org/link/summary/11-9033.00",
   "confirmed_twice": [],
-  "plain_note": "Colleges hire assistant directors at about $65,000, well below the average pay for this group, and most ask for a master's and several years in campus offices; some posts are open only to current staff."
+  "plain_note": "Colleges hire assistant directors at about $65,000, well below the average pay for this group, and most ask for a master's and several years in campus offices; some posts are open only to current staff.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 231,800 employed and 14,500 openings a year. BLS Handbook (seen by search) lists a master's and under 5 years of experience; no-licence statement not confirmed."
+  }
  },
  {
   "soc": "25-1052",
@@ -963,8 +1419,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/chemistry-adjunct-instructors-henrico-county-virginia-united-states-add3a2b9-4fb9-4186-864d-294aeef6bbbf",
     "requirements": "Master's in chemistry, or any master's with 18 graduate credits in chemistry",
     "accepts_clerical_experience": false,
-    "status": "Listed to close 2026-12-31",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "Listed to close 2026-12-31"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/chemistry-adjunct-instructors-henrico-county-virginia-united-states-add3a2b9-4fb9-4186-864d-294aeef6bbbf",
+    "verified_note": "The state page returns 404 and the VCCS link 73929 now goes to the general list; a 2025 cached copy showed the same degree requirement but not the dates."
    }
   ],
   "board_count": null,
@@ -974,7 +1437,13 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "A teacher or biology lecturer with 18 graduate credits in chemistry could teach part-time, but adjunct work is paid by the course and full-time posts are rare."
+  "plain_note": "A teacher or biology lecturer with 18 graduate credits in chemistry could teach part-time, but adjunct work is paid by the course and full-time posts are rare.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 24,900 employed and 1,700 openings a year. No-licence statement not confirmed from any source."
+  }
  },
  {
   "soc": "25-1065",
@@ -993,12 +1462,21 @@
     "title": "Political Science Adjunct Rolling Pool (2026-27)",
     "place": "Richmond, VA",
     "pay": null,
-    "posted": null,
-    "url": "https://www.jobs.virginia.gov/jobs/political-science-adjunct-rolling-pool-richmond-virginia-united-states-667bebb5-17d1-4250-af9c-244106f3808a",
+    "posted": "2025-10-07",
+    "url": "https://vcujobs.com/jobs/political-science-adjunct-rolling-pool-vcu-main-campus-virginia-united-states",
     "requirements": "Master's or doctorate in political science or related field; teaching experience",
     "accepts_clerical_experience": false,
-    "status": "A pool used as needed, not a fixed vacancy; this link may be the 2025-26 version",
-    "basis": "search result text"
+    "status": "open (rolling pool, AY2026-27)",
+    "basis": "search result text",
+    "was": {
+     "url": "https://www.jobs.virginia.gov/jobs/political-science-adjunct-rolling-pool-richmond-virginia-united-states-667bebb5-17d1-4250-af9c-244106f3808a",
+     "posted": null,
+     "status": "A pool used as needed, not a fixed vacancy; this link may be the 2025-26 version"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://vcujobs.com/jobs/political-science-adjunct-rolling-pool-vcu-main-campus-virginia-united-states",
+    "verified_note": "The recorded link is the 2025-26 pool; VCU has a live AY2026-27 pool with the same requirements (advertised 2025-10-07, no closing date)."
    }
   ],
   "board_count": null,
@@ -1008,7 +1486,13 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "Moving from another college subject means having a graduate degree in politics or a related field, and what was found locally is an on-call pool rather than a steady job."
+  "plain_note": "Moving from another college subject means having a graduate degree in politics or a related field, and what was found locally is an on-call pool rather than a steady job.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 21,500 employed and 1,500 openings a year. No-licence statement not confirmed from any source."
+  }
  },
  {
   "soc": "25-1121",
@@ -1029,10 +1513,18 @@
     "pay": null,
     "posted": "2026-09-23",
     "url": "https://jobs.chronicle.com/job/38043153/vcuarts-adjunct-instructor-center-for-the-creative-economy/?TrackID=10",
-    "requirements": null,
+    "requirements": "MFA, MBA, MS, or BFA with significant professional experience; teaching or presentation skill",
     "accepts_clerical_experience": null,
-    "status": "A pool used as needed, not a fixed vacancy",
-    "basis": "search result text"
+    "status": "open (rolling pool)",
+    "basis": "search result text",
+    "was": {
+     "requirements": null,
+     "status": "A pool used as needed, not a fixed vacancy"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://jobs.chronicle.com/job/38043153/vcuarts-adjunct-instructor-center-for-the-creative-economy/?TrackID=10",
+    "verified_note": "The page is up, posted 2026-09-23, and requires an MFA, MBA, MS, or a BFA with significant professional experience."
    }
   ],
   "board_count": null,
@@ -1042,7 +1534,13 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "Curators and arts teachers with a graduate degree can join VCU's adjunct pools, but these are course-by-course jobs with no promise of work."
+  "plain_note": "Curators and arts teachers with a graduate degree can join VCU's adjunct pools, but these are course-by-course jobs with no promise of work.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 116,900 employed and 8,000 openings a year. No-licence statement not confirmed from any source."
+  }
  },
  {
   "soc": "25-1122",
@@ -1065,8 +1563,15 @@
     "url": "https://www.jobs.virginia.gov/jobs/adjunct-instructor-journalism-robertson-school-rolling-pool-richmond-virginia-united-states-2ee593fb-00a6-4cad-bc65-8d3cbf5a2202",
     "requirements": "Master's in a related field, or significant professional experience instead",
     "accepts_clerical_experience": false,
-    "status": "A pool used as needed, not a fixed vacancy",
-    "basis": "search result text"
+    "status": "closed or removed",
+    "basis": "search result text",
+    "was": {
+     "status": "A pool used as needed, not a fixed vacancy"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/adjunct-instructor-journalism-robertson-school-rolling-pool-richmond-virginia-united-states-2ee593fb-00a6-4cad-bc65-8d3cbf5a2202",
+    "verified_note": "The posting returns 404; sibling Robertson School pools pay $1,437 per credit hour, but this journalism one could not be read."
    }
   ],
   "board_count": null,
@@ -1076,6 +1581,12 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "At $1,437 a credit, a three-credit course pays about $4,300, so adjunct teaching is extra income and not a replacement for a full-time job."
+  "plain_note": "At $1,437 a credit, a three-credit course pays about $4,300, so adjunct teaching is extra income and not a replacement for a full-time job.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS Table 1.10 (2025-35) shows 35,800 employed and 2,400 openings a year. No-licence statement not confirmed from any source."
+  }
  }
 ]

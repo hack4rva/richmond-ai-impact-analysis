@@ -20,7 +20,11 @@
         "url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1429&returnto=1159",
         "as_of": "Fall 2026 rate",
         "basis": "search result text",
-        "note": "Cost computed here: 60 credits x $181.50 in-state total per credit (https://www.brightpoint.edu/paying-for-brightpoint/tuition-and-fees/). Excludes books and any course-specific fees. 24 months assumes full-time study. An older catalog marks it G3 eligible; 2026-27 status not confirmed."
+        "note": "Cost computed here: 60 credits x $181.50 in-state total per credit (https://www.brightpoint.edu/paying-for-brightpoint/tuition-and-fees/). Excludes books and any course-specific fees. 24 months assumes full-time study. An older catalog marks it G3 eligible; 2026-27 status not confirmed.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1429&returnto=1159",
+        "verified_note": "The 2026-27 catalog shows 60 credits, two years full time and G3 eligible, and says the degree prepares entry-level electricians and electrician helpers; $181.50 a credit is on the Brightpoint tuition page (new skilled-trades course fees may be extra)."
       },
       {
         "name": "Industrial Electricity career studies certificate (22 credits, Chester campus)",
@@ -30,7 +34,11 @@
         "url": "https://catalog.brightpoint.edu/preview_degree_planner.php?catoid=12&poid=1431&print=&returnto=1159",
         "as_of": "Fall 2026 rate",
         "basis": "search result text",
-        "note": "Cost computed here: 22 credits x $181.50. Excludes books and course-specific fees. Described as a one-year program and G3 eligible. It is aimed at industrial electricians, not electronics repair as such."
+        "note": "Cost computed here: 22 credits x $181.50. Excludes books and course-specific fees. Described as a one-year program and G3 eligible. It is aimed at industrial electricians, not electronics repair as such.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://catalog.brightpoint.edu/preview_degree_planner.php?catoid=12&poid=1431&print=&returnto=1159",
+        "verified_note": "The 2026-27 catalog shows 22 credits, a one-year program for entry-level industrial electricians, G3 eligible; 22 x $181.50 = $3,993 before any course fees."
       },
       {
         "name": "G3 tuition aid (funding, not a course)",
@@ -40,17 +48,30 @@
         "url": "https://www.brightpoint.edu/training-workforce/g3/",
         "as_of": "2026-27",
         "basis": "search result text",
-        "note": "Can cut approved-program tuition to $0 after other aid. Household income limit about 400% of poverty; Brightpoint's 2026-27 chart shows $60,240 for one person and $124,800 for four. Other colleges publish different figures. Needs at least 6 credits and a financial aid application."
+        "note": "Can cut approved-program tuition to $0 after other aid. Household income limit about 400% of poverty; Brightpoint's 2026-27 chart shows $60,240 for one person and $124,800 for four. Other colleges publish different figures. Needs at least 6 credits and a financial aid application.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.brightpoint.edu/training-workforce/g3/",
+        "verified_note": "Brightpoint's page shows the 2026-27 limits of $60,240 for one person and $124,800 for four, at least six credits and a FAFSA, and lists both electrical programs."
       },
       {
         "name": "Manufacturing Technician Level 1",
         "provider": "Community College Workforce Alliance (CCWA)",
-        "cost": 578,
-        "months": null,
+        "cost": 272,
+        "months": 1.5,
         "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
-        "as_of": "CCWA catalog, edition unclear",
+        "as_of": "CCWA catalog, July-December 2026",
         "basis": "search result text",
-        "note": "Fee seen in a catalog fragment; which edition was not clear and length was not shown."
+        "note": "Fee seen in a catalog fragment; which edition was not clear and length was not shown.",
+        "was": {
+          "cost": 578,
+          "months": null,
+          "as_of": "CCWA catalog, edition unclear"
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+        "verified_note": "The July-December 2026 catalog prices Manufacturing Technician Level 1 at $272 (FastForward rate for eligible Virginia residents), sessions Jul 21-Sep 2 or Sep 22-Nov 5; $578 belongs to Manufacturing Specialist. No 2027 dates were seen."
       },
       {
         "name": "Electrical Test Technician registered apprenticeship (2,000 hours minimum)",
@@ -60,7 +81,11 @@
         "url": "https://virginiahasjobs.com/apprenticeships/?region=1",
         "as_of": null,
         "basis": "search result text",
-        "note": "Listed as a sponsor program; a second search did not confirm it, and the state says listed sponsors may have no openings. 12 months is 2,000 hours at full time. Zero cost assumes the usual paid model (general knowledge, unverified)."
+        "note": "Listed as a sponsor program; a second search did not confirm it, and the state says listed sponsors may have no openings. 12 months is 2,000 hours at full time. Zero cost assumes the usual paid model (general knowledge, unverified).",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://virginiahasjobs.com/apprenticeships/?region=1",
+        "verified_note": "The state list shows Eaton Corporation, 4200 Oakleys Ct, Richmond, Electrical Test Technician, 2,000 hours minimum, and says listed sponsors may or may not have openings."
       }
     ],
     "postings": [
@@ -68,14 +93,24 @@
         "employer": "Eaton",
         "title": "Electrical Test Technician, 3rd shift",
         "place": "Richmond (Oakleys Ct, 23222)",
-        "pay": "$27.50/hour plus shift differential",
+        "pay": "$27.50/hour plus $2.00 shift differential",
         "posted": null,
-        "url": null,
-        "requirements": "High school diploma or GED and 1-3 years in electrical test or related electronics. One copy instead says an associate degree in electronics is the minimum. Must live within 50 miles.",
+        "url": "https://eaton.eightfold.ai/careers/job/687239762243",
+        "requirements": "High school diploma or GED and 1-3 years in electrical test or related electronics, preferably in manufacturing. Associate degree preferred. Must live within 50 miles.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on a December 2026 ZipRecruiter page and on Indeed; no direct posting link or calendar date found.",
-        "seen_on": "https://www.ziprecruiter.com/co/Eaton/Jobs/-in-Richmond,VA"
+        "status": "open",
+        "seen_on": "https://www.ziprecruiter.com/co/Eaton/Jobs/-in-Richmond,VA",
+        "was": {
+          "pay": "$27.50/hour plus shift differential",
+          "requirements": "High school diploma or GED and 1-3 years in electrical test or related electronics. One copy instead says an associate degree in electronics is the minimum. Must live within 50 miles.",
+          "url": null,
+          "status": "Seen on a December 2026 ZipRecruiter page and on Indeed; no direct posting link or calendar date found."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://eaton.eightfold.ai/api/apply/v2/jobs/687239762243?domain=eaton.com",
+        "verified_note": "Eaton's own system shows $27.50 plus $2.00 shift differential, high school diploma or GED and 1-3 years of electrical test or related experience; an associate degree is only preferred."
       },
       {
         "employer": "Eaton",
@@ -87,8 +122,15 @@
         "requirements": "High school diploma or GED and 1-3 years in electrical test or related electronics in manufacturing. Associate degree and lead experience preferred.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Updated 2026-11-18 per aggregator. The date appeared in one search and not in a second.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "status": "Updated 2026-11-18 per aggregator. The date appeared in one search and not in a second."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://eaton.eightfold.ai/api/apply/v2/jobs/687240029871?domain=eaton.com",
+        "verified_note": "Eaton's own system shows $35.00 plus $2 differential and requires a high school diploma or GED and 1-3 years of electrical test experience in manufacturing."
       },
       {
         "employer": "Randstad (client not named)",
@@ -101,7 +143,11 @@
         "accepts_clerical_experience": null,
         "basis": "search result text",
         "status": "Posting date and current status not confirmed. No direct link found.",
-        "seen_on": "https://www.ziprecruiter.com/Jobs/Electronic-Technician/-in-Richmond,VA"
+        "seen_on": "https://www.ziprecruiter.com/Jobs/Electronic-Technician/-in-Richmond,VA",
+        "verified": "unreachable",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.ziprecruiter.com/Jobs/Electronic-Technician/-in-Richmond,VA",
+        "verified_note": "The search page is blocked and timed out, and no other copy of this Randstad job was found."
       },
       {
         "employer": "Hyper Solutions",
@@ -113,8 +159,15 @@
         "requirements": "3+ years hands-on as a technician in mechanical, electrical, prototype or R&D settings; reads schematics and wiring diagrams.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-electronics-technician-l-richmond-va-jobs.html"
+        "status": "open",
+        "seen_on": "https://www.indeed.com/q-electronics-technician-l-richmond-va-jobs.html",
+        "was": {
+          "status": "Posting date and current status not confirmed. No direct link found."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.indeed.com/q-electronics-technician-l-richmond-va-jobs.html",
+        "verified_note": "Indeed lists it today at $70,000-$80,000 with 3+ years of hands-on technician experience; an associate degree is preferred."
       },
       {
         "employer": "Capital Region Airport Commission",
@@ -126,8 +179,15 @@
         "requirements": "High school diploma or GED; tagged entry level. The tag comes from the job board, not clearly from the employer.",
         "accepts_clerical_experience": null,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. Another snippet shows different pay. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-capital-region-airport-commission-l-richmond,-va-jobs.html"
+        "status": "closed or removed",
+        "seen_on": "https://www.indeed.com/q-capital-region-airport-commission-l-richmond,-va-jobs.html",
+        "was": {
+          "status": "Posting date and current status not confirmed. Another snippet shows different pay. No direct link found."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5a7273df-2a17-46e6-b1cc-70f43cbb195e&ccId=19000101_000001",
+        "verified_note": "The Commission's own job system lists 16 openings today and no Electronic Technician."
       }
     ],
     "board_count": {
@@ -149,7 +209,13 @@
     "route_flags": [
       "Help desk experience is not electrical test experience; the postings found ask for the latter.",
       "The $75,800-$104,170 Federal Reserve Bank electronics technician job surfaced once and could not be found again, so it is left out."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineering-technicians.htm",
+      "verified_note": "BLS shows 2025 employment of 96,900 and 8,100 annual openings for 2025-35, matching the file."
+    }
   },
   {
     "soc": "49-2094",
@@ -172,7 +238,11 @@
         "url": "https://catalog.brightpoint.edu/preview_degree_planner.php?catoid=12&poid=1431&print=&returnto=1159",
         "as_of": "Fall 2026 rate",
         "basis": "search result text",
-        "note": "Cost computed here: 22 credits x $181.50. Excludes books and course-specific fees. Described as a one-year program and G3 eligible. It is aimed at industrial electricians, not electronics repair as such."
+        "note": "Cost computed here: 22 credits x $181.50. Excludes books and course-specific fees. Described as a one-year program and G3 eligible. It is aimed at industrial electricians, not electronics repair as such.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://catalog.brightpoint.edu/preview_degree_planner.php?catoid=12&poid=1431&print=&returnto=1159",
+        "verified_note": "The 2026-27 catalog shows 22 credits, a one-year program for entry-level industrial electricians, G3 eligible; 22 x $181.50 = $3,993 before any course fees."
       },
       {
         "name": "Electrical Engineering Technology, AAS (60 credits, Chester campus)",
@@ -182,7 +252,11 @@
         "url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1429&returnto=1159",
         "as_of": "Fall 2026 rate",
         "basis": "search result text",
-        "note": "Cost computed here: 60 credits x $181.50 in-state total per credit (https://www.brightpoint.edu/paying-for-brightpoint/tuition-and-fees/). Excludes books and any course-specific fees. 24 months assumes full-time study. An older catalog marks it G3 eligible; 2026-27 status not confirmed."
+        "note": "Cost computed here: 60 credits x $181.50 in-state total per credit (https://www.brightpoint.edu/paying-for-brightpoint/tuition-and-fees/). Excludes books and any course-specific fees. 24 months assumes full-time study. An older catalog marks it G3 eligible; 2026-27 status not confirmed.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://catalog.brightpoint.edu/preview_program.php?catoid=12&poid=1429&returnto=1159",
+        "verified_note": "The 2026-27 catalog shows 60 credits, two years full time and G3 eligible, and says the degree prepares entry-level electricians and electrician helpers; $181.50 a credit is on the Brightpoint tuition page (new skilled-trades course fees may be extra)."
       },
       {
         "name": "G3 tuition aid (funding, not a course)",
@@ -192,7 +266,11 @@
         "url": "https://www.brightpoint.edu/training-workforce/g3/",
         "as_of": "2026-27",
         "basis": "search result text",
-        "note": "Can cut approved-program tuition to $0 after other aid. Household income limit about 400% of poverty; Brightpoint's 2026-27 chart shows $60,240 for one person and $124,800 for four. Other colleges publish different figures. Needs at least 6 credits and a financial aid application."
+        "note": "Can cut approved-program tuition to $0 after other aid. Household income limit about 400% of poverty; Brightpoint's 2026-27 chart shows $60,240 for one person and $124,800 for four. Other colleges publish different figures. Needs at least 6 credits and a financial aid application.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.brightpoint.edu/training-workforce/g3/",
+        "verified_note": "Brightpoint's page shows the 2026-27 limits of $60,240 for one person and $124,800 for four, at least six credits and a FAFSA, and lists both electrical programs."
       },
       {
         "name": "Electronic security technician entry course (DCJS 35E)",
@@ -202,7 +280,11 @@
         "url": "https://www.dcjs.virginia.gov/faq/electronic-security-technician",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "10 hours, plus a separate 4-hour 30E core course. Course price seen at $175 and $245 from different schools; state fees are extra. A Richmond-area school was not confirmed. Leads to security systems work (SOC 49-2098), a neighbouring occupation."
+        "note": "10 hours, plus a separate 4-hour 30E core course. Course price seen at $175 and $245 from different schools; state fees are extra. A Richmond-area school was not confirmed. Leads to security systems work (SOC 49-2098), a neighbouring occupation.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.dcjs.virginia.gov/faq/electronic-security-technician",
+        "verified_note": "DCJS confirms 4 hours (30E) plus 10 hours (35E) and 90 days of work while training; it gives no price. $245 matches a Manassas school's 35E listing (aclassacademy.com); other schools show $175 to $275, and third-party data puts a 30E/35E course in Mechanicsville at $275."
       },
       {
         "name": "Mechatronic Technician registered apprenticeship (6,000 hours minimum)",
@@ -212,7 +294,11 @@
         "url": "https://virginiahasjobs.com/apprenticeships/?region=1",
         "as_of": null,
         "basis": "search result text",
-        "note": "Sponsor listing; may have no openings. 36 months is 6,000 hours at full time. Zero cost assumes the usual paid model (general knowledge, unverified)."
+        "note": "Sponsor listing; may have no openings. 36 months is 6,000 hours at full time. Zero cost assumes the usual paid model (general knowledge, unverified).",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://virginiahasjobs.com/apprenticeships/?region=1",
+        "verified_note": "The state list shows Hauni Richmond Inc, Mechatronic Technician, 6,000 hours minimum, with no promise of openings."
       }
     ],
     "postings": [
@@ -227,7 +313,11 @@
         "accepts_clerical_experience": false,
         "basis": "search result text",
         "status": "Posting date and current status not confirmed. The only true bench repair job found. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-Electronics-Repair-l-Richmond,-VA-jobs.html"
+        "seen_on": "https://www.indeed.com/q-Electronics-Repair-l-Richmond,-VA-jobs.html",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.indeed.com/cmp/Industrial-Automation-Co",
+        "verified_note": "Indeed's company page lists Bench Repair Technician/Electronic, Richmond, $25-$30 (fetch service copy dated October 2026); requirements and today's status could not be seen."
       },
       {
         "employer": "Virginia Department of Military Affairs",
@@ -235,12 +325,22 @@
         "place": "Richmond, travel statewide",
         "pay": "$60,000-$70,000/year",
         "posted": "2026-12-18",
-        "url": "https://freehire.me/jobs/electronic-security-systems-technician-virginia-information-technologies-agency-v4yl5xfj",
-        "requirements": "Secret clearance, Virginia driver's licence, background and drug checks. Minimum experience was blank in the results.",
-        "accepts_clerical_experience": null,
+        "url": "https://careers.pageuppeople.com/1125/cw/en-us/job/5116734",
+        "requirements": "Documented experience installing and maintaining Army National Guard electronic security systems, including secure-area (SCIF) requirements; technical background; driver's licence; must obtain a Secret clearance. Secret clearance already held is preferred.",
+        "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "One result gives an apply-by date of 2027-01-04; a second search could not tie that date to this job. Security systems work, arguably SOC 49-2098.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "requirements": "Secret clearance, Virginia driver's licence, background and drug checks. Minimum experience was blank in the results.",
+          "accepts_clerical_experience": null,
+          "url": "https://freehire.me/jobs/electronic-security-systems-technician-virginia-information-technologies-agency-v4yl5xfj",
+          "status": "One result gives an apply-by date of 2027-01-04; a second search could not tie that date to this job. Security systems work, arguably SOC 49-2098."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://careers.pageuppeople.com/1125/cw/en-us/job/5116734",
+        "verified_note": "The state posting is open, $60,000-$70,000, applications close Jan 3, 2027, and requires documented experience with Army National Guard electronic security systems."
       },
       {
         "employer": "Virginia Museum of Fine Arts",
@@ -248,12 +348,22 @@
         "place": "Richmond",
         "pay": "$43,000-$55,000/year",
         "posted": "2026-12-21",
-        "url": "https://freehire.me/jobs/security-systems-technician-virginia-information-technologies-agency-vlf5hdnt",
-        "requirements": "Third-party summary: knowledge of low-voltage systems and experience installing, maintaining or supporting electronic security systems.",
-        "accepts_clerical_experience": null,
+        "url": "https://careers.pageuppeople.com/1125/cw/en-us/job/5116817",
+        "requirements": "Knowledge of low-voltage systems, electronic security equipment and IP networking; job-related experience in electronics, IT or security systems, or equivalent; experience installing, maintaining or supporting electronic security systems; DCJS certification or willingness to obtain it.",
+        "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Closes 2027-01-03 or 2027-01-04 per different results; not confirmed on the state site. Security systems work, arguably SOC 49-2098.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "requirements": "Third-party summary: knowledge of low-voltage systems and experience installing, maintaining or supporting electronic security systems.",
+          "accepts_clerical_experience": null,
+          "url": "https://freehire.me/jobs/security-systems-technician-virginia-information-technologies-agency-vlf5hdnt",
+          "status": "Closes 2027-01-03 or 2027-01-04 per different results; not confirmed on the state site. Security systems work, arguably SOC 49-2098."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.vmfa.museum/index.php/jobs/security-systems-technician",
+        "verified_note": "The museum and state pages show $43,000-$55,000, closing Jan 3, 2027, asking low-voltage and networking knowledge, electronic security installation experience and DCJS certification or willingness to get it."
       },
       {
         "employer": "Acme Technical Group",
@@ -266,7 +376,11 @@
         "accepts_clerical_experience": null,
         "basis": "search result text",
         "status": "Posting date and current status not confirmed. Security systems work, arguably SOC 49-2098.",
-        "seen_on": null
+        "seen_on": null,
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.simplyhired.com/job/72R3X11VgIpb8Yuo5j_GnQQ2yynBrblSUvjfBIgOSTnyPPHaGkv0-A",
+        "verified_note": "A SimplyHired copy (dated July 2026) shows $20-$35, high school diploma required, security system experience and electronics degree preferred; the Indeed page needs a login, a search result dates it August 2025, and today's status is unknown."
       }
     ],
     "board_count": {
@@ -288,7 +402,13 @@
     "route_flags": [
       "Only one posting found is clearly industrial electronics repair; the other three are security systems jobs in a neighbouring occupation.",
       "Employment is flat nationally: 65,500 in 2025 to 65,700 in 2035."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 65,500 and 4,700 annual openings for 2025-35, matching the file. Licence: the DCJS page confirms 14 hours and 90 days of work with fingerprints submitted by hire."
+    }
   },
   {
     "soc": "11-3121",
@@ -297,21 +417,29 @@
     "work_experience": "5 years or more in a related occupation",
     "on_the_job_training": "None",
     "months_training_min": 0,
-    "months_training_max": 2,
+    "months_training_max": 3,
     "cost_min": 0,
     "cost_max": 2208,
     "months_cost_basis": "Source: human resources specialists, assumed to hold a degree already. No course is strictly required. High end is the prep course ($1,699) plus the top SHRM-CP exam fee ($509). Time to build five years of experience is not counted.",
     "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [
       {
-        "name": "SHRM Certification Prep+ (Feb 10 to Apr 8, 2027)",
+        "name": "SHRM Certification Prep+ (Feb 10 to Apr 28, 2027)",
         "provider": "University of Richmond, School of Professional & Continuing Studies",
         "cost": 1699,
-        "months": 2,
+        "months": 3,
         "url": "https://spcs.richmond.edu/professional-education/areas/management-administration/shrm-learning-system/index.html",
         "as_of": "2026-12-30",
         "basis": "search result text",
-        "note": "$200 less if registered by 2026-12-31. Exam fee is separate."
+        "note": "$200 less if registered by 2026-12-31. Exam fee is separate.",
+        "was": {
+          "name": "SHRM Certification Prep+ (Feb 10 to Apr 8, 2027)",
+          "months": 2
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://spcs.richmond.edu/professional-education/areas/management-administration/shrm-learning-system/index.html",
+        "verified_note": "The page lists Wednesdays Feb. 10 to April 28, 2027, 6-9 p.m., fee $1,699, and says register by Dec. 31, 2026 to save $200."
       },
       {
         "name": "SHRM-CP exam",
@@ -321,7 +449,14 @@
         "url": "https://www.shrm.org/credentials/certification/exam-options-fees",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "Nonmember standard fee; sources conflict, from $350 (member, early) to $509. No degree or HR experience needed to apply. The deadline for the window ending 2027-02-15 was 2026-12-24, so the next chance is a later window."
+        "note": "Nonmember standard fee $509 (early $460); member $409 (early $360). No degree or HR experience needed to apply (not re-checked). Next window May 1 to July 15, 2027; early-bird applications Jan 4 to April 2, standard by May 28, 2027.",
+        "was": {
+          "note": "Nonmember standard fee; sources conflict, from $350 (member, early) to $509. No degree or HR experience needed to apply. The deadline for the window ending 2027-02-15 was 2026-12-24, so the next chance is a later window."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.shrm.org/credentials/certification/exam-options-fees",
+        "verified_note": "SHRM lists $509 standard and $460 early for nonmembers, $409 and $360 for members; the next window is May 1 to July 15, 2027, with applications due May 28, 2027."
       },
       {
         "name": "PHR exam",
@@ -331,7 +466,11 @@
         "url": "https://www.hrci.org/certifications/individual-certifications/phr",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "$395 exam plus $100 application, from third-party pages. Needs professional HR experience: 1 year with a master's, 2 with a bachelor's, 4 without a degree."
+        "note": "$395 exam plus $100 application, from third-party pages. Needs professional HR experience: 1 year with a master's, 2 with a bachelor's, 4 without a degree.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.hrci.org/certifications/individual-certifications/phr",
+        "verified_note": "HRCI lists $395 exam plus $100 application and requires 1 year of professional HR experience with a master's, 2 with a bachelor's, or 4 without."
       },
       {
         "name": "aPHR exam",
@@ -341,17 +480,28 @@
         "url": "https://www.hrci.org/certifications/apply-for-certification/exam-fees",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "$300 exam plus $100 application. Entry-level credential with no HR experience needed; it adds little for someone already working as an HR specialist."
+        "note": "$300 exam plus $100 application. Entry-level credential with no HR experience needed; it adds little for someone already working as an HR specialist.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.hrci.org/certifications/apply-for-certification/exam-fees",
+        "verified_note": "HRCI's fee table shows aPHR at $100 application plus $300 exam, $400 total."
       },
       {
         "name": "Richmond SHRM study group",
         "provider": "Richmond SHRM chapter",
         "cost": 200,
-        "months": null,
+        "months": 3,
         "url": "https://www.richmondshrm.org/page/Certification",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "Limited to the first 12-15 people; needs chapter membership and the SHRM prep materials, both extra."
+        "note": "Limited to the first 12-15 people; needs chapter membership and the SHRM prep materials, both extra.",
+        "was": {
+          "months": null
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.richmondshrm.org/page/Certification",
+        "verified_note": "$200 course fee, first 12-15 registrants, chapter membership and $750 prep materials extra; 12 weeks, spring group Feb 4 to April 29, 2027."
       }
     ],
     "postings": [
@@ -366,7 +516,11 @@
         "accepts_clerical_experience": false,
         "basis": "search result text",
         "status": "Other copies are dated 2026-11-15 and 2026-12-11, the last valid through 2027-04-21, so it may still be open.",
-        "seen_on": null
+        "seen_on": null,
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.indeed.com/viewjob?jk=f3de48d20ac63325",
+        "verified_note": "A fetch service copy dated Nov 16, 2026 shows $90,000-$120,000, five or more years of HR experience, a PHR/SPHR/SHRM certificate and five days on site; today's status could not be seen."
       },
       {
         "employer": "James River Carriers",
@@ -379,7 +533,11 @@
         "accepts_clerical_experience": false,
         "basis": "search result text",
         "status": "Seen on pages dated up to July 2026; may be closed. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-hr-l-richmond,-va-jobs.html"
+        "seen_on": "https://www.indeed.com/q-hr-l-richmond,-va-jobs.html",
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.indeed.com/q-hr-l-richmond,-va-jobs.html",
+        "verified_note": "The Indeed search page read today did not show this job, and no other copy was found."
       },
       {
         "employer": "CrossOver Healthcare Ministry",
@@ -388,11 +546,19 @@
         "pay": "$75,000-$85,000/year",
         "posted": null,
         "url": null,
-        "requirements": "One result says SHRM or PHR certification and nonprofit HR experience; a second search did not show requirements.",
+        "requirements": "Bachelor's degree; 5+ years of progressive HR experience including 2+ in leadership. Nonprofit HR experience and SHRM or PHR certification preferred.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-phr-l-henrico,-va-jobs.html"
+        "status": "closed",
+        "seen_on": "https://www.indeed.com/q-phr-l-henrico,-va-jobs.html",
+        "was": {
+          "requirements": "One result says SHRM or PHR certification and nonprofit HR experience; a second search did not show requirements.",
+          "status": "Posting date and current status not confirmed. No direct link found."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.glassdoor.com/job-listing/human-resource-manager-crossover-healthcare-ministry-JV_IC3731101_KO0,22_KE23,52.htm?jl=1010179794636",
+        "verified_note": "Glassdoor says the job posted June 25, 2026 has expired; it required a bachelor's and 5+ years of HR (2+ leading), with SHRM/PHR only preferred. An older copy of CrossOver's Indeed page still listed it."
       },
       {
         "employer": "GardaWorld Security Services",
@@ -404,8 +570,15 @@
         "requirements": "HR degree, or experience in its place; prior HR management with hourly staff; SHRM-CP preferred. One copy says five years.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "One copy expired 2026-06-23, but the job still appeared on a November 2026 ZipRecruiter page.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "One copy expired 2026-06-23, but the job still appeared on a November 2026 ZipRecruiter page."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://securityjobsus.garda.com/search/jobdetails/human-resources-manager/68df5092-9b95-458c-b85e-6821e34f424c",
+        "verified_note": "The employer's page returns 404 'Job No Longer Available'; a June 2026 copy showed the same pay and requirements."
       }
     ],
     "board_count": {
@@ -427,7 +600,16 @@
     "route_flags": [
       "Works only for HR specialists who already have around five years in the field.",
       "State HR manager postings found had closed or shown old expiry dates."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 224,900 and 16,800 annual openings for 2025-35, matching the file. The 'no Virginia licence' statement cites no page and was not checked."
+    },
+    "was_totals": {
+      "months_training_max": 2
+    }
   },
   {
     "soc": "11-3111",
@@ -450,17 +632,29 @@
         "url": "https://www.hrci.org/certifications/individual-certifications/phr",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "$395 exam plus $100 application, from third-party pages. Needs professional HR experience: 1 year with a master's, 2 with a bachelor's, 4 without a degree."
+        "note": "$395 exam plus $100 application, from third-party pages. Needs professional HR experience: 1 year with a master's, 2 with a bachelor's, 4 without a degree.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.hrci.org/certifications/individual-certifications/phr",
+        "verified_note": "HRCI lists $395 exam plus $100 application and requires 1 year of professional HR experience with a master's, 2 with a bachelor's, or 4 without."
       },
       {
-        "name": "SHRM Certification Prep+ (Feb 10 to Apr 8, 2027)",
+        "name": "SHRM Certification Prep+ (Feb 10 to Apr 28, 2027)",
         "provider": "University of Richmond, School of Professional & Continuing Studies",
         "cost": 1699,
-        "months": 2,
+        "months": 3,
         "url": "https://spcs.richmond.edu/professional-education/areas/management-administration/shrm-learning-system/index.html",
         "as_of": "2026-12-30",
         "basis": "search result text",
-        "note": "$200 less if registered by 2026-12-31. Exam fee is separate."
+        "note": "$200 less if registered by 2026-12-31. Exam fee is separate.",
+        "was": {
+          "name": "SHRM Certification Prep+ (Feb 10 to Apr 8, 2027)",
+          "months": 2
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://spcs.richmond.edu/professional-education/areas/management-administration/shrm-learning-system/index.html",
+        "verified_note": "The page lists Wednesdays Feb. 10 to April 28, 2027, 6-9 p.m., fee $1,699, and says register by Dec. 31, 2026 to save $200."
       },
       {
         "name": "Certified Compensation Professional (CCP)",
@@ -470,7 +664,14 @@
         "url": "https://www.hrtally.com/hr-certifications/ccp/",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "Third-party figures conflict: $5,000 to $19,290 in total, with $7,812 for a bundle. Not confirmed with WorldatWork."
+        "note": "WorldatWork: $11,160 buying the eight courses one by one (a starting price), or $7,812 as a bundle.",
+        "was": {
+          "note": "Third-party figures conflict: $5,000 to $19,290 in total, with $7,812 for a bundle. Not confirmed with WorldatWork."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://worldatwork.org/certifications/certified-compensation-professional-ccp",
+        "verified_note": "WorldatWork lists individual courses from $1,395 ($11,160 for all eight) and an eight-course bundle at $7,812."
       }
     ],
     "postings": [
@@ -481,11 +682,19 @@
         "pay": "$85,000-$110,000/year",
         "posted": "2026-12-07",
         "url": "https://www.catholicjobs.com/job/6773178192",
-        "requirements": "Bachelor's degree in HR, business or related; benefits law knowledge; experience supervising staff and managing brokers and vendors; knowledge of Catholic Church structures.",
+        "requirements": "Bachelor's degree; at least 5 years (7-10 preferred) of full life cycle benefits management; team supervision; knowledge of Catholic Church plans. CEBS preferred.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Recent; likely open, not confirmed.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "requirements": "Bachelor's degree in HR, business or related; benefits law knowledge; experience supervising staff and managing brokers and vendors; knowledge of Catholic Church structures.",
+          "status": "Recent; likely open, not confirmed."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.catholicjobs.com/job/6773178192",
+        "verified_note": "Open: posted Dec 7, 2026, expires Feb 5, 2027; requires at least 5 years (7-10 preferred) of benefits management and team supervision. The page shows no salary figure, so the pay is not confirmed."
       },
       {
         "employer": "ProspectBlue (recruiter; client not named)",
@@ -497,8 +706,15 @@
         "requirements": "5+ years in HR, including 3+ in benefits and leave administration; English and Spanish.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on November and December 2026 board pages. No direct link found.",
-        "seen_on": "https://www.ziprecruiter.com/co/prospectblue/Jobs/-in-Richmond,VA"
+        "status": "open",
+        "seen_on": "https://www.ziprecruiter.com/co/prospectblue/Jobs/-in-Richmond,VA",
+        "was": {
+          "status": "Seen on November and December 2026 board pages. No direct link found."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://evoportalus.tracker-rms.com/Opportunity/LiteJob?db=ProspectBlue&id=11571",
+        "verified_note": "The recruiter's page (posted Dec 17, 2026) requires 5+ years of HR with 3+ in benefits and leave and Spanish fluency; the LinkedIn copy shows $85,000-$95,000."
       },
       {
         "employer": "Capital One",
@@ -511,7 +727,11 @@
         "accepts_clerical_experience": false,
         "basis": "search result text",
         "status": "Dates conflict across copies: 2026-03-31, 2026-08-24 and 2026-12-17.",
-        "seen_on": null
+        "seen_on": null,
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.careerbuilder.com/job-details/manager-compensation-richmond-va--0007fe0d-445c-4150-a842-2e8c18f25e2e",
+        "verified_note": "CareerBuilder shows Richmond $149,800-$171,000, 4+ years in compensation, finance or analytics and 3+ years of client management; it was not found on Capital One's own site."
       }
     ],
     "board_count": null,
@@ -527,7 +747,13 @@
     "plain_note": "Three real Richmond openings turned up, but they want several years of pay or benefits work specifically, so move into a benefits or pay analyst job first if you do not have that.",
     "route_flags": [
       "Very small occupation: about 130 local jobs and 1,600 openings a year nationwide."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 23,700 and 1,600 annual openings for 2025-35, matching the file. The 'no Virginia licence' statement cites no page and was not checked."
+    }
   },
   {
     "soc": "11-2032",
@@ -550,7 +776,11 @@
         "url": "https://accreditation.prsa.org/MyAPR/Content/Apply/APR/APR_FAQ.aspx",
         "as_of": "2026-07-01",
         "basis": "search result text",
-        "note": "$495 for members of participating groups, $745 for others. Five years of PR experience is recommended. 12 months is the maximum allowed."
+        "note": "$495 for members of participating groups, $745 for others. Five years of PR experience is recommended. 12 months is the maximum allowed.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://accreditation.prsa.org/MyAPR/Content/Apply/APR/APR_FAQ.aspx",
+        "verified_note": "The FAQ shows $495 member and $745 nonmember and recommends five years of PR experience; the accreditation board's candidate process chart gives one year to finish."
       }
     ],
     "postings": [
@@ -564,21 +794,40 @@
         "requirements": "At least 5 years in public relations, external affairs, corporate communications or related.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on board pages dated July and December 2026; status not confirmed.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "Seen on board pages dated July and December 2026; status not confirmed."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://career.alfalaval.com/jobs/public-affairs-manager-richmond-virginia-united-states",
+        "verified_note": "The employer's page returns 'Page not found'."
       },
       {
         "employer": "Northern Virginia Community College (listed under Richmond)",
         "title": "Director of Communications and Enrollment Marketing",
-        "place": "Listed as Richmond; probably Northern Virginia",
-        "pay": null,
+        "place": "Fairfax County (Northern Virginia), not Richmond",
+        "pay": "$135,000-$150,000/year",
         "posted": "2026-12-25",
-        "url": "https://lensa.com/job-v1/northern-va-community-college/richmond-va/director-of-communications/7b194ab7b4fecea0ec3680f13f1fdb46",
-        "requirements": "Not shown in results.",
-        "accepts_clerical_experience": null,
+        "url": "https://jobs.vccs.edu/postings/103947",
+        "requirements": "Experience leading and supervising a team and developing institution-wide communications programs; strong writing and communication.",
+        "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Applications 2026-12-22 to 2027-01-22. The location is doubtful, so do not count it as a Richmond job without checking.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "place": "Listed as Richmond; probably Northern Virginia",
+          "pay": null,
+          "url": "https://lensa.com/job-v1/northern-va-community-college/richmond-va/director-of-communications/7b194ab7b4fecea0ec3680f13f1fdb46",
+          "status": "Applications 2026-12-22 to 2027-01-22. The location is doubtful, so do not count it as a Richmond job without checking.",
+          "requirements": "Not shown in results.",
+          "accepts_clerical_experience": null
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://jobs.vccs.edu/postings/103947",
+        "verified_note": "Open, closes Jan 22, 2027, but the work location is Fairfax County (not Richmond) and the hiring range is $135,000-$150,000."
       },
       {
         "employer": "Sands Anderson",
@@ -586,12 +835,22 @@
         "place": "Richmond (23219)",
         "pay": "$85,000-$105,000/year",
         "posted": null,
-        "url": null,
-        "requirements": "Bachelor's degree in marketing, communications, PR, journalism, business or related. Years of experience not shown.",
-        "accepts_clerical_experience": null,
+        "url": "https://apply.clearcompany.com/sandsanderson?jobId=963e0683-fa31-b084-e0f8-250b15c75d7e",
+        "requirements": "Bachelor's degree in marketing, communications, PR, journalism, business or related; about 4 to 8 years of progressively responsible marketing, PR or communications experience.",
+        "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on a December 2026 Glassdoor page. Closer to marketing than PR. No direct link found.",
-        "seen_on": "https://www.glassdoor.com/Job/richmond-communications-and-marketing-manager-jobs-SRCH_IL.0,8_IC1130198_KO9,45.htm"
+        "status": "open",
+        "seen_on": "https://www.glassdoor.com/Job/richmond-communications-and-marketing-manager-jobs-SRCH_IL.0,8_IC1130198_KO9,45.htm",
+        "was": {
+          "requirements": "Bachelor's degree in marketing, communications, PR, journalism, business or related. Years of experience not shown.",
+          "accepts_clerical_experience": null,
+          "url": null,
+          "status": "Seen on a December 2026 Glassdoor page. Closer to marketing than PR. No direct link found."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://apply.clearcompany.com/sandsanderson?jobId=963e0683-fa31-b084-e0f8-250b15c75d7e",
+        "verified_note": "The firm's job page (copy dated December 2026, still on its job list) shows $85,000-$105,000 and asks about 4 to 8 years of marketing, PR or communications experience."
       },
       {
         "employer": "City of Hopewell",
@@ -599,25 +858,40 @@
         "place": "Hopewell",
         "pay": "$117,042.74-$135,947.87/year",
         "posted": null,
-        "url": null,
+        "url": "https://www.governmentjobs.com/careers/hopewell/jobs/5474981-0/director-of-communication-and-intergovernmental-relations",
         "requirements": "Bachelor's degree with PR, journalism, business or marketing coursework and extensive government experience, or an equivalent mix.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on September and October 2026 pages; may be closed. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-director-of-communications-l-richmond,-va-jobs.html"
+        "status": "closed",
+        "seen_on": "https://www.indeed.com/q-director-of-communications-l-richmond,-va-jobs.html",
+        "was": {
+          "status": "Seen on September and October 2026 pages; may be closed. No direct link found.",
+          "url": null
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.governmentjobs.com/careers/hopewell/jobs/5474981-0/director-of-communication-and-intergovernmental-relations",
+        "verified_note": "The city's page shows the same pay and requirements with a closing date of 11/17/2026."
       },
       {
         "employer": "Virginia Education Association",
         "title": "Director of Communications and Public Affairs",
         "place": "Richmond",
-        "pay": null,
+        "pay": "$125,000-$165,000/year",
         "posted": "2026-09-21",
         "url": "https://www.unionjobs.com/listing/31427-director-of-communications-and-public-affairs",
         "requirements": "At least 7 years in strategic communications, PR, public affairs or journalism; bachelor's degree preferred.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
         "status": "Three months old; may be closed.",
-        "seen_on": null
+        "seen_on": null,
+        "was": {
+          "pay": null
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.unionjobs.com/listing/31427-director-of-communications-and-public-affairs",
+        "verified_note": "A copy dated October 2026 shows $125,000-$165,000, at least seven years of experience and 'open until filled'; today's status could not be seen."
       }
     ],
     "board_count": {
@@ -639,7 +913,13 @@
     "plain_note": "Employers here want at least five years of public relations or communications work, and HR or teaching experience does not usually count as that.",
     "route_flags": [
       "Weak route: every posting that stated its experience asked for years of communications work, which the source jobs do not provide."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 80,800 and 6,100 annual openings for 2025-35, matching the file. The 'no Virginia licence' statement cites no page and was not checked."
+    }
   },
   {
     "soc": "11-3013",
@@ -657,12 +937,21 @@
       {
         "name": "Facility Management Professional (FMP)",
         "provider": "International Facility Management Association (IFMA)",
-        "cost": 1850,
+        "cost": 2150,
         "months": null,
-        "url": "https://ifmadev.ifma.org/credentials/fmp-new/",
+        "url": "https://ifma.org/fmp",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "Nonmember bundle on a test copy of IFMA's site; member price $1,550. Other sites say up to $2,150. No prerequisites. Up to 24 months of access; one guide says about 57 hours of study."
+        "note": "Standard (nonmember) bundle price; full member price $1,850. No prerequisites. Up to 24 months of access.",
+        "was": {
+          "cost": 1850,
+          "url": "https://ifmadev.ifma.org/credentials/fmp-new/",
+          "note": "Nonmember bundle on a test copy of IFMA's site; member price $1,550. Other sites say up to $2,150. No prerequisites. Up to 24 months of access; one guide says about 57 hours of study."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://ifma.org/fmp",
+        "verified_note": "IFMA's live page prices the FMP bundle at $1,850 for full members and $2,150 standard, with 24 months of access and no prerequisites."
       }
     ],
     "postings": [
@@ -676,8 +965,15 @@
         "requirements": "Bachelor's degree received by May 2027, ideally engineering or plant operations; one year of related work or internship preferred, not required; willing to relocate.",
         "accepts_clerical_experience": null,
         "basis": "search result text",
-        "status": "The degree date points to a current cycle; posting date not shown.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "status": "The degree date points to a current cycle; posting date not shown."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://careers.compass-usa.com/facilities-management-manager-in-training-crothall-healthcare-vcu-medical-center/job/8A5023D20F50D9F3644825BFB774263F",
+        "verified_note": "The live page shows $76,000-$78,500, a bachelor's by May 2027 required and one year of related work preferred."
       },
       {
         "employer": "AMF Bakery",
@@ -685,12 +981,20 @@
         "place": "Richmond",
         "pay": "$100,000-$110,000/year",
         "posted": null,
-        "url": "https://www.ziprecruiter.com/c/AMF-Bakery/Job/Safety-and-Facilities-Maintenance-Manager/-in-Richmond,VA?jid=fe847b9518c3e41e",
+        "url": "https://amfbakery.isolvedhire.com/jobs/1859029",
         "requirements": "Associate's or bachelor's in engineering with 5 years preferred; relevant maintenance experience considered; safety training provided.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "This link is about 11 months old and shows $53,100-$85,000; the higher pay is from a December 2026 Glassdoor page.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "status": "This link is about 11 months old and shows $53,100-$85,000; the higher pay is from a December 2026 Glassdoor page.",
+          "url": "https://www.ziprecruiter.com/c/AMF-Bakery/Job/Safety-and-Facilities-Maintenance-Manager/-in-Richmond,VA?jid=fe847b9518c3e41e"
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://amfbakery.isolvedhire.com/jobs/1859029",
+        "verified_note": "The employer's job board shows Safety and Facilities Manager at $100,000-$110,000, posted Sept 4, 2026, still listed; relevant experience will be considered."
       },
       {
         "employer": "CBRE",
@@ -699,11 +1003,18 @@
         "pay": null,
         "posted": null,
         "url": "https://www.glassdoor.com/job-listing/facilities-manager-healthcare-site-cbre-JV_IC1130198_KO0,34_KE35,39.htm?jl=1010108572120",
-        "requirements": "Hospital or healthcare facilities experience.",
+        "requirements": "3-5 years of relevant experience (education can count in combination); Facility Management certification preferred; healthcare (Joint Commission) experience highly preferred.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
         "status": "Posting date and current status not confirmed. Only a Glassdoor pay estimate was shown ($76,000-$126,000).",
-        "seen_on": null
+        "seen_on": null,
+        "was": {
+          "requirements": "Hospital or healthcare facilities experience."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.glassdoor.com/job-listing/facilities-manager-healthcare-site-cbre-JV_IC1130198_KO0,34_KE35,39.htm?jl=1010108572120",
+        "verified_note": "A copy dated May 2026 asks 3-5 years of relevant experience, with certification preferred; today's status could not be seen."
       },
       {
         "employer": "Flex",
@@ -711,12 +1022,22 @@
         "place": "Henrico County",
         "pay": "$95,900-$131,900/year",
         "posted": null,
-        "url": null,
-        "requirements": "Not shown in results.",
-        "accepts_clerical_experience": null,
+        "url": "https://flextronics.wd1.myworkdayjobs.com/Anord_Mardix_Careers/job/USA-VA-Henrico/Facilities-Manager_WD226340",
+        "requirements": "BS in electrical engineering, a related degree or equivalent; at least 5 years in facilities engineering or a related field, including supervision.",
+        "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. No direct link found.",
-        "seen_on": "https://www.indeed.com/q-facilities-manager-l-henrico-county,-va-jobs.html"
+        "status": "open",
+        "seen_on": "https://www.indeed.com/q-facilities-manager-l-henrico-county,-va-jobs.html",
+        "was": {
+          "requirements": "Not shown in results.",
+          "accepts_clerical_experience": null,
+          "url": null,
+          "status": "Posting date and current status not confirmed. No direct link found."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Anord_Mardix_Careers/job/USA-VA-Henrico/Facilities-Manager_WD226340",
+        "verified_note": "Flex's own system shows it open with an end date of Jan 1, 2027, requiring an engineering or related degree or equivalent and at least 5 years of facilities engineering including supervision."
       }
     ],
     "board_count": {
@@ -739,7 +1060,13 @@
     "route_flags": [
       "Pay cut risk: the trainee job pays well below the local median for systems analysts ($105,190).",
       "The national openings page covers a wider group; 14,200 is the facilities managers line in the BLS table."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 165,900 and 14,200 annual openings for 2025-35, matching the file. The 'no Virginia licence' statement cites no page and was not checked."
+    }
   },
   {
     "soc": "11-9041",
@@ -752,17 +1079,25 @@
     "cost_min": null,
     "cost_max": null,
     "months_cost_basis": "Source: software developers. A four-year engineering degree would normally come first if they do not have one. No price or length was researched.",
-    "licence": "Virginia requires a professional engineer (PE) licence for regulated engineering work, with exemptions that were not confirmed here. The state form asks for at least 4 years of qualifying experience with an accredited engineering degree and at least 20 years with a non-engineering degree. Exam and fee details not confirmed.",
+    "licence": "Virginia requires a professional engineer (PE) licence for regulated engineering work, with exemptions (Code of Virginia 54.1-401, 54.1-402). Qualifying experience: 4 years with an accredited (ABET) engineering degree; 6 with a related science, engineering technology or non-ABET engineering degree; 10 with board-judged equivalent coursework; all three need the fundamentals exam. 20 years without that exam still needs an engineering, technology or related science degree. Initial application fee $120.",
     "training": [
       {
         "name": "Virginia professional engineer licence application",
         "provider": "Virginia DPOR",
-        "cost": null,
+        "cost": 120,
         "months": null,
         "url": "https://www.dpor.virginia.gov/sites/default/files/boards/APELS/A416-0402LIC_pdf.pdf",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "Not a course. Third-party sites give the fee as $100, $120 or $165."
+        "note": "Not a course. Application fee $120 per regulation; exam fees not included.",
+        "was": {
+          "cost": null,
+          "note": "Not a course. Third-party sites give the fee as $100, $120 or $165."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://law.lis.virginia.gov/admincode/title18/agency10/chapter20/section170/",
+        "verified_note": "The current fee regulation (18VAC10-20-170, amended August 2025) sets the initial PE application at $120; the DPOR form dated 08/2023 still prints $60."
       }
     ],
     "postings": [
@@ -777,20 +1112,34 @@
         "accepts_clerical_experience": null,
         "basis": "search result text",
         "status": "A copy dated 2026-10-26 was valid only to 2026-11-30, so it may be closed.",
-        "seen_on": null
+        "seen_on": null,
+        "verified": "unreachable",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://careers.se.com/jobs/133923?lang=en-us",
+        "verified_note": "The employer's page refused access; a third-party copy read today shows the title listed about 17 days ago, without confirming pay."
       },
       {
-        "employer": "Virginia Department of Transportation",
+        "employer": "Virginia Department of Rail and Public Transportation",
         "title": "Engineering Manager",
         "place": "Richmond and other sites",
-        "pay": "About $180,000/year",
+        "pay": "Up to $180,000/year",
         "posted": null,
         "url": "https://hiringcafe.com/job/engineering-manager-virginia-department-of-transportation-richmond-6o32z9rnjlsc4aix",
-        "requirements": "Engineering or related degree; five or more years of progressively responsible experience; Virginia PE licence, or able to get it within 12 months.",
+        "requirements": "Virginia PE licence; degree in civil or closely related engineering, or equivalent education and transportation engineering experience; experience leading engineering staff and consultants.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed.",
-        "seen_on": null
+        "status": "closed",
+        "seen_on": null,
+        "was": {
+          "employer": "Virginia Department of Transportation",
+          "pay": "About $180,000/year",
+          "requirements": "Engineering or related degree; five or more years of progressively responsible experience; Virginia PE licence, or able to get it within 12 months.",
+          "status": "Posting date and current status not confirmed."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://hiringcafe.com/job/engineering-manager-virginia-department-of-transportation-richmond-6o32z9rnjlsc4aix",
+        "verified_note": "The page says the job has expired; the agency is the Department of Rail and Public Transportation, pay up to $180,000, Virginia PE licence required."
       }
     ],
     "board_count": {
@@ -811,7 +1160,16 @@
     "plain_note": "These jobs run teams of civil, electrical or mechanical engineers, so without an engineering degree a software developer is unlikely to qualify, and some also need a state licence.",
     "route_flags": [
       "Likely broken route for software developers: software engineering managers are counted under computer and information systems managers (11-3021), not here. Basis for that classification point: general knowledge, unverified."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "corrected",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://law.lis.virginia.gov/admincode/title18/agency10/chapter20/section210/",
+      "verified_note": "BLS shows 2025 employment of 220,900 and 14,900 annual openings for 2025-35, matching the file. Licence corrected from 18VAC10-20-210 (read with the BLS table for the numbers): 20 years applies to engineering, technology or science graduates who skip the fundamentals exam, not to non-engineering degrees.",
+      "was": {
+        "licence": "Virginia requires a professional engineer (PE) licence for regulated engineering work, with exemptions that were not confirmed here. The state form asks for at least 4 years of qualifying experience with an accredited engineering degree and at least 20 years with a non-engineering degree. Exam and fee details not confirmed."
+      }
+    }
   },
   {
     "soc": "11-9121",
@@ -837,8 +1195,15 @@
         "requirements": "B.S. or equivalent experience in a science or technology field; text cut off.",
         "accepts_clerical_experience": null,
         "basis": "search result text",
-        "status": "The date appeared in one search and not in a second. A lab support role, not a senior science manager.",
-        "seen_on": null
+        "status": "closed",
+        "seen_on": null,
+        "was": {
+          "status": "The date appeared in one search and not in a second. A lab support role, not a senior science manager."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://jobs.chronicle.com/job/38046420/research-lab-manager/?TrackID=10",
+        "verified_note": "The page says the job has expired; it was posted Oct 1, 2026 at $65,000-$75,000 and asked a B.S. or equivalent experience."
       },
       {
         "employer": "Virginia Commonwealth University",
@@ -850,8 +1215,15 @@
         "requirements": "Not shown in results.",
         "accepts_clerical_experience": null,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. A lab support role.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "Posting date and current status not confirmed. A lab support role."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.jobs.virginia.gov/jobs/lab-manager-department-of-cellular-molecular-and-genetic-medicine-mcv-main-campus-virginia-united-states",
+        "verified_note": "The page now returns 404; a July 2026 copy showed pay up to $70,000."
       },
       {
         "employer": "Virginia Commonwealth University",
@@ -863,8 +1235,15 @@
         "requirements": "Prepares and runs biological samples; training toward data analysis offered. Qualifications not shown.",
         "accepts_clerical_experience": null,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. A lab support role.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "Posting date and current status not confirmed. A lab support role."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.jobs.virginia.gov/jobs/lipidomics-and-metabolomics-lab-manager-richmond-virginia-united-states",
+        "verified_note": "The page returns 404."
       },
       {
         "employer": "Virginia Physicians, Inc.",
@@ -876,8 +1255,15 @@
         "requirements": "Bachelor's in a laboratory field; at least 5 years of clinical lab work; at least 3 years leading staff.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on October 2026 pages; may be closed. No direct link found. May be coded to medical and health services managers.",
-        "seen_on": "https://www.indeed.com/q-laboratory-manager-l-glen-allen,-va-jobs.html"
+        "status": "closed",
+        "seen_on": "https://www.indeed.com/q-laboratory-manager-l-glen-allen,-va-jobs.html",
+        "was": {
+          "status": "Seen on October 2026 pages; may be closed. No direct link found. May be coded to medical and health services managers."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.glassdoor.com/job-listing/laboratory-manager-virginia-physicians-inc-JV_IC1130160_KO0,18_KE19,42.htm?jl=1010302340410",
+        "verified_note": "Glassdoor says the job posted Oct 21, 2026 has expired; pay and requirements match."
       }
     ],
     "board_count": {
@@ -900,7 +1286,13 @@
       "Likely broken for systems analysts and health records staff who lack science or lab experience.",
       "Lab manager pay found ($65,000-$75,000) is far below this occupation's local 25th percentile ($103,680), so the pay gain in routes.csv should not be promised.",
       "No training option was found or priced."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 112,200 and 9,200 annual openings for 2025-35, matching the file."
+    }
   },
   {
     "soc": "17-2112",
@@ -913,7 +1305,7 @@
     "cost_min": null,
     "cost_max": null,
     "months_cost_basis": "Sources: operations research analysts and technical writers. A quantitative degree may be enough for some employers; otherwise a four-year degree. The degree route was not priced.",
-    "licence": "Usually none for plant jobs. A PE licence is needed only for regulated engineering work offered to the public. The exemption for a manufacturer's own staff comes from secondary sources; the statute text was not confirmed.",
+    "licence": "Usually none for plant jobs. A PE licence is needed only for regulated engineering work. Code of Virginia 54.1-401(6) exempts engineering by a person or company on property it owns or leases, unless public health or safety is involved.",
     "training": [
       {
         "name": "Lean Six Sigma Green Belt, live online",
@@ -923,7 +1315,11 @@
         "url": "https://www.eventbrite.com/e/lean-six-sigma-green-belt-confirmed-richmond-in-person-training-tickets-1989411795233",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "$1,799 in person in Richmond, 4 days. Other providers charge $1,695 to $3,195. Helps a resume; does not replace a degree. Provider quality not checked."
+        "note": "$1,799 in person in Richmond, 4 days. Other providers charge $1,695 to $3,195. Helps a resume; does not replace a degree. Provider quality not checked.",
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.eventbrite.com/e/lean-six-sigma-green-belt-confirmed-richmond-in-person-training-tickets-1989411795233",
+        "verified_note": "The Eventbrite page returns 404, so the $999 and $1,799 prices could not be seen."
       },
       {
         "name": "Lean Six Sigma Green Belt, online, exam included",
@@ -933,7 +1329,11 @@
         "url": "https://careertraining.centralvirginia.edu/training-programs/lean-six-sigma-green-belt/",
         "as_of": "2026",
         "basis": "search result text",
-        "note": "Online, so reachable from Richmond. No CCWA course was found."
+        "note": "Online, so reachable from Richmond. No CCWA course was found.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://careertraining.centralvirginia.edu/training-programs/lean-six-sigma-green-belt/",
+        "verified_note": "$2,046, 50 course hours, 6 months of access, exam included (fetch service copy dated September 2026)."
       }
     ],
     "postings": [
@@ -941,14 +1341,24 @@
         "employer": "Super Radiator Coils",
         "title": "Industrial Engineer",
         "place": "North Chesterfield (23236)",
-        "pay": "$75,000-$85,000/year",
+        "pay": "$85,000-$95,000/year",
         "posted": null,
-        "url": "https://careers.atmae.org/job/industrial-engineer/85125435/",
-        "requirements": "Industrial engineering degree desired. The Randstad copy targets recent engineering graduates or people with equivalent experience and lists 0 years.",
+        "url": "https://secure4.saashr.com/ta/6171300.careers?ShowJob=1074004226",
+        "requirements": "Undergraduate industrial engineering degree desired; no years of experience stated in the posting text (one aggregator tags it mid-level, 36 months).",
         "accepts_clerical_experience": null,
         "basis": "search result text",
-        "status": "Copies dated from mid-2026 into November 2026; may still be open.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "pay": "$75,000-$85,000/year",
+          "requirements": "Industrial engineering degree desired. The Randstad copy targets recent engineering graduates or people with equivalent experience and lists 0 years.",
+          "url": "https://careers.atmae.org/job/industrial-engineer/85125435/",
+          "status": "Copies dated from mid-2026 into November 2026; may still be open."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://secure4.saashr.com/ta/6171300.careers?CareersSearch&career_portal_id=377348&ein_id=68293120&lang=en-US",
+        "verified_note": "The employer's job board (copy dated November 2026) lists Industrial Engineer at $85,000-$95,000; a mirror shows an IE degree desired, posted Nov 12, valid to Jan 21, 2027, tagged 36 months of experience although the text states no years."
       }
     ],
     "board_count": {
@@ -970,7 +1380,16 @@
     "route_flags": [
       "Weak for technical writers without an engineering degree; more plausible for operations research analysts, though at lower entry pay.",
       "ABB's Richmond industrial engineer job asked for 5 years and showed a closing date of 2026-12-20, so it is left out."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "corrected",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://law.lis.virginia.gov/vacode/title54.1/chapter4/section54.1-401/",
+      "verified_note": "BLS shows 2025 employment of 365,100 and 23,100 annual openings for 2025-35, matching the file. Licence: the exemption's statute text, previously unconfirmed, is in Code 54.1-401(6).",
+      "was": {
+        "licence": "Usually none for plant jobs. A PE licence is needed only for regulated engineering work offered to the public. The exemption for a manufacturer's own staff comes from secondary sources; the statute text was not confirmed."
+      }
+    }
   },
   {
     "soc": "27-1011",
@@ -993,7 +1412,11 @@
         "url": "https://brandcenter.vcu.edu/program/masters-program/",
         "as_of": "2026-27",
         "basis": "search result text",
-        "note": "$27,149 a year in-state, $27,839 out of state. Two-year total computed at the same rate. No separate art direction price was found; the rate is assumed to apply. Living costs extra."
+        "note": "$27,149 a year in-state, $27,839 out of state. Two-year total computed at the same rate. No separate art direction price was found; the rate is assumed to apply. Living costs extra.",
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://brandcenter.vcu.edu/program/masters-program/",
+        "verified_note": "Two years full time (60 weeks); 2026-27 tuition and fees $27,149 in-state, $27,839 out of state (fetch service copy dated October 2026)."
       }
     ],
     "postings": [
@@ -1007,8 +1430,15 @@
         "requirements": "Bachelor's degree or military experience; at least 2 years of professional digital design; 2 years in Adobe Creative Suite; portfolio.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Recent; likely open, not confirmed. Best fit found for a graphic designer.",
-        "seen_on": null
+        "status": "open",
+        "seen_on": null,
+        "was": {
+          "status": "Recent; likely open, not confirmed. Best fit found for a graphic designer."
+        },
+        "verified": "confirmed",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.capitalonecareers.com/job/richmond/senior-associate-art-director-brand-creative/1732/104179612256",
+        "verified_note": "The live page, posted Dec 4, 2026, shows Richmond $87,700-$100,100, 2 years of digital design and Adobe experience and a portfolio."
       },
       {
         "employer": "Capital One",
@@ -1020,8 +1450,15 @@
         "requirements": "Bachelor's degree or military experience; at least 2 years across several creative mediums. Portfolio and 5+ years preferred.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Posting date and current status not confirmed. Older job number than the one above.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "Posting date and current status not confirmed. Older job number than the one above."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.capitalonecareers.com/job/richmond/senior-associate-creative-art-director/1732/99018777072",
+        "verified_note": "Capital One's page returns a 404 job error."
       },
       {
         "employer": "Capital One",
@@ -1033,8 +1470,15 @@
         "requirements": "At least 5 years as an art director. Copies add 3 years leading creative teams.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "The same page also gives 2026-11-09. Status not confirmed.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "The same page also gives 2026-11-09. Status not confirmed."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.capitalonecareers.com/job/richmond/manager-art-director-retail-bank/1732/102826234576",
+        "verified_note": "Capital One's page returns a 404 job error."
       },
       {
         "employer": "EAB",
@@ -1043,11 +1487,20 @@
         "pay": "$25/hour, about 6 months",
         "posted": null,
         "url": null,
-        "requirements": "Not shown in results.",
-        "accepts_clerical_experience": null,
+        "requirements": "Bachelor's degree in a related field and at least 2 years of marketing or advertising experience.",
+        "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "Seen on September 2026 pages; may be closed. No direct link found.",
-        "seen_on": "https://www.glassdoor.com/Job/richmond-art-director-jobs-SRCH_IL.0,8_IC1130198_KO9,21.htm"
+        "status": "closed or removed",
+        "seen_on": "https://www.glassdoor.com/Job/richmond-art-director-jobs-SRCH_IL.0,8_IC1130198_KO9,21.htm",
+        "was": {
+          "requirements": "Not shown in results.",
+          "accepts_clerical_experience": null,
+          "status": "Seen on September 2026 pages; may be closed. No direct link found."
+        },
+        "verified": "corrected",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.edtech.com/jobs/art-director-temporary-advancement-marketing-services-48043",
+        "verified_note": "EAB's own job board lists no art director today; a September 2026 copy shows $25/hour, about 6 months, a bachelor's and at least 2 years of marketing or advertising."
       },
       {
         "employer": "Virginia Living magazine",
@@ -1059,8 +1512,15 @@
         "requirements": "At least 5 years of high-level design at a magazine, agency or communications group.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "The page was about 284 days old; may be closed.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "The page was about 284 days old; may be closed."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.spd.org/job-board/art-director-virginia-living-magazine",
+        "verified_note": "The page returns 404 today; a fetch service copy showed it posted March 20, 2026 with pay 'Competitive'."
       }
     ],
     "board_count": {
@@ -1083,7 +1543,13 @@
       "Only one employer (Capital One) accounts for the reachable openings found.",
       "Technical writers and curators without design portfolios do not meet the stated requirements.",
       "FIVE19 Creative's January 2026 posting was removed in May 2026 and is left out."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 140,200 and 12,200 annual openings for 2025-35, matching the file. The 'no Virginia licence' statement cites no page and was not checked."
+    }
   },
   {
     "soc": "27-1021",
@@ -1109,8 +1575,15 @@
         "requirements": "Bachelor's in industrial or packaging design (one copy allows equivalent experience); 2+ years in packaging, industrial design, engineering or store displays; CAD.",
         "accepts_clerical_experience": false,
         "basis": "search result text",
-        "status": "The date is from a ZipRecruiter copy. Pay appears only on JobLeads; Indeed shows none. May be closed.",
-        "seen_on": null
+        "status": "closed or removed",
+        "seen_on": null,
+        "was": {
+          "status": "The date is from a ZipRecruiter copy. Pay appears only on JobLeads; Indeed shows none. May be closed."
+        },
+        "verified": "not_found",
+        "verified_at": "2026-12-30",
+        "verified_url": "https://www.jobleads.com/us/job/packaging-designer-cad-prototyping-creative-packaging--richmond--e202661c60a8d4ad787a45ba40bc0ddf1",
+        "verified_note": "The page returns 410 Gone and no other copy was found."
       }
     ],
     "board_count": null,
@@ -1127,6 +1600,12 @@
       "Thin local demand: one posting found, no usable job board count.",
       "The posting's $60,000-$80,000 overlaps current graphic designer pay ($66,350 median), so a raise is not assured.",
       "No training option was found or priced."
-    ]
+    ],
+    "occupation_verified": {
+      "verified": "confirmed",
+      "verified_at": "2026-12-30",
+      "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+      "verified_note": "BLS shows 2025 employment of 35,400 and 2,800 annual openings for 2025-35, matching the file. The 'no Virginia licence' statement cites no page and was not checked."
+    }
   }
 ]

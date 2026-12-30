@@ -63,8 +63,10 @@ Detail: [`output/retitle_test.txt`](../output/retitle_test.txt).
 
 - The data counts jobs, not people. No one has been followed along a route.
 - Nothing here shows that AI caused a decline. Exposed does not mean at risk.
-- Openings, prices, training times and employer events come from search result text. No page
-  could be opened from the environment that built this.
+- Openings, prices and training times were first read as search result text, then checked
+  against the source pages on 2026-12-30. Each item in data/routes_facts carries the verdict
+  (confirmed, corrected, not found or unreachable) and the page read. Most job ads first
+  listed had closed by then. Employer events in the two open tests are still search result text.
 - The openings estimate assumes Richmond turns over at the national rate.
 - Short training does not mean no experience is needed. Many postings ask for some.
 - Where the new job's sampling error is published as zero, the growth test passes by default.
@@ -83,7 +85,7 @@ def main() -> int:
                          for t in f.get("training") or []]
         g["postings"] = [{k: t.get(k) for k in ("employer", "title", "pay", "posted", "url", "status",
                                                  "accepts_clerical_experience")} for t in f.get("postings") or []
-                         if not str(t.get("status") or "").startswith("Closed")]
+                         if not str(t.get("status") or "").lower().startswith("closed")]
         facts[soc] = g
     r = pd.read_csv(OUT / "routes.csv")
     r = r.merge(pd.read_csv(OUT / "route_openings.csv")[["src", "dst", "openings_est", "usable"]], on=["src", "dst"])
@@ -131,7 +133,7 @@ def main() -> int:
                 f"{' (' + tidy(str(e['date'])) + ')' if e.get('date') else ''}. {tidy(str(e.get('strength') or ''))} evidence</li>"
                 for e in t["evidence"])
             checks.append(f"<tr><td>{name}</td><td><b>{tidy(t['verdict'].split(':')[0])}</b></td><td>{tidy(t.get('reason') or t['verdict'].split(': ', 1)[-1].capitalize())}"
-                          f"<details><summary>{len(t['evidence'])} named sources, read as search results</summary><ul>{items}</ul></details></td></tr>")
+                          f"<details><summary>{len(t['evidence'])} named sources</summary><ul>{items}</ul></details></td></tr>")
         else:
             checks.append(f"<tr><td>{name}</td><td><b>running</b></td><td>Evidence is being collected.</td></tr>")
     checks.append(f"<tr><td>Published figures match the federal files</td><td><b>pass</b></td><td>{tidy(st.get('verify', 'scripts/verify.py recomputes the route figures from the May 2023 and May 2025 wage files.'))}</td></tr></tbody></table>")
@@ -144,7 +146,7 @@ def main() -> int:
               "<li>It does not show that AI caused any decline. Exposed does not mean at risk.</li>"
               "<li>The $20 million wage target is not met or counted here. Only a workforce agency's records can show it.</li>"
               "<li>New jobs are open to everyone, not held for displaced workers.</li>"
-              "<li>Job ads, prices and course lengths come from search results, and few ads were confirmed as still open. Check them before advising anyone.</li></ul>")
+              "<li>Job ads, prices and course lengths were checked against their source pages on 30 December 2026. Most ads first listed had closed, and closed ones are not shown. Ads close fast, so check again before advising anyone.</li></ul>")
     method = ("<p>Every destination must have grown from May 2023 to May 2025 and pay at least the old job's average. Then two tests apply. "
               "Growth: the gain must exceed the survey's own sampling error at 95% confidence, one-sided. "
               "Starting pay: the lower-quarter wage in the new job must be at least the middle wage in the old one.</p>"

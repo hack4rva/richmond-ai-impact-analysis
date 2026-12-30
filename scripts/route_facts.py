@@ -12,8 +12,8 @@ A route is usable when it passes both tests, has a short entry, and is not liste
 experience_blocks.json, a judgement call that names routes where the postings found ask
 for years of experience the old job does not give.
 
-The evidence is search result text (data/routes_facts); no page could be opened. It is
-therefore kept apart from the two tests in routes.py, which rest on federal data.
+The evidence (data/routes_facts) began as search result text and was checked against the
+source pages on 2026-12-30; each item records the verdict and the page read. It is still kept apart from the two tests in routes.py, which rest on federal data.
 """
 
 from pathlib import Path

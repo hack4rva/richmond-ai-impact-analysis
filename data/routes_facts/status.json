@@ -17,8 +17,8 @@
    "The work is on GitHub in the branch claude/big-bet-2-routes. It is not merged and there is no pull request."
   ],
   [
-   "Check every opening and price before using it",
-   "This environment blocks all the sites that hold them, so they were read as search results. To let a later run open the pages, allow www.bls.gov, api.census.gov, www.onetcenter.org, vec.virginia.gov, virginiaworks.gov, jobs.virginia.gov, reynolds.edu, brightpoint.edu and richmondbizsense.com."
+   "Check openings again before using them",
+   "Every opening, price and training time was checked against its source page on 30 December 2026, from a laptop that could open them. Of 148 job ads, 32 were open when read; most of the rest had closed or been removed. Ads close fast."
   ],
   [
    "Send three drafts, if you agree with them",

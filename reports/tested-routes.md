@@ -50,8 +50,10 @@ Detail: [`output/retitle_test.txt`](../output/retitle_test.txt).
 
 - The data counts jobs, not people. No one has been followed along a route.
 - Nothing here shows that AI caused a decline. Exposed does not mean at risk.
-- Openings, prices, training times and employer events come from search result text. No page
-  could be opened from the environment that built this.
+- Openings, prices and training times were first read as search result text, then checked
+  against the source pages on 2026-12-30. Each item in data/routes_facts carries the verdict
+  (confirmed, corrected, not found or unreachable) and the page read. Most job ads first
+  listed had closed by then. Employer events in the two open tests are still search result text.
 - The openings estimate assumes Richmond turns over at the national rate.
 - Short training does not mean no experience is needed. Many postings ask for some.
 - Where the new job's sampling error is published as zero, the growth test passes by default.

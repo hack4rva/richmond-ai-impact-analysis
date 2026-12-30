@@ -21,7 +21,11 @@
     "url": "https://careers.progressive.com/search/job-level/entry-level/jobs",
     "as_of": "2026-12-28",
     "basis": "search result text",
-    "note": null
+    "note": null,
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.progressive.com/search/job-level/entry-level/jobs",
+    "verified_note": "Progressive's entry-level list (copy dated 2026-12-13) shows paid Claims Adjuster Trainee jobs; no Richmond one appeared on the first page of results."
    },
    {
     "name": "Associate in Claims (AIC)",
@@ -31,7 +35,11 @@
     "url": "https://umbrex.com/resources/professional-credentials-directory/aic/",
     "as_of": "2026",
     "basis": "search result text",
-    "note": "Third-party guides, which disagree: another says $900-$1,400. Time given as 6-9 or 9-12 months. Optional; no posting found requires it for a trainee."
+    "note": "Third-party guides, which disagree: another says $900-$1,400. Time given as 6-9 or 9-12 months. Optional; no posting found requires it for a trainee.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://umbrex.com/resources/professional-credentials-directory/aic/",
+    "verified_note": "The third-party guide shows $2,034-$2,274 for three packages and first exams, exams $259-$339 and an estimate of six to nine months; The Institutes' own page was not read."
    }
   ],
   "postings": [
@@ -47,7 +55,11 @@
     "basis": "search result text",
     "status": "open per result text on 2026-12-30",
     "found_on": "https://careers.progressive.com/search/job-level/entry-level/jobs",
-    "note": "Whether customer-service years count as 'relevant' is not stated. Phone-based, not field work."
+    "note": "Whether customer-service years count as 'relevant' is not stated. Phone-based, not field work.",
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.progressive.com/search/job-level/entry-level/jobs",
+    "verified_note": "The entry-level list read (copy dated 2026-12-13) showed no Richmond trainee job on its first page of 78 results, and the Richmond pay figure was not found."
    },
    {
     "employer": "Elevance Health (Anthem)",
@@ -59,9 +71,16 @@
     "requirements": "High school diploma or GED and 3 years in grievances and appeals, claims, or customer service; equivalent mix accepted",
     "accepts_clerical_experience": true,
     "basis": "search result text",
-    "status": "undated or age unclear: may be closed",
+    "status": "closed or removed",
     "found_on": "https://www.ziprecruiter.com/co/Anthem/Jobs/-in-Richmond,VA",
-    "note": "Best stated match for customer service staff, but pays about $41,000-$52,000 a year (own arithmetic, 2,080 hours), below this occupation's usual pay, and may be classed as a claims clerk. The URL result showed a Nevada pay heading; the Richmond listing came from job boards."
+    "note": "Best stated match for customer service staff, but pays about $41,000-$52,000 a year (own arithmetic, 2,080 hours), below this occupation's usual pay, and may be classed as a claims clerk. The URL result showed a Nevada pay heading; the Richmond listing came from job boards.",
+    "was": {
+     "status": "undated or age unclear: may be closed"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.elevancehealth.com/grievance-appeal-analyst-1/job/4B44CF1E93353C55F9F9B79CBBB040C4",
+    "verified_note": "Elevance's page returns 404; a similar Analyst I posting naming Richmond (JR210340, same $19.92-$24.90) was dated 2026-12-21 with an anticipated close of 2026-12-29."
    },
    {
     "employer": "Capstone ISG",
@@ -73,9 +92,16 @@
     "requirements": "College degree or equivalent; customer service skills; able to obtain and keep adjuster licences",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "undated or age unclear: may be closed",
+    "status": "closed or removed",
     "found_on": null,
-    "note": "Other Capstone listings ask only for a high school diploma or no experience."
+    "note": "Other Capstone listings ask only for a high school diploma or no experience.",
+    "was": {
+     "status": "undated or age unclear: may be closed"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4571520/Capstone-ISG-Inc/Trainee-Inside-Property-Adjuster",
+    "verified_note": "Paylocity says the job does not exist or is not currently active."
    },
    {
     "employer": "Hamilton Select",
@@ -84,12 +110,19 @@
     "pay": null,
     "posted": null,
     "url": null,
-    "requirements": "Described as entry level/trainee to learn claims concepts; full requirements not seen",
+    "requirements": "Entry level/trainee; obtain adjuster licences within 90 days of hire (employer supports); related bachelor's degree beneficial but not essential",
     "accepts_clerical_experience": null,
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": "https://www.ziprecruiter.com/Jobs/Claims-Adjuster-Trainee/--in-Virginia",
-    "note": null
+    "note": null,
+    "was": {
+     "requirements": "Described as entry level/trainee to learn claims concepts; full requirements not seen"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.glassdoor.com/job-listing/claims-adjuster-hamilton-select-hamilton-insurance-group-JV_IC1130198_KO0,31_KE32,56.htm?jl=1009831445955",
+    "verified_note": "A search excerpt of the Glassdoor listing calls it an entry level/trainee role in Richmond needing adjuster licences within 90 days, with a related bachelor's degree helpful but not essential; no posting date is shown."
    },
    {
     "employer": "Berkley",
@@ -98,12 +131,20 @@
     "pay": "$65,000-$95,000",
     "posted": "2026-09-18",
     "url": "https://www.claimsjobs.com/job/claims-representative-606511",
-    "requirements": "Adjuster licence in assigned states; related listings ask for a bachelor's degree or equivalent insurance work experience",
+    "requirements": "3-5 years handling workers' compensation claims; bachelor's degree or equivalent insurance work experience; adjuster licences in assigned states",
     "accepts_clerical_experience": false,
     "basis": "search result text",
-    "status": "posted over three months ago: may be closed",
+    "status": "closed",
     "found_on": null,
-    "note": "Not entry level."
+    "note": "Not entry level.",
+    "was": {
+     "status": "posted over three months ago: may be closed",
+     "requirements": "Adjuster licence in assigned states; related listings ask for a bachelor's degree or equivalent insurance work experience"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.claimsjobs.com/job/claims-representative-606511",
+    "verified_note": "The page says the job is no longer active; it showed $65k-$95k, published 2026-09-18, and asked for 3-5 years of workers' compensation claims experience."
    }
   ],
   "recent_closed_postings": [
@@ -155,7 +196,16 @@
   "flags": [
    "National jobs projected to fall 5.5% from 2025 to 2035, against reported growth in Richmond."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 376,100 and 20,900 annual openings, 2025-35. The SCC page confirms only public adjusters need a Virginia licence, with an exam and $50,000 bond.",
+   "also_read": [
+    "https://www.scc.virginia.gov/regulated-industries/bureau-of-insurance/licensed-agent/public-adjusters/"
+   ]
+  }
  },
  {
   "soc": "13-1199",
@@ -179,7 +229,11 @@
     "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
     "as_of": "2026 catalog",
     "basis": "search result text",
-    "note": "Sections ran Jul 29-Sep 30 and Oct 10-Dec 12, 2026; more CAPM sessions listed Jan-Mar 2027 without a price. Which 2026 catalog file holds the price was unclear. Exam fee not found. Brightpoint lists project management among FastForward fields (student pays one third of tuition), but CAPM eligibility was not confirmed."
+    "note": "Sections ran Jul 29-Sep 30 and Oct 10-Dec 12, 2026; more CAPM sessions listed Jan-Mar 2027 without a price. Which 2026 catalog file holds the price was unclear. Exam fee not found. Brightpoint lists project management among FastForward fields (student pays one third of tuition), but CAPM eligibility was not confirmed.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "verified_note": "The July-December 2026 catalog shows CAPM sections Jul 29-Sep 30 and Oct 10-Dec 12 at a $700 FastForward rate for eligible Virginia residents; a $1,500 self-paced CAPM price, the 2025 price and 2027 sessions were not found in it."
    },
    {
     "name": "Associate degree in business, then transfer to a bachelor's",
@@ -189,7 +243,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [
@@ -203,9 +265,16 @@
     "requirements": "Considerable knowledge of project management, outreach and negotiation; data analysis; legislative process; policies and procedures",
     "accepts_clerical_experience": false,
     "basis": "search result text",
-    "status": "open per result text on 2026-12-30",
+    "status": "open",
     "found_on": null,
-    "note": "No degree seen in the result text, but aimed at experienced programme staff."
+    "note": "No degree seen in the result text, but aimed at experienced programme staff.",
+    "was": {
+     "status": "open per result text on 2026-12-30"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/dsa-program-specialist-02849-richmond-virginia-united-states",
+    "verified_note": "The posting (copy dated 2026-12-29) shows $63,555-$73,088 and closes 2027-01-04."
    },
    {
     "employer": "Capital One",
@@ -214,12 +283,20 @@
     "pay": "$101,100-$115,400",
     "posted": "2026-12-09",
     "url": "https://zapply.jobs/jobs/8dcef425-a571-405a-b926-7c8046fadfd7/",
-    "requirements": null,
+    "requirements": "At least 2 years of professional analysis experience; bachelor's (completed or in progress) in a quantitative field, or a quantitative master's or MBA, by start date",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "posted this month; status not checked",
+    "status": "open",
     "found_on": null,
-    "note": "Senior role, not a first step. Requirements not seen."
+    "note": "Senior role, not a first step. Requirements not seen.",
+    "was": {
+     "status": "posted this month; status not checked",
+     "requirements": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.capitalonecareers.com/job/mclean/sr-business-analyst-anti-money-laundering-aml/1732/104390294640",
+    "verified_note": "The zapply link no longer shows the job, but Capital One's own page lists it at $101,100-$115,400 for Richmond, posted 2026-12-09, asking two years of analysis and a quantitative degree."
    },
    {
     "employer": "Monument Consulting",
@@ -233,7 +310,11 @@
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": null,
-    "note": null
+    "note": null,
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.ziprecruiter.com/c/Monument-Consulting/Job/Program-Support-Specialist/-in-Richmond,VA?jid=a0d9552c137437e5",
+    "verified_note": "ZipRecruiter refused direct access; an old cached copy (about May 2026) showed the same pay and requirements, so whether it is still open is unknown."
    }
   ],
   "recent_closed_postings": [
@@ -282,7 +363,13 @@
   "flags": [
    "Catch-all code: there is no single job, training path or employer behind it."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 1,157,600 and 98,700 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "13-2081",
@@ -306,7 +393,11 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2126",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Business and accounting are not among the five G3 fields Reynolds lists, so do not count on G3 paying for this."
+    "note": "Business and accounting are not among the five G3 fields Reynolds lists, so do not count on G3 paying for this.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2126",
+    "verified_note": "The 2026-27 catalog lists 29 credit hours, Reynolds charges $187.60 per in-state credit, and its G3 fields do not include business or accounting."
    },
    {
     "name": "Associate degree in business, then transfer to a bachelor's",
@@ -316,7 +407,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [],
@@ -406,7 +505,13 @@
    "IRS ads found naming Richmond were senior revenue agent jobs. A seasonal IRS contact representative ad did not show Richmond.",
    "National jobs projected to fall 1.0% from 2025 to 2035."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 60,100 and 4,400 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "13-2031",
@@ -430,7 +535,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    },
    {
     "name": "Accounting - Bookkeeping career studies certificate, 29 credits",
@@ -440,7 +553,11 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2126",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Business and accounting are not among the five G3 fields Reynolds lists, so do not count on G3 paying for this."
+    "note": "Business and accounting are not among the five G3 fields Reynolds lists, so do not count on G3 paying for this.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2126",
+    "verified_note": "The 2026-27 catalog lists 29 credit hours, Reynolds charges $187.60 per in-state credit, and its G3 fields do not include business or accounting."
    }
   ],
   "postings": [],
@@ -521,7 +638,13 @@
    "Very thin market: 6 Glassdoor listings in April 2026 and no open posting found on 2026-12-30.",
    "No trainee or entry-level budget job found."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 50,400 and 2,900 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "13-1041",
@@ -545,7 +668,11 @@
     "url": "https://open-exam-prep.com/blog/chc-certified-in-healthcare-compliance-exam-guide-2026",
     "as_of": "2026",
     "basis": "search result text",
-    "note": "Not a way in: needs one year of compliance work or 1,500 hours, plus 20 education credits, whose cost was not found."
+    "note": "Not a way in: needs one year of compliance work or 1,500 hours, plus 20 education credits, whose cost was not found.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://open-exam-prep.com/blog/chc-certified-in-healthcare-compliance-exam-guide-2026",
+    "verified_note": "The guide shows $350 member and $450 non-member and the one-year or 1,500-hour and 20-CEU rules; the $375/$475 rise on 2027-01-01 was seen only in a search engine's reading of HCCA's fee page, which refused direct access."
    },
    {
     "name": "Associate degree in business, then transfer to a bachelor's",
@@ -555,7 +682,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [
@@ -566,12 +701,20 @@
     "pay": "$80,000-$100,000",
     "posted": "closes 2027-01-04",
     "url": "https://www.jobs.virginia.gov/jobs/assistant-disclosure-officer-privacy-policy-compliance-richmond-virginia-united-states",
-    "requirements": null,
+    "requirements": "Knowledge of privacy and disclosure law; experience in research and written analysis, records management, handling confidential information and office software",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "open per result text on 2026-12-30",
+    "status": "open",
     "found_on": null,
-    "note": "Not entry level by its pay; requirements not shown."
+    "note": "Not entry level by its pay; requirements not shown.",
+    "was": {
+     "status": "open per result text on 2026-12-30",
+     "requirements": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/assistant-disclosure-officer-privacy-policy-compliance-richmond-virginia-united-states",
+    "verified_note": "The posting (copy dated 2026-12-28) shows $80,000-$100,000, closes 2027-01-04 and lists minimum qualifications."
    },
    {
     "employer": "Davenport & Company",
@@ -580,12 +723,19 @@
     "pay": "$55,000-$65,000",
     "posted": null,
     "url": null,
-    "requirements": "SIE, Series 7 and 66 within one year of hire, Series 24 within two; securities, finance or audit experience preferred; Office skills",
+    "requirements": "SIE, Series 7 and 66 within one year of hire, Series 24 within 18 months; securities, finance, regulatory or audit experience preferred; Office skills",
     "accepts_clerical_experience": null,
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": "https://www.glassdoor.com/Job/richmond-va-regulatory-compliance-analyst-jobs-SRCH_IL.0,11_IC1130198_KO12,41.htm",
-    "note": "Best entry-type match: no degree seen in the result text."
+    "note": "Best entry-type match: no degree seen in the result text.",
+    "was": {
+     "requirements": "SIE, Series 7 and 66 within one year of hire, Series 24 within two; securities, finance or audit experience preferred; Office skills"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.linkedin.com/jobs/view/compliance-analyst-at-davenport-company-llc-4441082442",
+    "verified_note": "Search excerpts of Davenport's LinkedIn listing show $55,000-$65,000 and Series 24 within 18 months (an older copy said two years); the page itself could not be opened and no posting date is shown."
    }
   ],
   "recent_closed_postings": [
@@ -650,7 +800,13 @@
   "flags": [
    "Entry pay may be below what paralegals already earn."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 436,400 and 32,700 annual openings, 2025-35. The licence and FINRA statement was not checked."
+  }
  },
  {
   "soc": "13-2053",
@@ -674,7 +830,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [
@@ -682,29 +846,45 @@
     "employer": "Hamilton Insurance Group",
     "title": "Underwriting Operations Assistant",
     "place": "Richmond, VA (hybrid)",
-    "pay": "$45,000-$60,000; another listing says $19.25-$26.50 an hour",
+    "pay": "$50,000-$60,000",
     "posted": "2026-11-25",
     "url": "https://freehire.me/jobs/underwriting-operations-assistant-hamilton-insurance-group-ftuythmf",
     "requirements": "Data entry of policy transactions; commercial insurance experience preferred",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "still listed 2026-12-30 on another board",
+    "status": "open",
     "found_on": "https://jobfound.org/job/hamilton-insurance-group-is-hiring-for-underwriting-operations-assistant-richmond-va-hybrid-usa-30-december-2026",
-    "note": "Support job, a step toward underwriting, not an underwriter post."
+    "note": "Support job, a step toward underwriting, not an underwriter post.",
+    "was": {
+     "pay": "$45,000-$60,000; another listing says $19.25-$26.50 an hour",
+     "status": "still listed 2026-12-30 on another board"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://apply.workable.com/hamilton/jobs/view/C1BAB5232C.md",
+    "verified_note": "Hamilton's own listing shows USD 50,000-60,000, hybrid in Richmond, posted 2026-11-25."
    },
    {
     "employer": "Kinsale Insurance",
     "title": "Underwriting Assistant",
     "place": "Richmond, VA 23230",
     "pay": "$58,000-$62,000",
-    "posted": null,
+    "posted": "2026-08-06",
     "url": "https://builtin.com/job/underwriting-assistant/9766411",
     "requirements": "No insurance experience needed, training given; 2-5 years data entry or related experience",
     "accepts_clerical_experience": true,
     "basis": "search result text",
-    "status": "undated or age unclear: may be closed",
+    "status": "closed",
     "found_on": null,
-    "note": "Support job, a step toward underwriting."
+    "note": "Support job, a step toward underwriting.",
+    "was": {
+     "status": "undated or age unclear: may be closed",
+     "posted": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://builtin.com/job/underwriting-assistant/9766411",
+    "verified_note": "Built In says the job was removed on 2026-08-28; it was posted 2026-08-06 at $58,000-$62,000."
    },
    {
     "employer": "Kinsale Insurance",
@@ -713,12 +893,19 @@
     "pay": null,
     "posted": null,
     "url": "https://www.ziprecruiter.com/c/Kinsale-Insurance/Job/Associate-Underwriter/-in-Richmond,VA?jid=c67cd3ee2fdd5a0d",
-    "requirements": "Bachelor's degree or equivalent experience preferred",
+    "requirements": "Bachelor's degree (business, economics, risk management, STEM or related); advanced Excel; no underwriting experience needed",
     "accepts_clerical_experience": null,
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": null,
-    "note": null
+    "note": null,
+    "was": {
+     "requirements": "Bachelor's degree or equivalent experience preferred"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.ziprecruiter.com/c/Kinsale-Insurance/Job/Associate-Underwriter/-in-Richmond,VA?jid=c67cd3ee2fdd5a0d",
+    "verified_note": "A cached copy from about February 2026 asks for a bachelor's degree and says no underwriting experience is needed; the live page refused access, so whether it is open is unknown."
    },
    {
     "employer": "Berkley",
@@ -732,7 +919,11 @@
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": "https://www.indeed.com/q-Insurance-Underwriter-l-Henrico-County,-VA-jobs.html",
-    "note": null
+    "note": null,
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.indeed.com/q-Insurance-Underwriter-l-Henrico-County,-VA-jobs.html",
+    "verified_note": "Indeed and Berkley's job site could not be opened; treat the pay with caution, as search results show $85,000-$100,000 on a senior Berkley Edge underwriter job."
    }
   ],
   "recent_closed_postings": [],
@@ -744,7 +935,13 @@
   "flags": [
    "National jobs projected to fall 4% from 2025 to 2035; BLS names automated underwriting software as the cause."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 125,600 and 6,800 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "13-1121",
@@ -768,7 +965,11 @@
     "url": "https://www.greatevent.com/cmp-certification-cost/",
     "as_of": "2026-12-24",
     "basis": "search result text",
-    "note": "For people already working in events. No local event-planning course price was found."
+    "note": "For people already working in events. No local event-planning course price was found.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.greatevent.com/cmp-certification-cost/",
+    "verified_note": "The third-party page shows $375 to apply plus $535 for the exam, $910 in all, usually after three years of event work."
    }
   ],
   "postings": [
@@ -784,7 +985,11 @@
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": "https://www.indeed.com/q-event-planning-l-richmond,-va-jobs.html",
-    "note": null
+    "note": null,
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.indeed.com/q-event-planning-l-richmond,-va-jobs.html",
+    "verified_note": "A 2026-12-30 copy of the Indeed list still names this job but shows no pay for it; a search result also reported a career.com copy closed 2026-01-08."
    },
    {
     "employer": "The Park RVA LLC",
@@ -798,7 +1003,11 @@
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": "https://www.indeed.com/q-Event-Planner-l-Richmond,-VA-jobs.html",
-    "note": null
+    "note": null,
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.indeed.com/q-Event-Planner-l-Richmond,-VA-jobs.html",
+    "verified_note": "Search excerpts of Indeed and Glassdoor show The Park RVA's Event Planner job at $55,000-$75,000; its posting date is not shown."
    }
   ],
   "recent_closed_postings": [
@@ -848,7 +1057,13 @@
    "'Evenings and weekends' in the plain note is general knowledge, unverified.",
    "Exact source page for the two undated ads is uncertain."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 172,100 and 16,800 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "13-1075",
@@ -872,7 +1087,11 @@
     "url": "https://spcs.richmond.edu/academics/certificates/graduate-certificate.html",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Graduate level: assume a bachelor's degree is needed first (general knowledge)."
+    "note": "Graduate level: assume a bachelor's degree is needed first (general knowledge).",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://spcs.richmond.edu/academics/certificates/graduate-certificate.html",
+    "verified_note": "The page shows 18 semester hours, $780 per graduate hour for 2026-27 and a bachelor's degree required for admission."
    },
    {
     "name": "Associate degree in business, then transfer to a bachelor's",
@@ -882,7 +1101,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [
@@ -896,9 +1123,16 @@
     "requirements": "2-3+ years in labor relations, HR or a related field; bachelor's preferred",
     "accepts_clerical_experience": false,
     "basis": "search result text",
-    "status": "page about five months old: may be closed",
+    "status": "closed or removed",
     "found_on": null,
-    "note": null
+    "note": null,
+    "was": {
+     "status": "page about five months old: may be closed"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://careers.dominionenergy.com/job/RICHMOND-Labor-Relations-Specialist-VA-23219/1413886100/",
+    "verified_note": "Dominion's page says the position is no longer posted."
    }
   ],
   "recent_closed_postings": [
@@ -929,7 +1163,13 @@
   "confirmed_twice": [],
   "plain_note": "This fits people already in human resources, who may gain little pay, and it is a small field that asks for two or more years of HR or union contract work.",
   "flags": [],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 66,300 and 4,800 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "11-1021",
@@ -953,7 +1193,11 @@
     "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
     "as_of": "2026 catalog",
     "basis": "search result text",
-    "note": "Sections ran Jul 29-Sep 30 and Oct 10-Dec 12, 2026; more CAPM sessions listed Jan-Mar 2027 without a price. Which 2026 catalog file holds the price was unclear. Exam fee not found. Brightpoint lists project management among FastForward fields (student pays one third of tuition), but CAPM eligibility was not confirmed."
+    "note": "Sections ran Jul 29-Sep 30 and Oct 10-Dec 12, 2026; more CAPM sessions listed Jan-Mar 2027 without a price. Which 2026 catalog file holds the price was unclear. Exam fee not found. Brightpoint lists project management among FastForward fields (student pays one third of tuition), but CAPM eligibility was not confirmed.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "verified_note": "The July-December 2026 catalog shows CAPM sections Jul 29-Sep 30 and Oct 10-Dec 12 at a $700 FastForward rate for eligible Virginia residents; a $1,500 self-paced CAPM price, the 2025 price and 2027 sessions were not found in it."
    },
    {
     "name": "Associate degree in business, then transfer to a bachelor's",
@@ -963,7 +1207,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [
@@ -974,12 +1226,19 @@
     "pay": "$75,000-$80,000 per ZipRecruiter",
     "posted": "2026-12-10",
     "url": "https://www.monster.com/job-openings/assistant-general-manager-richmond-va--060298e6-5ce1-4edd-a4f0-772f5bbd5eea",
-    "requirements": null,
+    "requirements": "High school diploma or GED; 8-9 years of hotel management experience",
     "accepts_clerical_experience": null,
     "basis": "search result text",
     "status": "posted this month; status not checked",
     "found_on": null,
-    "note": null
+    "note": null,
+    "was": {
+     "requirements": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.monster.com/job-openings/assistant-general-manager-richmond-va--060298e6-5ce1-4edd-a4f0-772f5bbd5eea",
+    "verified_note": "A cached Monster copy (2026-12-16) requires 8-9 years of hotel management and a high school diploma and states only 'competitive pay'; the pay figure from ZipRecruiter was not checked."
    },
    {
     "employer": "Gold's Gym",
@@ -991,9 +1250,16 @@
     "requirements": "High school diploma; customer service and sales experience; CPR within 30 days; evenings and weekends",
     "accepts_clerical_experience": true,
     "basis": "search result text",
-    "status": "posted this month; status not checked",
+    "status": "closed or removed",
     "found_on": null,
-    "note": "May pay less than a retail supervisor earns now."
+    "note": "May pay less than a retail supervisor earns now.",
+    "was": {
+     "status": "posted this month; status not checked"
+    },
+    "verified": "not_found",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.learn4good.com/jobs/richmond/virginia/management_and_managerial/5710471014/e/",
+    "verified_note": "Learn4Good says the job is no longer listed; Gold's Gym advertises a different assistant manager job at Willow Lawn at $45,000-$55,000."
    },
    {
     "employer": "Amazon",
@@ -1007,7 +1273,11 @@
     "basis": "search result text",
     "status": "undated or age unclear: may be closed",
     "found_on": "https://www.ziprecruiter.com/Jobs/Operations-Manager/-in-Richmond,VA",
-    "note": "Exact source page uncertain."
+    "note": "Exact source page uncertain.",
+    "verified": "unreachable",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.ziprecruiter.com/Jobs/Operations-Manager/-in-Richmond,VA",
+    "verified_note": "ZipRecruiter showed only a sign-in page, so this listing and its pay could not be read."
    }
   ],
   "recent_closed_postings": [],
@@ -1028,14 +1298,20 @@
   "flags": [
    "The wage estimate is mostly for experienced managers; first-step jobs found pay far less."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 3,599,000 and 285,000 annual openings, 2025-35. The licence statement cites no agency page and was not checked."
+  }
  },
  {
   "soc": "11-9199",
   "title": "Managers, All Other",
   "entry_education": "Bachelor's degree",
   "bls_on_the_job_training": "None; under 5 years of related experience",
-  "national_employment_2025": 1340000,
+  "national_employment_2025": 1338800,
   "months_training_min": 48,
   "months_training_max": 108,
   "months_basis": "Bachelor's degree plus up to the five years BLS lists as the ceiling.",
@@ -1052,7 +1328,11 @@
     "url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
     "as_of": "2026 catalog",
     "basis": "search result text",
-    "note": "PMP itself needs years of project experience (general knowledge). Which 2026 catalog file holds the price was unclear."
+    "note": "PMP itself needs years of project experience (general knowledge). Which 2026 catalog file holds the price was unclear.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://ccwatraining.org/resources/docs/ccwa-sufa2026-catalog.pdf",
+    "verified_note": "The July-December 2026 catalog shows the PMP prep course, sections ending Sep 10 and Dec 14, at a $1,200 FastForward rate for eligible Virginia residents."
    },
    {
     "name": "Associate degree in business, then transfer to a bachelor's",
@@ -1062,7 +1342,15 @@
     "url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    "note": "Months assume full-time study (general knowledge, unverified); part-time takes longer. Full transfer of credits was not checked. VCU price: https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://catalog.reynolds.edu/preview_program.php?catoid=10&poid=2284",
+    "verified_note": "Reynolds lists 60-62 program credits at $187.60 in-state per credit and VCU lists $17,963 a year for 2026-27, so the arithmetic holds at 60 credits; the linked page is the part-time program map and does not state the 48 months.",
+    "also_read": [
+     "https://www.reynolds.edu//pay_for_college/tuition.html",
+     "https://www.news.vcu.edu/article/board-of-visitors-approves-modest-tuition-and-fee-increases-in-2026-27"
+    ]
    }
   ],
   "postings": [
@@ -1073,12 +1361,19 @@
     "pay": "$149,800-$171,000",
     "posted": "2026-12-01",
     "url": "https://www.goparalegals.com/jobs/653987043-manager-data-analyst-enterprise-aml-advisory-at-capital-one",
-    "requirements": null,
+    "requirements": "At least 4 years of professional data analysis and 4 years of programming, plus a degree (Master's path shown in the text read)",
     "accepts_clerical_experience": false,
     "basis": "search result text",
     "status": "posted this month; status not checked",
     "found_on": null,
-    "note": "Experienced role; may be classed elsewhere. 'False' is a judgement from title and pay."
+    "note": "Experienced role; may be classed elsewhere. 'False' is a judgement from title and pay.",
+    "was": {
+     "requirements": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.goparalegals.com/jobs/653987043-manager-data-analyst-enterprise-aml-advisory-at-capital-one",
+    "verified_note": "A cached copy (2026-12-08) shows $149,800-$171,000, posted 2026-12-01, asking several years of data analysis and programming."
    }
   ],
   "recent_closed_postings": [
@@ -1107,7 +1402,16 @@
   "flags": [
    "Catch-all code with no single path; no entry-level opening found."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "corrected",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 1,338,800 and 100,900 annual openings, 2025-35. The licence statement cites no agency page and was not checked.",
+   "was": {
+    "national_employment_2025": 1340000
+   }
+  }
  },
  {
   "soc": "23-1011",
@@ -1116,8 +1420,8 @@
   "bls_on_the_job_training": "None",
   "national_employment_2025": 863700,
   "months_training_min": 84,
-  "months_training_max": 96,
-  "months_basis": "Bachelor's (4 years) plus law school (3) or Virginia's law reader route (sources say 3 or 4 years). Someone with a bachelor's needs 36-48 months. Cost min = degree, law reader fee and bar exam; max = VCU degree, University of Richmond law tuition and bar exam. Living costs excluded.",
+  "months_training_max": 84,
+  "months_basis": "Bachelor's (4 years) plus law school (3) or Virginia's law reader route (3 calendar years), so someone with a bachelor's needs 36 months. Cost min = degree, law reader fee and bar exam; max = VCU degree, University of Richmond law tuition and bar exam. Living costs excluded.",
   "cost_min": 50257,
   "cost_max": 252127,
   "licence": "Must pass the Virginia bar exam and character review. The law reader programme lets some people study under a Virginia lawyer instead of attending law school.",
@@ -1127,11 +1431,19 @@
     "name": "Law Reader Program",
     "provider": "Virginia Board of Bar Examiners",
     "cost": "$2,500 application fee",
-    "months": 48,
+    "months": 36,
     "url": "https://barexam.virginia.gov/lawreader-rules",
     "as_of": "undated",
     "basis": "search result text",
-    "note": "Three years per one source, four per the Administrative Code. At least 25 hours a week with a supervising lawyer. A bachelor's degree is required first (general knowledge, unverified)."
+    "note": "Three calendar years, at least 40 weeks a year and 25 hours a week, with a supervising lawyer. A bachelor's degree is required first.",
+    "was": {
+     "months": 48,
+     "note": "Three years per one source, four per the Administrative Code. At least 25 hours a week with a supervising lawyer. A bachelor's degree is required first (general knowledge, unverified)."
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://barexam.virginia.gov/lawreader-rules",
+    "verified_note": "The Board's rules require three calendar years of study (not four), a bachelor's degree and a nonrefundable $2,500 application fee."
    },
    {
     "name": "Juris Doctor",
@@ -1141,7 +1453,11 @@
     "url": "https://sharperstatements.com/how-to-get-into-richmond-law/",
     "as_of": "2026-27 academic year",
     "basis": "search result text",
-    "note": "Third-party page."
+    "note": "Third-party page.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://financialaid.richmond.edu/forms/PDFs/consinfolaw2627.pdf",
+    "verified_note": "The University of Richmond's own 2026-27 law consumer information sheet shows tuition of $59,900."
    }
   ],
   "postings": [
@@ -1150,14 +1466,23 @@
     "title": "Senior Assistant City Attorney",
     "place": "Richmond, VA",
     "pay": "$150,000-$165,000 expected",
-    "posted": "closing date: continuous",
+    "posted": "opened 2026-10-29; closed 2026-11-17",
     "url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/5533886",
-    "requirements": "Bar membership assumed (general knowledge); requirements not shown",
+    "requirements": "Juris Doctor; at least 4 years of progressively responsible legal experience (7 preferred), or an approved equivalent",
     "accepts_clerical_experience": false,
     "basis": "search result text",
-    "status": "open until filled per result text; age unknown",
+    "status": "closed",
     "found_on": null,
-    "note": null
+    "note": null,
+    "was": {
+     "status": "open until filled per result text; age unknown",
+     "posted": "closing date: continuous",
+     "requirements": "Bar membership assumed (general knowledge); requirements not shown"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/careers/richmond/jobs/newprint/5533886",
+    "verified_note": "The page shows a closing date of 2026-11-17, a $150,000-$165,000 expected range, a Juris Doctor and at least four years of legal experience."
    }
   ],
   "recent_closed_postings": [],
@@ -1173,7 +1498,20 @@
    "Treat this as a different career, not a reachable move for most displaced workers.",
    "Bar exam fee of $575 comes from an old page."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "was_totals": {
+   "months_training_max": 96,
+   "months_basis": "Bachelor's (4 years) plus law school (3) or Virginia's law reader route (sources say 3 or 4 years). Someone with a bachelor's needs 36-48 months. Cost min = degree, law reader fee and bar exam; max = VCU degree, University of Richmond law tuition and bar exam. Living costs excluded."
+  },
+  "occupation_verified": {
+   "verified": "confirmed",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 863,700 and 28,700 annual openings, 2025-35. The Board of Bar Examiners' pages confirm the bar exam ($575), character review and law reader route.",
+   "also_read": [
+    "https://barexam.virginia.gov/faqall.html"
+   ]
+  }
  },
  {
   "soc": "33-3021",
@@ -1186,7 +1524,7 @@
   "months_basis": "Unknown: police detectives are normally promoted after years on patrol (general knowledge, unverified). Academy time is paid. Cost 0 covers the police route only.",
   "cost_min": 0,
   "cost_max": 0,
-  "licence": "Police must finish state-approved basic training: at least 480 academy hours, 100 field hours and a certification exam (DCJS), reportedly within 18 months of hire. Private investigators register with DCJS after a 60-hour course.",
+  "licence": "Police must finish state-approved basic training: at least 480 academy hours, 100 field hours and a certification exam (DCJS), within 12 months of hire (18 months from 2027-01-01). Private investigators register with DCJS after a 60-hour course.",
   "licence_basis": "https://law.lis.virginia.gov/admincode/title6/agency20/chapter20/section21/ (search result text)",
   "training": [
    {
@@ -1197,7 +1535,11 @@
     "url": "https://joinpolice.henrico.gov/",
     "as_of": "2026-12",
     "basis": "search result text",
-    "note": "89th academy: apply by 2027-01-04, tentative start 2027-06-14. Length not found."
+    "note": "89th academy: apply by 2027-01-04, tentative start 2027-06-14. Length not found.",
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://joinpolice.henrico.gov/",
+    "verified_note": "The page shows a $65,959 recruit starting salary and the 89th academy with a 2027-01-04 deadline and tentative 2027-06-14 start."
    }
   ],
   "postings": [
@@ -1211,9 +1553,16 @@
     "requirements": "Knowledge of consumer protection law, interviewing and resolving complaints; Word, Excel, databases; bachelor's or equivalent preferred",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "open per result text on 2026-12-30",
+    "status": "open",
     "found_on": null,
-    "note": "Civil investigator, may be classed as a compliance officer. Complaint handling is partly relevant."
+    "note": "Civil investigator, may be classed as a compliance officer. Complaint handling is partly relevant.",
+    "was": {
+     "status": "open per result text on 2026-12-30"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/investigator-consumer-protection-richmond-virginia-united-states",
+    "verified_note": "The posting (copy dated 2026-12-29) shows $71,370-$79,300 and closes 2027-01-10."
    },
    {
     "employer": "Henrico County Police Division",
@@ -1225,23 +1574,38 @@
     "requirements": null,
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "open per result text on 2026-12-30",
+    "status": "open",
     "found_on": null,
-    "note": "Patrol officer job (33-3051), the usual first step."
+    "note": "Patrol officer job (33-3051), the usual first step.",
+    "was": {
+     "status": "open per result text on 2026-12-30"
+    },
+    "verified": "confirmed",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://joinpolice.henrico.gov/",
+    "verified_note": "The page shows $65,959 and a 2027-01-04 application deadline for the 89th academy."
    },
    {
     "employer": "City of Richmond Police",
     "title": "Police Officer 1 - Recruit",
     "place": "Richmond, VA",
     "pay": "$63,360",
-    "posted": null,
+    "posted": "2026-07-01; closes 2027-06-30",
     "url": "https://www.governmentjobs.com/careers/richmond/jobs/3788739-0/police-officer-1-recruit",
     "requirements": "High school diploma or GED; age 21 by academy graduation",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "undated or age unclear: may be closed",
+    "status": "open",
     "found_on": null,
-    "note": "Patrol officer job, the usual first step."
+    "note": "Patrol officer job, the usual first step.",
+    "was": {
+     "status": "undated or age unclear: may be closed",
+     "posted": null
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.governmentjobs.com/careers/richmond/jobs/3788739-0/police-officer-1-recruit",
+    "verified_note": "The page shows $63,360, opened 2026-07-01 and open until 2027-06-30, needing a high school diploma and age 21 by academy graduation."
    },
    {
     "employer": "Virginia State Bar",
@@ -1250,12 +1614,20 @@
     "pay": "$73,000-$77,000",
     "posted": "about October 2026",
     "url": "https://www.jobs.virginia.gov/jobs/investigator-greater-richmond-region-richmond-virginia-united-states",
-    "requirements": "Law degree or broad exposure to legal matters; background check; writing sample",
+    "requirements": "Relevant education and investigative experience; law degree or legal exposure favorable but not required; writing sample; background check",
     "accepts_clerical_experience": null,
     "basis": "search result text",
-    "status": "open until filled per result text",
+    "status": "open",
     "found_on": null,
-    "note": "Fits paralegals better than clerical staff. Not a police job."
+    "note": "Fits paralegals better than clerical staff. Not a police job.",
+    "was": {
+     "status": "open until filled per result text",
+     "requirements": "Law degree or broad exposure to legal matters; background check; writing sample"
+    },
+    "verified": "corrected",
+    "verified_at": "2026-12-30",
+    "verified_url": "https://www.jobs.virginia.gov/jobs/investigator-greater-richmond-region-richmond-virginia-united-states",
+    "verified_note": "The posting (copy dated 2026-12-24) shows $73,000-$77,000, no closing date, and says a law degree is favorable but not required."
    }
   ],
   "recent_closed_postings": [],
@@ -1272,6 +1644,20 @@
    "Local detective total is small and national growth is about flat.",
    "Fitness checks and patrol-first promotion are general knowledge, unverified."
   ],
-  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source."
+  "source_limits": "Compiled 2026-12-30 from web search result text only; no page was opened. confirmed_twice means the same figure came back from two searches, often from the same underlying source.",
+  "occupation_verified": {
+   "verified": "corrected",
+   "verified_at": "2026-12-30",
+   "verified_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+   "verified_note": "BLS shows 2025 employment of 120,500 and 7,800 annual openings, 2025-35. DCJS rules confirm 480 academy hours, 100 field hours, an exam and a 60-hour course for private investigators, but the training deadline is 12 months until the 18-month amendment takes effect on 2027-01-01.",
+   "was": {
+    "licence": "Police must finish state-approved basic training: at least 480 academy hours, 100 field hours and a certification exam (DCJS), reportedly within 18 months of hire. Private investigators register with DCJS after a 60-hour course."
+   },
+   "also_read": [
+    "https://law.lis.virginia.gov/admincode/title6/agency20/chapter20/section40/",
+    "https://register.dls.virginia.gov/details.aspx?id=11877",
+    "https://law.lis.virginia.gov/admincode/title6/agency20/chapter174/section310"
+   ]
+  }
  }
 ]
