@@ -13,16 +13,12 @@
  "facts_pending": false,
  "needs": [
   [
-   "Review the branch",
-   "The work is on GitHub in the branch claude/big-bet-2-routes. It is not merged and there is no pull request."
-  ],
-  [
    "Check openings again before using them",
    "Every opening, price and training time was checked against its source page on 30 December 2026, from a laptop that could open them. Of 148 job ads, 32 were open when read; most of the rest had closed or been removed. Ads close fast."
   ],
   [
    "Send three drafts, if you agree with them",
-   "One asks the state for layoff notices and unemployment claims by occupation. A second asks employers whether they retitled this work. A third asks the regional workforce board to record old job, new job and pay for people it helps. All are in docs/drafts on the branch. Nothing has been sent."
+   "One asks the state for layoff notices and unemployment claims by occupation. A second asks employers whether they retitled this work. A third asks the regional workforce board to record old job, new job and pay for people it helps. All are in docs/drafts. Nothing has been sent."
   ],
   [
    "Ask the regional workforce board to follow people",

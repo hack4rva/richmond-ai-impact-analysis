@@ -173,8 +173,7 @@ def main() -> int:
                 "applications used to. Employers are turning to slower signals such as referrals and previous experience.",
                 f"A worker changing fields has neither in the new field. {n_blocks} routes that passed both tests were set aside "
                 "because the job ads found asked for five or more years of other experience. A route on paper still needs "
-                "an employer or a workforce agency willing to vouch for the person, which is what the requests "
-                "<a href=\"#need\">further down</a> are for.")
+                "an employer or a workforce agency willing to vouch for the person.")
         + point("The clearest job growth is in building data centers",
                 "Construction added 100,000 jobs nationally in 2026 through November. Nonresidential builders and "
                 "contractors added 111,000 while housing work shrank. Spending on data-center construction in the first "
@@ -252,6 +251,9 @@ def main() -> int:
     d = OUT / "routes_page"
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(html)
+    # The same prose and data as the page, for sites that render it in their own design.
+    (d / "page.json").write_text(json.dumps({**{k: v for k, v in fill.items() if k != "data"}, "data": data},
+                                            separators=(",", ":")))
     (d / "routes.csv").write_text((OUT / "routes.csv").read_text())
     return 0
 
