@@ -19,6 +19,7 @@ grade it can fill, and the wider grades are always labelled as such.
 """
 
 import importlib.util
+import json
 from pathlib import Path
 
 import numpy as np
@@ -171,6 +172,21 @@ def main() -> int:
     show = ["src", "dst", "dst_title", "grade", "via", "dst_added", "dst_growth_z",
             "gain_mean", "gain_entry", "src_zone", "dst_zone", "passes_both"]
     L += ["", r[show].to_string(index=False)]
+    good, c = r[r.passes_both], r.src.isin(cl)
+    ca = r[(r.src == "43-4051") & (r.dst == "13-1031")].iloc[0]
+    summary = {
+        "sources": len(src), "routes": len(r), "sources_with_route": r.src.nunique(),
+        "routes_pass": len(good), "sources_pass": good.src.nunique(),
+        "jobs_lost": -src.chg.sum(),
+        "jobs_lost_with_passing_route": good.groupby("src").src_lost.first().sum(),
+        "existing_routes": (r.grade == "A").sum(), "existing_routes_pass": (good.grade == "A").sum(),
+        "clerical_lost": -src.chg[cl].sum(), "clerical_routes": c.sum(),
+        "clerical_routes_pass": (c & r.passes_both).sum(),
+        "claims_gain_mean": ca.gain_mean, "claims_gain_entry": ca.gain_entry,
+        "claims_added": ca.dst_added,
+        "clerical_new_jobs": good[good.src.isin(cl)].drop_duplicates("dst").dst_added.sum()}
+    (OUT / "routes_summary.json").write_text(
+        json.dumps({k: int(v) for k, v in summary.items()}, indent=1) + "\n")
     (OUT / "routes.txt").write_text("\n".join(L) + "\n")
     print("\n".join(L))
     return 0

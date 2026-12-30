@@ -1,0 +1,64 @@
+source,neighbour,title,grade,reason,onet_link,emp_2023,emp_2025,change,margin90,us_pct,rva_pct,metros,metro_median_pct,rank_from_top,rho,p
+43-4051,41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",core,service sales reps; calls that mix service and selling,True,5260,5710,450.0,490.0,10.0,,,,,,
+43-4051,41-9041,Telemarketers,core,telemarketers; outbound side of the same contact centre,True,860,no row,,,-28.4,,,,,,
+43-4051,43-4141,New Accounts Clerks,core,new accounts clerks; bank service desks,True,70,70,0.0,50.0,-10.5,,,,,,
+43-4051,43-9041,Insurance Claims and Policy Processing Clerks,core,insurance claims and policy clerks; policy service calls,True,1930,1530,-400.0,302.0,-11.3,,,,,,
+43-4051,43-3021,Billing and Posting Clerks,core,billing clerks; billing enquiries,True,1790,1610,-180.0,355.0,-6.1,,,,,,
+43-4051,43-4151,Order Clerks,core,order clerks; order-taking calls,True,300,340,40.0,187.0,-18.1,,,,,,
+43-4051,43-4199,"Information and Record Clerks, All Other",core,"information and record clerks, all other; residual code",False,710,880,170.0,154.0,-11.1,,,,,,
+43-4051,43-9061,"Office Clerks, General",core,general office clerks; mixed service and office duties,True,10640,10890,250.0,554.0,-1.3,,,,,,
+43-4051,43-3071,Tellers,core,tellers; branch staff who also serve by phone,True,910,830,-80.0,261.0,-3.3,,,,,,
+43-4051,15-1232,Computer User Support Specialists,core,user support specialists; help-desk calls,False,2690,2350,-340.0,430.0,4.0,,,,,,
+43-4051,43-3011,Bill and Account Collectors,wide,collectors; account-servicing calls on past-due balances,True,1030,1040,10.0,225.0,-16.8,,,,,,
+43-4051,43-4041,"Credit Authorizers, Checkers, and Clerks",wide,credit authorizers and clerks; card account servicing,True,60,60,0.0,24.0,-15.8,,,,,,
+43-4051,43-4011,Brokerage Clerks,wide,brokerage clerks; investment account servicing,True,510,withheld,,,-25.2,,,,,,
+43-4051,43-4131,Loan Interviewers and Clerks,wide,loan interviewers and clerks; loan servicing,False,990,710,-280.0,128.0,-19.2,,,,,,
+43-4051,43-4061,"Eligibility Interviewers, Government Programs",wide,eligibility interviewers; public benefit call centres,True,680,680,0.0,68.0,3.1,,,,,,
+43-4051,43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,wide,reservation and ticket agents; booking calls,False,110,120,10.0,63.0,-0.5,,,,,,
+43-4051,43-6013,Medical Secretaries and Administrative Assistants,wide,medical secretaries; patient scheduling calls,True,2240,4140,1900.0,620.0,28.3,,,,,,
+43-4051,43-1011,First-Line Supervisors of Office and Administrative Support Workers,wide,office supervisors; lead and senior service grades,True,7510,6490,-1020.0,512.0,-4.5,,,,,,
+43-4051,41-3021,Insurance Sales Agents,wide,insurance sales agents; licensed service reps,True,2050,2040,-10.0,492.0,4.7,,,,,,
+43-4051,41-3031,"Securities, Commodities, and Financial Services Sales Agents",wide,financial services sales agents; relationship bankers,False,3010,2990,-20.0,421.0,2.1,,,,,,
+43-4051,13-1031,"Claims Adjusters, Examiners, and Investigators",wide,claims adjusters and examiners; claims contact staff,True,1210,1790,580.0,408.0,10.4,,,,,,
+43-4051,13-1199,"Business Operations Specialists, All Other",wide,"business operations, all other; client success titles",True,5600,5880,280.0,259.0,-1.5,,,,,,
+43-3031,43-3021,Billing and Posting Clerks,core,billing clerks; accounts receivable work,True,1790,1610,-180.0,355.0,-6.1,,,,,,
+43-3031,43-3051,Payroll and Timekeeping Clerks,core,payroll clerks; payroll is often done by the bookkeeper,True,580,630,50.0,97.0,-2.6,,,,,,
+43-3031,43-3061,Procurement Clerks,core,procurement clerks; purchase-to-pay work,True,240,190,-50.0,17.0,-9.4,,,,,,
+43-3031,43-3099,"Financial Clerks, All Other",core,"financial clerks, all other; residual code",False,410,270,-140.0,54.0,-18.6,,,,,,
+43-3031,43-9061,"Office Clerks, General",core,general office clerks; mixed books and office duties,True,10640,10890,250.0,554.0,-1.3,,,,,,
+43-3031,13-2011,Accountants and Auditors,core,accountants; staff accountant and accounting specialist,True,7540,7920,380.0,491.0,1.0,,,,,,
+43-3031,43-3011,Bill and Account Collectors,wide,collectors; receivables follow-up,True,1030,1040,10.0,225.0,-16.8,,,,,,
+43-3031,43-4011,Brokerage Clerks,wide,brokerage clerks; fund and trade accounting,True,510,withheld,,,-25.2,,,,,,
+43-3031,43-4131,Loan Interviewers and Clerks,wide,loan clerks; loan accounting,True,990,710,-280.0,128.0,-19.2,,,,,,
+43-3031,43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",wide,secretaries; combined secretary-bookkeeper jobs,False,6230,4940,-1290.0,447.0,-4.4,,,,,,
+43-3031,43-1011,First-Line Supervisors of Office and Administrative Support Workers,wide,office supervisors; accounting leads,False,7510,6490,-1020.0,512.0,-4.5,,,,,,
+43-3031,11-3012,Administrative Services Managers,wide,administrative services managers; office managers,False,600,570,-30.0,73.0,8.8,,,,,,
+43-3031,13-2082,Tax Preparers,wide,tax preparers; small-practice books and returns,True,550,310,-240.0,217.0,-6.3,,,,,,
+43-3031,13-2099,"Financial Specialists, All Other",wide,"financial specialists, all other; residual code",False,940,870,-70.0,125.0,7.7,,,,,,
+43-4171,43-6013,Medical Secretaries and Administrative Assistants,core,medical secretaries; medical front desks,True,2240,4140,1900.0,620.0,28.3,,,,,,
+43-4171,43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",core,secretaries; front desk plus administrative duties,True,6230,4940,-1290.0,447.0,-4.4,,,,,,
+43-4171,43-9061,"Office Clerks, General",core,general office clerks; front desk plus office duties,True,10640,10890,250.0,554.0,-1.3,,,,,,
+43-4171,43-2011,"Switchboard Operators, Including Answering Service",core,switchboard operators; answering and routing calls,True,50,150,100.0,31.0,-21.8,,,,,,
+43-4171,43-4111,"Interviewers, Except Eligibility and Loan",core,interviewers; patient registration and admitting,True,1000,230,-770.0,187.0,-7.8,,,,,,
+43-4171,43-4199,"Information and Record Clerks, All Other",core,"information and record clerks, all other; residual code",False,710,880,170.0,154.0,-11.1,,,,,,
+43-4171,43-6011,Executive Secretaries and Executive Administrative Assistants,wide,executive secretaries; combined reception duties,True,2280,2060,-220.0,187.0,-4.9,,,,,,
+43-4171,43-4081,"Hotel, Motel, and Resort Desk Clerks",wide,hotel desk clerks; guest-facing desk work,True,980,860,-120.0,126.0,-0.9,,,,,,
+43-4171,39-6012,Concierges,wide,concierges; lobby and visitor service,True,290,310,20.0,148.0,20.0,,,,,,
+43-4171,33-9032,Security Guards,wide,security guards; lobby desk and visitor sign-in,False,4810,4630,-180.0,350.0,6.7,,,,,,
+43-4171,31-9092,Medical Assistants,wide,medical assistants; combined clinical and desk duties,False,2560,3210,650.0,520.0,7.2,,,,,,
+43-4171,31-9091,Dental Assistants,wide,dental assistants; combined chairside and desk duties,False,1550,1610,60.0,274.0,4.6,,,,,,
+43-4171,29-2072,Medical Records Specialists,wide,medical records specialists; registration and records,True,1130,740,-390.0,170.0,4.9,,,,,,
+43-4171,43-1011,First-Line Supervisors of Office and Administrative Support Workers,wide,office supervisors; front-desk leads,True,7510,6490,-1020.0,512.0,-4.5,,,,,,
+43-4171,11-3012,Administrative Services Managers,wide,administrative services managers; office managers,True,600,570,-30.0,73.0,8.8,,,,,,
+43-4051,,LIST vs metros (all),core,,,,,,,0.1,-0.4,63.0,-0.5,31.0,0.186,0.1435
+43-4051,,LIST vs metros (peers),core,,,,,,,0.1,-0.4,27.0,-0.5,13.0,0.111,0.5811
+43-4051,,LIST vs metros (all),wide,,,,,,,1.2,2.8,27.0,-1.0,5.0,0.471,0.0131
+43-4051,,LIST vs metros (peers),wide,,,,,,,1.2,2.8,15.0,-0.9,4.0,0.404,0.1358
+43-3031,,LIST vs metros (all),core,,,,,,,-1.3,1.5,63.0,-2.1,22.0,0.093,0.4686
+43-3031,,LIST vs metros (peers),core,,,,,,,-1.3,1.5,33.0,-2.1,10.0,0.191,0.2865
+43-3031,,LIST vs metros (all),wide,,,,,,,-2.9,-6.7,42.0,-4.7,31.0,0.294,0.0589
+43-3031,,LIST vs metros (peers),wide,,,,,,,-2.9,-6.7,24.0,-4.9,19.0,0.255,0.2296
+43-4171,,LIST vs metros (all),core,,,,,,,1.2,1.7,102.0,1.8,53.0,-0.442,0.0
+43-4171,,LIST vs metros (peers),core,,,,,,,1.2,1.7,46.0,1.2,23.0,-0.359,0.0143
+43-4171,,LIST vs metros (all),wide,,,,,,,1.5,-2.0,52.0,1.5,39.0,-0.462,0.0006
+43-4171,,LIST vs metros (peers),wide,,,,,,,1.5,-2.0,28.0,2.0,22.0,-0.362,0.0585

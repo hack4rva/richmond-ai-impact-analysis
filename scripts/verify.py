@@ -4,6 +4,7 @@ Each claim is restated as an assertion against the source data. A failure means
 the report and the data disagree, which has to be resolved before publication.
 """
 
+import importlib.util
 from pathlib import Path
 import sys
 
@@ -15,6 +16,11 @@ import cross_metro  # noqa: E402
 from absorption import adjacency  # noqa: E402
 from findings import national_detail  # noqa: E402
 from robustness import load as robustness_frame  # noqa: E402
+from verify_routes import verify_routes  # noqa: E402
+
+# Same values, read about ten times faster. Falls back to openpyxl if not installed.
+if importlib.util.find_spec("python_calamine"):
+    pd.set_option("io.excel.xlsx.reader", "calamine")
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output"
@@ -775,6 +781,7 @@ def main() -> int:
     verify_robustness()
     verify_cross_metro()
     verify_uncovered()
+    verify_routes(check)
 
     # --- report --------------------------------------------------------------
     bad = [c for c in checks if not c[0]]

@@ -1,0 +1,18 @@
+{
+ "sources": 33,
+ "routes": 105,
+ "sources_with_route": 32,
+ "routes_pass": 39,
+ "sources_pass": 20,
+ "jobs_lost": 14050,
+ "jobs_lost_with_passing_route": 10120,
+ "existing_routes": 28,
+ "existing_routes_pass": 10,
+ "clerical_lost": 7570,
+ "clerical_routes": 14,
+ "clerical_routes_pass": 6,
+ "claims_gain_mean": 35400,
+ "claims_gain_entry": 19820,
+ "claims_added": 580,
+ "clerical_new_jobs": 1410
+}

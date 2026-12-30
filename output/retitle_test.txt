@@ -1,0 +1,177 @@
+# Could the three losses be the same work under other titles? 2023 to 2025
+
+Every job added in a listed neighbour is treated as relabelled work. The result
+is a ceiling. It cannot show that any job was in fact relabelled.
+The list and its known limits are at the top of scripts/retitle_test.py.
+Errors are 90% margins from EMP_PRSE, vintages treated as independent.
+* marks a change larger than its own margin. 'link' = O*NET relates the pair.
+
+--------------------------------------------------------------------------------------
+Customer service representatives  (43-4051)   lost 3,950 +/- 721
+
+code     occupation                           grade link      2023     2025     chg    +/-   US %
+41-3091  Sales Representatives of Services,   core  yes      5,260    5,710    +450   490   +10.0
+41-9041  Telemarketers                        core  yes        860   no row unknown         -28.4
+43-4141  New Accounts Clerks                  core  yes         70       70      +0    50   -10.5
+43-9041  Insurance Claims and Policy Process  core  yes      1,930    1,530    -400   302*  -11.3
+43-3021  Billing and Posting Clerks           core  yes      1,790    1,610    -180   355    -6.1
+43-4151  Order Clerks                         core  yes        300      340     +40   187   -18.1
+43-4199  Information and Record Clerks, All   core  -          710      880    +170   154*  -11.1
+43-9061  Office Clerks, General               core  yes     10,640   10,890    +250   554    -1.3
+43-3071  Tellers                              core  yes        910      830     -80   261    -3.3
+15-1232  Computer User Support Specialists    core  -        2,690    2,350    -340   430    +4.0
+43-3011  Bill and Account Collectors          wide  yes      1,030    1,040     +10   225   -16.8
+43-4041  Credit Authorizers, Checkers, and C  wide  yes         60       60      +0    24   -15.8
+43-4011  Brokerage Clerks                     wide  yes        510 withheld unknown         -25.2
+43-4131  Loan Interviewers and Clerks         wide  -          990      710    -280   128*  -19.2
+43-4061  Eligibility Interviewers, Governmen  wide  yes        680      680      +0    68    +3.1
+43-4181  Reservation and Transportation Tick  wide  -          110      120     +10    63    -0.5
+43-6013  Medical Secretaries and Administrat  wide  yes      2,240    4,140  +1,900   620*  +28.3
+43-1011  First-Line Supervisors of Office an  wide  yes      7,510    6,490  -1,020   512*   -4.5
+41-3021  Insurance Sales Agents               wide  yes      2,050    2,040     -10   492    +4.7
+41-3031  Securities, Commodities, and Financ  wide  -        3,010    2,990     -20   421    +2.1
+13-1031  Claims Adjusters, Examiners, and In  wide  yes      1,210    1,790    +580   408*  +10.4
+13-1199  Business Operations Specialists, Al  wide  yes      5,600    5,880    +280   259*   -1.5
+
+ceiling  gross gains    +/-  % of loss  at upper margin  beyond US rate  net change
+core            +910    779        23%              43%            +460         -90
+wide          +3,690  1,131        93%             122%          +2,481      +1,360
+
+--------------------------------------------------------------------------------------
+Bookkeeping & auditing clerks  (43-3031)   lost 2,280 +/- 467
+
+code     occupation                           grade link      2023     2025     chg    +/-   US %
+43-3021  Billing and Posting Clerks           core  yes      1,790    1,610    -180   355    -6.1
+43-3051  Payroll and Timekeeping Clerks       core  yes        580      630     +50    97    -2.6
+43-3061  Procurement Clerks                   core  yes        240      190     -50    17*   -9.4
+43-3099  Financial Clerks, All Other          core  -          410      270    -140    54*  -18.6
+43-9061  Office Clerks, General               core  yes     10,640   10,890    +250   554    -1.3
+13-2011  Accountants and Auditors             core  yes      7,540    7,920    +380   491    +1.0
+43-3011  Bill and Account Collectors          wide  yes      1,030    1,040     +10   225   -16.8
+43-4011  Brokerage Clerks                     wide  yes        510 withheld unknown         -25.2
+43-4131  Loan Interviewers and Clerks         wide  yes        990      710    -280   128*  -19.2
+43-6014  Secretaries and Administrative Assi  wide  -        6,230    4,940  -1,290   447*   -4.4
+43-1011  First-Line Supervisors of Office an  wide  -        7,510    6,490  -1,020   512*   -4.5
+11-3012  Administrative Services Managers     wide  -          600      570     -30    73    +8.8
+13-2082  Tax Preparers                        wide  yes        550      310    -240   217*   -6.3
+13-2099  Financial Specialists, All Other     wide  -          940      870     -70   125    +7.7
+
+ceiling  gross gains    +/-  % of loss  at upper margin  beyond US rate  net change
+core            +680    747        30%              63%            +608        +310
+wide            +690    780        30%              64%            +618      -2,610
+
+--------------------------------------------------------------------------------------
+Receptionists & information clerks  (43-4171)   lost 1,340 +/- 421
+
+code     occupation                           grade link      2023     2025     chg    +/-   US %
+43-6013  Medical Secretaries and Administrat  core  yes      2,240    4,140  +1,900   620*  +28.3
+43-6014  Secretaries and Administrative Assi  core  yes      6,230    4,940  -1,290   447*   -4.4
+43-9061  Office Clerks, General               core  yes     10,640   10,890    +250   554    -1.3
+43-2011  Switchboard Operators, Including An  core  yes         50      150    +100    31*  -21.8
+43-4111  Interviewers, Except Eligibility an  core  yes      1,000      230    -770   187*   -7.8
+43-4199  Information and Record Clerks, All   core  -          710      880    +170   154*  -11.1
+43-6011  Executive Secretaries and Executive  wide  yes      2,280    2,060    -220   187*   -4.9
+43-4081  Hotel, Motel, and Resort Desk Clerk  wide  yes        980      860    -120   126    -0.9
+39-6012  Concierges                           wide  yes        290      310     +20   148   +20.0
+33-9032  Security Guards                      wide  -        4,810    4,630    -180   350    +6.7
+31-9092  Medical Assistants                   wide  -        2,560    3,210    +650   520*   +7.2
+31-9091  Dental Assistants                    wide  -        1,550    1,610     +60   274    +4.6
+29-2072  Medical Records Specialists          wide  yes      1,130      740    -390   170*   +4.9
+43-1011  First-Line Supervisors of Office an  wide  yes      7,510    6,490  -1,020   512*   -4.5
+11-3012  Administrative Services Managers     wide  yes        600      570     -30    73    +8.8
+
+ceiling  gross gains    +/-  % of loss  at upper margin  beyond US rate  net change
+core          +2,420    846       181%             244%          +1,786        +360
+wide          +3,150  1,041       235%             313%          +2,252        -870
+
+======================================================================================
+ALL THREE TOGETHER, EACH ADDED JOB USED ONCE
+======================================================================================
+
+combined loss 7,570
+  core  all gains                                       2,680    35%
+  core  less medical secretaries already used in 3.1    2,050    27%
+  core  only gains beyond the US growth rate            2,158    29%
+  core  only gains larger than their margin             1,510    20%
+  wide  all gains                                       4,950    65%
+  wide  less medical secretaries already used in 3.1    3,660    48%
+  wide  only gains beyond the US growth rate            3,405    45%
+  wide  only gains larger than their margin             3,680    49%
+
+Share of the combined loss covered by all gains, 90% range over 2,000 redraws:
+  core  26% to 51%
+  wide  54% to 88%
+
+O*NET neighbours left off the lists, with their Richmond change:
+  43-4051: 11-2022 +30, 13-1111 -70, 13-2071 -50, 13-2081 +30, 39-6012 +20, 41-1012 +80, 41-2011 -850, 41-2021 -120, 41-2031 +580, 41-3041 +0, 41-4012 +190, 41-9011 -50, 43-2011 +100, 43-3061 -50, 43-4081 -120, 43-4111 -770, 43-5052 -80, 43-6014 -1,290, 53-3031 -410
+  43-3031: 11-3031 +380, 13-2031 +80, 13-2041 unknown, 13-2061 -70, 13-2071 -50, 13-2072 -280, 13-2081 +30, 41-3031 -20, 43-3071 -80, 43-4041 +0, 43-4071 -50, 43-4141 +0, 43-9021 -110, 43-9022 unknown, 43-9041 -400
+  43-4171: 25-4031 +110, 29-2099 +110, 31-9094 unknown, 31-9095 +0, 39-3031 +140, 39-4021 +30, 39-4031 +0, 41-2011 -850, 41-2021 -120, 41-3041 +0, 41-3091 +450, 41-9041 unknown, 43-3021 -180, 43-4031 +330, 43-4061 +0, 43-4121 -180, 43-4161 +10, 43-4181 +10, 43-6012 +50, 43-9022 unknown, 43-9041 -400, 43-9051 +50
+  their gains, each counted once and ignoring any overlap: 2,780
+
+======================================================================================
+CELLS BLS DID NOT PUBLISH FOR RICHMOND IN ONE OR BOTH YEARS
+======================================================================================
+
+Never counted as zero. All unpublished detail in the major group is the group
+total less its published occupations, so no hidden cell can exceed it (rounding aside).
+
+41-9041  Telemarketers                                       860   no row   group residual 10 / 2,720
+43-4011  Brokerage Clerks                                    510 withheld   group residual 100 / 220
+
+If each hidden 2025 cell held its group's whole residual, the added gain would be
+  41-9041 +1,860, 43-4011 +0
+  core ceiling with that: 4,540 of 7,570 (60%)
+  wide ceiling with that: 5,980 of 7,570 (79%)
+This is extreme. The sales residual also has to hold 41-9021 (380 in 2023), 41-9022 (930 in 2023), 41-9031 (170 in 2023).
+
+======================================================================================
+RICHMOND AGAINST THE NATION AND OTHER METROS
+======================================================================================
+
+Change in the whole neighbour list, gains and losses, as % of its 2023 jobs.
+Metros need every code that Richmond publishes, and 500+ jobs in the source.
+Rank 1 is the fastest growth: relabelling here predicts a rank near 1.
+rho: across metros, change in source's share of jobs against change in the
+list's share. Relabelling as a general process predicts a negative rho.
+p is approximate, two-sided.
+
+source   list     RVA %   US %    set    n  median  rank     rho      p
+43-4051  core      -0.4   +0.1    all   63    -0.5    31   +0.19  0.144
+43-4051  core      -0.4   +0.1  peers   27    -0.5    13   +0.11  0.581
+43-4051  wide      +2.8   +1.2    all   27    -1.0     5   +0.47  0.013
+43-4051  wide      +2.8   +1.2  peers   15    -0.9     4   +0.40  0.136
+43-3031  core      +1.5   -1.3    all   63    -2.1    22   +0.09  0.469
+43-3031  core      +1.5   -1.3  peers   33    -2.1    10   +0.19  0.287
+43-3031  wide      -6.7   -2.9    all   42    -4.7    31   +0.29  0.059
+43-3031  wide      -6.7   -2.9  peers   24    -4.9    19   +0.25  0.230
+43-4171  core      +1.7   +1.2    all  102    +1.8    53   -0.44  0.000
+43-4171  core      +1.7   +1.2  peers   46    +1.2    23   -0.36  0.014
+43-4171  wide      -2.0   +1.5    all   52    +1.5    39   -0.46  0.001
+43-4171  wide      -2.0   +1.5  peers   28    +2.0    22   -0.36  0.059
+
+======================================================================================
+WHICH NEIGHBOUR MIRRORS THE SOURCE ACROSS METROS
+======================================================================================
+
+rho as above, one neighbour at a time. 'place' ranks it among every detailed
+occupation published in 100+ metros, 1 = most negative. This look at single
+codes was added after the list results were seen, so it is exploratory.
+
+43-4051  Customer service representatives  (404 occupations compared)
+    43-6013 Medical Secretaries and Administrative Assista  rho -0.12  n 356  place 37
+    41-3021 Insurance Sales Agents                          rho -0.07  n 353  place 94
+    41-3031 Securities, Commodities, and Financial Service  rho -0.01  n 334  place 200
+43-3031  Bookkeeping & auditing clerks  (404 occupations compared)
+    43-9061 Office Clerks, General                          rho -0.14  n 358  place 19
+    43-3011 Bill and Account Collectors                     rho -0.13  n 266  place 25
+    43-3021 Billing and Posting Clerks                      rho -0.05  n 357  place 106
+43-4171  Receptionists & information clerks  (404 occupations compared)
+    43-6013 Medical Secretaries and Administrative Assista  rho -0.52  n 356  place 1
+    11-3012 Administrative Services Managers                rho -0.16  n 305  place 25
+    43-2011 Switchboard Operators, Including Answering Ser  rho -0.15  n 124  place 36
+
+Medical secretaries against receptionists, 355 other metros: each receptionist
+job lost goes with 1.06 medical-secretary jobs gained. At that rate Richmond's
+loss of 1,340 goes with about 1,417. This is a correlation, not a count of
+recoded jobs.
+Medical secretaries grew +85% here, rank 20 of 184 metros with 500+ (median +18%).

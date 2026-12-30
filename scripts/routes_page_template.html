@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Richmond job routes</title>
+<meta name="claude:search" content="A route finder for Richmond, Virginia workers in 33 shrinking occupations. Pick a job to see growing, better-paid jobs nearby, starting pay against current pay, training time and cost, openings, and which tests each route passed. White page, condensed black headings, vermilion bars. Also known as a career pathway or occupation transition tool.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f6efec);--soft:light-dark(#5a5552,#b9aea9);--line:light-dark(#d9d5d2,#3d322d);--red:#ff4a1c;--redink:light-dark(#b52a05,#ff8a69)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px);max-width:20ch}h2{font-size:32px;margin-bottom:12px}h3{font-size:23px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--redink)}
+.wrap{max-width:1240px;margin:auto;padding:36px 20px}
+.top p{margin-top:14px}
+.finder{background:var(--red);color:#111}
+.finder label{font-weight:600;display:block;margin-bottom:6px}
+select{width:100%;max-width:620px;min-height:48px;font:600 16px "Instrument Sans",sans-serif;padding:8px 12px;border:2px solid #111;border-radius:0;background:#fff;color:#111}
+.finder .chk{display:flex;gap:10px;align-items:center;min-height:44px;margin:6px 0 0;width:fit-content}
+.chk input{width:20px;height:20px;accent-color:#111}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#sum{font-size:18px;margin:10px 0 0;max-width:70ch}
+.route{border-top:2px solid var(--ink);padding:20px 0 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:12px 40px}
+.route p{margin:6px 0}
+.res{color:var(--soft)}.res b{color:var(--ink)}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;margin:5px 0;font-size:14px}
+.bar i{display:block;height:22px;background:var(--soft)}.bar i.n{background:var(--red)}
+.bar span+span{display:grid;grid-template-columns:minmax(0,1fr) 5em;gap:8px;align-items:center;font-variant-numeric:tabular-nums}
+dl{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 10px;margin:12px 0 0;font-size:15px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+ul{margin:0;padding-left:18px}li{margin:4px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 48px}
+.rule{border-top:1px solid var(--line)}
+.stack{width:100%;border-collapse:collapse}.stack td,.stack th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+details{margin-top:10px}summary{cursor:pointer;min-height:32px}
+.need li{margin:0 0 14px}
+@media(max-width:760px){.route{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar,dl{grid-template-columns:7.5em minmax(0,1fr)}.stack thead{display:none}.stack tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}}
+</style></head><body>
+<header class="wrap top"><h1>{{headline}}</h1>{{intro}}</header>
+<section class="finder"><div class="wrap"><label for="src">Shrinking job in the Richmond metro</label><select id="src"></select>
+<label class="chk"><input type="checkbox" id="only"> Show only routes that pass both tests</label><p id="sum" aria-live="polite"></p></div></section>
+<main><section class="wrap" id="list" aria-label="Routes"></section>
+<section class="rule"><div class="wrap"><h2>What the checks say</h2>{{checks}}</div></section>
+<section class="rule"><div class="wrap two"><div class="need"><h2>What we need from you</h2>{{needs}}</div><div><h2>What this does not show</h2>{{limits}}</div></div></section>
+<section class="rule"><div class="wrap"><h2>How a route is tested</h2>{{method}}</div></section></main>
+<script type="application/json" id="data">{{data}}</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd=n=>n==null?'not published':(n<0?'-$':'$')+Math.abs(n).toLocaleString('en-US'),num=n=>n.toLocaleString('en-US');
+const link=(u,t)=>/^https?:\/\//.test(u||'')?`<a href="${esc(u)}">${esc(t)}</a>`:esc(t);
+const span=(a,b,f)=>a==null&&b==null?null:a==null||b==null||a===b?f(a??b):`${f(a)} to ${f(b)}`;
+const kind={A:'Close match in the study',B:'Wider match: looser link or smaller job',C:'Two steps'};
+$('src').innerHTML=D.sources.map(s=>`<option value="${esc(s.src)}">${esc(s.title)} (${num(s.lost)} jobs lost)</option>`).join('');
+function facts(f){
+ if(!f)return `<dt>Openings, training</dt><dd>${D.pending?'Being collected now':'Not found'}</dd>`;
+ const t=span(f.months_training_min,f.months_training_max,x=>x===0?'none':num(x)+(x===1?' month':' months')),c=span(f.cost_min,f.cost_max,usd);
+ const tr=(f.training||[]).map(x=>`<li>${link(x.url,x.name)}${x.provider?', '+esc(x.provider):''}${x.cost!=null?': '+esc(typeof x.cost=='number'?usd(x.cost):x.cost):''}${x.months!=null?', '+esc(x.months)+(typeof x.months=='number'?' months':''):''}${x.as_of?' ('+esc(x.as_of)+')':''}</li>`).join('');
+ const po=(f.postings||[]).map(x=>`<li>${link(x.url,x.title)}, ${esc(x.employer)}${x.pay?', '+esc(x.pay):''}${x.posted?', posted '+esc(x.posted):', no date shown'}${x.accepts_clerical_experience===true?'. Accepts clerical or customer service experience':''}</li>`).join('');
+ return `<dt>Training time</dt><dd>${t??'Not found'}</dd><dt>Cost before aid</dt><dd>${c??'Not found'}</dd><dt>Usual entry</dt><dd>${esc(f.entry_education??'Not found')}</dd>${f.licence?`<dt>Licence</dt><dd>${esc(f.licence)}</dd>`:''}
+ <dt>Openings found</dt><dd>${po?`<details><summary>${f.postings.length} named posting${f.postings.length==1?'':'s'}</summary><ul>${po}</ul></details>`:'No named posting found'}</dd>${tr?`<dt>Programs</dt><dd><details><summary>${f.training.length} option${f.training.length==1?'':'s'}</summary><ul>${tr}</ul></details></dd>`:''}`}
+function draw(){
+ const s=D.sources.find(x=>x.src===$('src').value),all=D.routes.filter(r=>r.src===s.src),ok=all.filter(r=>r.passes_both),rs=($('only').checked?ok:all).slice().sort((a,b)=>b.passes_both-a.passes_both||b.dst_added-a.dst_added);
+ $('sum').textContent=all.length?`${all.length} route${all.length==1?'':'s'} found, ${ok.length} pass${ok.length==1?'es':''} both tests. Middle pay in this job is ${usd(s.median)}.`:'No growing, equal-or-better paid job with a skills link was found. That is a result, not a gap in the page.';
+ $('list').innerHTML=rs.map(r=>{const m=Math.max(s.median||0,r.dst_p25||0,r.dst_median||0)||1,b=(l,v,n)=>`<div class="bar"><span>${l}</span><span><i class="${n}" style="width:${100*(v||0)/m}%"></i>${usd(v)}</span></div>`;
+ return `<article class="route"><div><h3>${esc(r.dst_title)}</h3><p class="res">${r.passes_both?'<b>Passes both tests.</b>':`<b>Fails ${[!r.test_growth&&'growth',!r.test_entry&&'starting pay'].filter(Boolean).join(' and ')}.</b>`} ${kind[r.grade]}${r.via?', through '+esc(r.via.slice(8)):''}.</p>${r.f?.plain_note?`<p>${esc(r.f.plain_note)}</p>`:''}
+ ${b('Your job, middle',s.median,'')}${b('New job, starting',r.dst_p25,'n')}${b('New job, middle',r.dst_median,'n')}</div>
+ <dl><dt>New jobs since 2023</dt><dd>${num(r.dst_added)} (${num(r.dst_emp)} in all)</dd><dt>Starting pay change</dt><dd>${r.gain_entry==null?'not published':(r.gain_entry>0?'+':'')+usd(r.gain_entry)+' a year'}</dd>${facts(r.f)}</dl></article>`}).join('')||(all.length?'<p>No route from this job passes both tests. Untick the box to see the ones that fall short.</p>':'')}
+function fromHash(){const h=location.hash.slice(1);if(D.sources.some(s=>s.src===h)){$('src').value=h}draw()}
+$('src').addEventListener('change',()=>{history.replaceState(null,'','#'+$('src').value);draw()});$('only').addEventListener('change',draw);addEventListener('hashchange',fromHash);fromHash()
+}</script></body></html>

@@ -1,0 +1,8 @@
+{
+ "holdout": {"verdict": "running", "text": "A separate agent is looking for real job-to-job move data and will return only pass, fail or not testable."},
+ "facts_pending": true,
+ "needs": [
+  ["Let Claude push to the repository", "The branch claude/big-bet-2-routes exists only in this session, because GitHub refused the push: the Claude GitHub App has no access to hack4rva/richmond-ai-impact-analysis. An organization admin can install it. Until then the whole branch is attached here as a patch file."],
+  ["Allow the federal and Virginia sites", "This environment blocks bls.gov, census.gov, onetcenter.org, ipums.org, vec.virginia.gov, virginiaworks.gov, reynolds.edu and most others. Openings, prices and layoff notices here come from search results, not from the pages themselves."]
+ ]
+}
