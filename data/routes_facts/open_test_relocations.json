@@ -125,11 +125,13 @@
       "jobs_total": 95,
       "jobs_in_three_occupations": null,
       "direction": "loss",
-      "url": "https://vec.virginia.gov/warn-notice-detail/12659",
+      "url": "https://web.archive.org/web/20240623105451/https://www.vec.virginia.gov/warn-notice-detail/12659",
       "basis": "search result text",
       "strength": "moderate",
       "counted_in_total": true,
-      "note": "A TV report said just over 20 positions were in the Richmond area, so 95 may include other places. No job types given."
+      "note": "A TV report said just over 20 positions were in the Richmond area, so 95 may include other places. No job types given.",
+      "url_was": "https://vec.virginia.gov/warn-notice-detail/12659",
+      "url_note": "archived copy; the original page was gone on 2026-12-31"
     },
     {
       "employer": "Great Minds",
@@ -153,11 +155,13 @@
       "jobs_total": 78,
       "jobs_in_three_occupations": null,
       "direction": "loss",
-      "url": "https://vec.virginia.gov/warn-notice-detail/17783",
+      "url": null,
       "basis": "search result text",
       "strength": "weak",
       "counted_in_total": true,
-      "note": "No job types given."
+      "note": "No job types given.",
+      "url_was": "https://vec.virginia.gov/warn-notice-detail/17783",
+      "url_note": "the page was gone on 2026-12-31 and the archived copy does not show the notice"
     },
     {
       "employer": "Atlantic Union Bank",
@@ -279,11 +283,13 @@
       "jobs_total": 400,
       "jobs_in_three_occupations": null,
       "direction": "gain",
-      "url": "https://www.governor.virginia.gov/newsroom/all-releases/2021/july/headline-898824-en.html",
+      "url": "https://web.archive.org/web/20251222130905/https://www.governor.virginia.gov/newsroom/all-releases/2021/july/headline-898824-en.html",
       "basis": "search result text",
       "strength": "moderate",
       "counted_in_total": false,
-      "note": "About 400 is a hiring figure the search summary attributed to a Greater Richmond Partnership article whose own address was not identified; the link is the 2021 state announcement of over 250 jobs. Earlier target: 572."
+      "note": "About 400 is a hiring figure the search summary attributed to a Greater Richmond Partnership article whose own address was not identified; the link is the 2021 state announcement of over 250 jobs. Earlier target: 572.",
+      "url_was": "https://www.governor.virginia.gov/newsroom/all-releases/2021/july/headline-898824-en.html",
+      "url_note": "archived copy; the original page was gone on 2026-12-31"
     },
     {
       "employer": "Maximus",

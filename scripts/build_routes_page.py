@@ -215,9 +215,12 @@ def main() -> int:
         if p.exists():
             t = json.loads(p.read_text())
             items = "".join(
-                f"<li><a href=\"{escape(e['url'] or '', quote=True)}\">{tidy(e['employer'])}</a>: "
+                # A source whose page has gone is named without a link, and the item says so.
+                "<li>" + (f"<a href=\"{escape(e['url'], quote=True)}\">{tidy(e['employer'])}</a>" if e.get('url')
+                          else tidy(e['employer'])) + ": "
                 f"{tidy(e.get('claim') or e.get('event') or '')}"
-                f"{' (' + tidy(str(e['date'])) + ')' if e.get('date') else ''}. {tidy(str(e.get('strength') or ''))} evidence</li>"
+                f"{' (' + tidy(str(e['date'])) + ')' if e.get('date') else ''}. {tidy(str(e.get('strength') or ''))} evidence"
+                f"{'; ' + tidy(e['url_note']) if e.get('url_note') else ''}</li>"
                 for e in t["evidence"])
             checks.append(f"<tr><td>{name}</td><td><b>{tidy(t['verdict'].split(':')[0])}</b></td><td>{tidy(t.get('reason') or t['verdict'].split(': ', 1)[-1].capitalize())}"
                           f"<details><summary>{len(t['evidence'])} named sources</summary><ul>{items}</ul></details></td></tr>")

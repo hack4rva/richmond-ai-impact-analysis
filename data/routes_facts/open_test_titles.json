@@ -54,18 +54,22 @@
     {
       "employer": "Virginia Department of General Services",
       "claim": "Accounts Payable Technician, Richmond, has the state role title Administrative & Office Specialist III. Bookkeeping-type work sits under a general office role title. No sign this is recent.",
-      "url": "https://www.jobs.virginia.gov/jobs/accounts-payable-technician-pw034-richmond-virginia-united-states-1091c7a8-84ed-4f62-a8b5-5bb50c35e1ee",
+      "url": "https://web.archive.org/web/20260714183619/https://www.jobs.virginia.gov/jobs/accounts-payable-technician-pw034-richmond-virginia-united-states-1091c7a8-84ed-4f62-a8b5-5bb50c35e1ee",
       "date": "not shown",
       "basis": "search result text",
-      "strength": "moderate"
+      "strength": "moderate",
+      "url_was": "https://www.jobs.virginia.gov/jobs/accounts-payable-technician-pw034-richmond-virginia-united-states-1091c7a8-84ed-4f62-a8b5-5bb50c35e1ee",
+      "url_note": "archived copy; the original page was gone on 2026-12-31"
     },
     {
       "employer": "Capital One",
       "claim": "Richmond phone service work is advertised as Customer Service Coordinator, card account servicing. The title still says customer service, and the date is after May 2025.",
-      "url": "https://www.capitalonecareers.com/job/richmond/work-from-home-customer-service-coordinator-card-account-servicing/1732/102471616832",
+      "url": null,
       "date": "2026-10-26",
       "basis": "search result text",
-      "strength": "weak"
+      "strength": "weak",
+      "url_was": "https://www.capitalonecareers.com/job/richmond/work-from-home-customer-service-coordinator-card-account-servicing/1732/102471616832",
+      "url_note": "the page was gone on 2026-12-31 and no archived copy was found"
     },
     {
       "employer": "Capital One",
@@ -94,10 +98,12 @@
     {
       "employer": "Elevance Health (Anthem)",
       "claim": "Richmond customer service work is advertised as Customer Care Representative. A close variant of the old title.",
-      "url": "https://careers.elevancehealth.com/customer-care-representative-i/job/25121E1AF6422440597C2ED04D36DB7E",
+      "url": null,
       "date": "not confirmed for this link",
       "basis": "search result text",
-      "strength": "weak"
+      "strength": "weak",
+      "url_was": "https://careers.elevancehealth.com/customer-care-representative-i/job/25121E1AF6422440597C2ED04D36DB7E",
+      "url_note": "the page was gone on 2026-12-31 and no archived copy was found"
     },
     {
       "employer": "Truist",
@@ -118,10 +124,12 @@
     {
       "employer": "Markel",
       "claim": "Payment Processing Associate, Richmond: applies payments and reconciles daily deposits. Overlaps bookkeeping duties; no former title given.",
-      "url": "https://builtin.com/job/payment-processing-associate/3536319",
+      "url": null,
       "date": "removed 2024-11-27",
       "basis": "search result text",
-      "strength": "weak"
+      "strength": "weak",
+      "url_was": "https://builtin.com/job/payment-processing-associate/3536319",
+      "url_note": "the page was gone on 2026-12-31 and no archived copy was found"
     },
     {
       "employer": "Genworth",
