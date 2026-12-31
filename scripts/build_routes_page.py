@@ -93,9 +93,14 @@ def main() -> int:
         g = {k: f.get(k) for k in keep}
         g["training"] = [{k: t.get(k) for k in ("name", "provider", "cost", "months", "url", "as_of")}
                          for t in f.get("training") or []]
-        g["postings"] = [{k: t.get(k) for k in ("employer", "title", "pay", "posted", "url", "status",
-                                                 "accepts_clerical_experience")} for t in f.get("postings") or []
-                         if not str(t.get("status") or "").lower().startswith("closed")]
+        # One facts file records the 30 December check under a dated key. Read either,
+        # or an ad already found closed is listed as if it were open.
+        def status(t):
+            return t.get("status") or t.get("status_2026_12_30")
+        g["postings"] = [{**{k: t.get(k) for k in ("employer", "title", "pay", "posted", "url",
+                                                    "accepts_clerical_experience")}, "status": status(t)}
+                         for t in f.get("postings") or []
+                         if not str(status(t) or "").lower().startswith(("closed", "listing expired"))]
         facts[soc] = g
     r = pd.read_csv(OUT / "routes.csv")
     r = r.merge(pd.read_csv(OUT / "route_openings.csv")[["src", "dst", "openings_est", "usable"]], on=["src", "dst"])
