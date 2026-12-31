@@ -2,13 +2,13 @@
  {
   "soc": "29-1141",
   "title": "Registered Nurses",
-  "entry_education": "Bachelor's degree is BLS's typical entry education; no on-the-job training. In Virginia an associate degree in nursing also leads to the licence, and the Richmond postings found accept it.",
+  "entry_education": "Bachelor's degree is BLS's typical entry education; no on-the-job training. In Virginia an associate degree in nursing also leads to the license, and the Richmond postings found accept it.",
   "months_training_min": 24,
   "months_training_max": 36,
   "cost_min": 12600,
   "cost_max": 17000,
   "estimate_basis": "Community college route only: 67 credits x $187.60 = $12,569, plus about $4,000 of programme items from an older Reynolds catalogue total. 4 to 5 semesters, plus time for prerequisites and waiting for a place. The Bon Secours BSN costs much more. [Checked 2026-12-30: Brightpoint calls its programme two years, so the minimum is 24 months, not 20.]",
-  "licence": "Licence required: Virginia Board of Nursing, approved programme plus the NCLEX-RN exam; exam application fee $190. A complete applicant with a Board letter may practise while waiting to test.",
+  "licence": "Licence required: Virginia Board of Nursing, approved program plus the NCLEX-RN exam; exam application fee $190. A complete applicant with a Board letter may practise while waiting to test.",
   "training": [
    {
     "name": "Nursing AAS, 67 credits",
@@ -171,7 +171,7 @@
    "entry associate degree accepted by employers",
    "Reynolds tuition rate"
   ],
-  "plain_note": "Demand is large and new graduates are hired, but you must first get into a nursing programme, finish science prerequisites and about two years of study with clinical shifts, and pass a licence exam.",
+  "plain_note": "Demand is large and new graduates are hired, but you must first get into a nursing program, finish science prerequisites and about two years of study with clinical shifts, and pass a license exam.",
   "occupation_verified": {
    "verified": "confirmed",
    "verified_at": "2026-12-30",
@@ -191,12 +191,12 @@
   "cost_min": 66779,
   "cost_max": null,
   "estimate_basis": "RN associate degree (24 months) + RN-to-bachelor's (about 12 months, general knowledge, unverified) + VCU's 42-month part-time DNP; upper end adds two years for waiting and nursing work. Cost is $12,569 + 65 credits x $834 = $54,210; it leaves out the RN-to-bachelor's step, and the doctoral nursing rate was not found.",
-  "licence": "Virginia advanced practice registered nurse licence on top of an RN licence, with graduate training and national certification. A practice agreement is needed until 3 years or 5,400 clinical hours have been completed.",
+  "licence": "Virginia advanced practice registered nurse license on top of an RN license, with graduate training and national certification. A practice agreement is needed until 3 years or 5,400 clinical hours have been completed.",
   "training": [
    {
     "name": "DNP, Family Nurse Practitioner, 65 credits, part-time hybrid",
     "provider": "VCU School of Nursing",
-    "cost": "2026-27 programme price not found",
+    "cost": "2026-27 program price not found",
     "months": 42,
     "url": "https://nursing.vcu.edu/academics/dnp/family-nurse-practitioner/",
     "as_of": "2026-27 bulletin",
@@ -296,7 +296,7 @@
   "cost_min": 136897,
   "cost_max": 159194,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then a 27-month programme: $90,780 tuition + $1,100 equipment (school's class of 2027 sheet) or $123,268 (third-party profile). Upper end adds time to build patient care hours. Living costs excluded. [Checked 2026-12-30: South University's official tuition is $107,703 (174 quarter credits), so the minimum is $28,094 + $107,703 + $1,100 = $136,897. The $123,268 upper figure matches the school's own total with fees.]",
-  "licence": "Virginia Board of Medicine licence: accredited programme and NCCPA certification exam, then a practice agreement with a physician.",
+  "licence": "Virginia Board of Medicine license: accredited program and NCCPA certification exam, then a practice agreement with a physician.",
   "training": [
    {
     "name": "MS in Physician Assistant Studies, 174 quarter credits",
@@ -362,7 +362,7 @@
   "national_employment_2025": 168900,
   "national_openings_url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm",
   "confirmed_twice": [],
-  "plain_note": "You would need a bachelor's degree, science courses, patient care hours and a full-time 27-month programme costing over $90,000, and the openings found locally want licensed people with experience.",
+  "plain_note": "You would need a bachelor's degree, science courses, patient care hours and a full-time 27-month program costing over $90,000, and the openings found locally want licensed people with experience.",
   "occupation_verified": {
    "verified": "confirmed",
    "verified_at": "2026-12-30",
@@ -382,7 +382,7 @@
   "cost_min": 0,
   "cost_max": 24000,
   "estimate_basis": "Zero is for hospital monitor technician jobs that teach the rhythm exam during orientation. An EKG course takes about 6 weeks and $1,300 to $1,800. The top figure is a 17-month cath lab and echo programme in Charleston, SC, plus time for prerequisites; no priced programme of that kind was found in Richmond.",
-  "licence": "No Virginia licence found for EKG, monitor, cath lab or echo technicians, but no official page saying so was found. Employers ask for national credentials (RCIS, RCES, RDCS or RCS) for cath lab and echo jobs.",
+  "licence": "No Virginia license found for EKG, monitor, cath lab or echo technicians, but no official page saying so was found. Employers ask for national credentials (RCIS, RCES, RDCS or RCS) for cath lab and echo jobs.",
   "training": [
    {
     "name": "EKG Technician Certification, 70 hours, hybrid",
@@ -400,7 +400,7 @@
    {
     "name": "BS in Clinical Radiation Sciences, sonography concentration",
     "provider": "VCU",
-    "cost": "Programme price not found",
+    "cost": "Program price not found",
     "months": 36,
     "url": "https://news.vcu.edu/article/VCU_to_offer_states_first_baccalaureate_concentration_in_sonography",
     "as_of": null,
@@ -557,7 +557,7 @@
   "cost_min": 0,
   "cost_max": 3500,
   "estimate_basis": "Trainee sleep jobs start work first and reach the credential in 12 to 18 months. Cost is the 80-hour introductory sleep course ($3,000 to $3,500); whether the employer pays, and exam and licence fees, were not found.",
-  "licence": "Depends on the job. Sleep technologists need a Virginia Board of Medicine licence, but trainees may work under direct supervision without one if patients are told they are trainees. No licence was found for EEG technicians or patient representatives, though no official page saying so was found.",
+  "licence": "Depends on the job. Sleep technologists need a Virginia Board of Medicine license, but trainees may work under direct supervision without one if patients are told they are trainees. No license was found for EEG technicians or patient representatives, though no official page saying so was found.",
   "training": [
    {
     "name": "A-STEP introductory sleep technology course, 80 hours, plus 14 online modules",
@@ -709,7 +709,7 @@
   "cost_min": 28094,
   "cost_max": 82926,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Upper end adds VCU's 22-month MSHA at about $47,000, a figure from an old page. Some practice manager postings accept experience instead of the degree, so study may not be needed for people already in healthcare. The years of experience required are not counted.",
-  "licence": "No licence for most of these jobs. Running a nursing home or assisted living facility needs a licence from the Virginia Board of Long-Term Care Administrators; clinical manager jobs usually need an RN licence.",
+  "licence": "No license for most of these jobs. Running a nursing home or assisted living facility needs a license from the Virginia Board of Long-Term Care Administrators; clinical manager jobs usually need an RN license.",
   "training": [
    {
     "name": "BS in Health Services, online, last two years",
@@ -869,7 +869,7 @@
   "cost_min": 52124,
   "cost_max": 80554,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then about 24 to 36 months for the master's and 9 for the clinical fellowship (durations: general knowledge, unverified). Master's cost runs from $22,525 to $44,628 because sources disagree. Someone who already has a bachelor's skips the first part. [Checked 2026-12-30: Longwood's official figure is $25,707, so the lowest master's figure is now JMU's unconfirmed $24,030: $28,094 + $24,030 = $52,124. JMU is not taking applications now.]",
-  "licence": "Virginia Board of Audiology and Speech-Language Pathology licence. A provisional licence covers the supervised clinical fellowship; a school-only licence is open to people with a master's in the field.",
+  "licence": "Virginia Board of Audiology and Speech-Language Pathology license. A provisional license covers the supervised clinical fellowship; a school-only license is open to people with a master's in the field.",
   "training": [
    {
     "name": "MS in Speech-Language Pathology, online",
@@ -997,12 +997,12 @@
   "cost_min": 55886,
   "cost_max": 72982,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then three to four semesters of a VCU MPH at an estimated $9,264 a semester; the number of credits was not found.",
-  "licence": "No licence found or expected (general knowledge, unverified).",
+  "licence": "No license found or expected (general knowledge, unverified).",
   "training": [
    {
     "name": "Master of Public Health, epidemiology",
     "provider": "VCU",
-    "cost": "About $9,264 a semester for resident master's students (one source); programme total not found",
+    "cost": "About $9,264 a semester for resident master's students (one source); program total not found",
     "months": null,
     "url": "https://bulletin.vcu.edu/graduate/p-health/public-health-mph-conc-epidemiology",
     "as_of": "2026-27 academic year",
@@ -1073,13 +1073,13 @@
  {
   "soc": "25-4022",
   "title": "Librarians and Media Collections Specialists",
-  "entry_education": "Master's degree; no on-the-job training (training part: general knowledge, unverified). School librarians need a teaching licence too.",
+  "entry_education": "Master's degree; no on-the-job training (training part: general knowledge, unverified). School librarians need a teaching license too.",
   "months_training_min": 36,
   "months_training_max": 48,
   "cost_min": 48254,
   "cost_max": 56086,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. Then ODU's 30-credit online MLIS at $672 a credit = $20,160 over 12 to 24 months (duration estimated). People who already have a bachelor's need only the MLIS part.",
-  "licence": "Public libraries serving more than 15,000 people and state-run libraries may only employ librarians who hold the Library of Virginia's professional certificate, which needs an ALA-accredited master's. School librarians need a Virginia teaching licence with a library media endorsement. College libraries are exempt but usually ask for the degree.",
+  "licence": "Public libraries serving more than 15,000 people and state-run libraries may only employ librarians who hold the Library of Virginia's professional certificate, which needs an ALA-accredited master's. School librarians need a Virginia teaching license with a library media endorsement. College libraries are exempt but usually ask for the degree.",
   "training": [
    {
     "name": "Master of Library and Information Studies, 30 credits, online, ALA accredited",
@@ -1234,12 +1234,12 @@
   "cost_min": 55616,
   "cost_max": 63448,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. VCU 2026-27 resident part-time master's rate of $834 a credit including fees, seen in one search of the budget plan's off-campus table. 33 credits x $834 = $27,522. Months cover study only: add three to five years of teaching. A teacher who already has a bachelor's needs only the master's, about 24 months.",
-  "licence": "Virginia teaching licence with an administration and supervision preK-12 endorsement: master's, state-approved programme, three years of full-time experience and the school leaders exam.",
+  "licence": "Virginia teaching license with an administration and supervision preK-12 endorsement: master's, state-approved program, three years of full-time experience and the school leaders exam.",
   "training": [
    {
     "name": "MEd Educational Leadership, administration and supervision, 33 credits",
     "provider": "VCU",
-    "cost": "About $27,522 at $834 a credit (our arithmetic; the programme's own rate and any educator discount were not found)",
+    "cost": "About $27,522 at $834 a credit (our arithmetic; the program's own rate and any educator discount were not found)",
     "months": null,
     "url": "https://bulletin.vcu.edu/graduate/school-education/educational-leadership/educational-leadership-med-concentration-administration-supervision/",
     "as_of": "2026-27 academic year",
@@ -1295,12 +1295,12 @@
   "cost_min": 53114,
   "cost_max": 60946,
   "estimate_basis": "Assumes 24 months to turn an associate degree into a bachelor's, priced at VCU's 2026-27 on-campus resident rate ($14,047 tuition, or $17,963 with fees, a year); full transfer of credits is assumed, not checked. VCU 2026-27 resident part-time master's rate of $834 a credit including fees, seen in one search of the budget plan's off-campus table. 30 credits x $834 = $25,020. Work experience not counted.",
-  "licence": "No licence found or expected (general knowledge, unverified).",
+  "licence": "No license found or expected (general knowledge, unverified).",
   "training": [
    {
     "name": "MEd Educational Leadership, higher education leadership and policy, 30 credits",
     "provider": "VCU",
-    "cost": "About $25,020 at $834 a credit (our arithmetic; the programme's own rate was not found)",
+    "cost": "About $25,020 at $834 a credit (our arithmetic; the program's own rate was not found)",
     "months": null,
     "url": "https://bulletin.vcu.edu/graduate/school-education/educational-leadership/educational-leadership-med-concentration-higher-ed-admin/",
     "as_of": "2026-27 academic year",
@@ -1407,7 +1407,7 @@
   "cost_min": null,
   "cost_max": null,
   "estimate_basis": "Estimated: 24 months to a bachelor's and 24 to a master's for adjunct work, or about 60 to 84 for a doctorate instead (general knowledge, unverified). Training costs were not researched.",
-  "licence": "No state licence for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
+  "licence": "No state license for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
   "training": [],
   "postings": [
    {
@@ -1454,7 +1454,7 @@
   "cost_min": null,
   "cost_max": null,
   "estimate_basis": "Estimated: 24 months to a bachelor's and 24 to a master's for adjunct work, or about 60 to 84 for a doctorate instead (general knowledge, unverified). Training costs were not researched.",
-  "licence": "No state licence for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
+  "licence": "No state license for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
   "training": [],
   "postings": [
    {
@@ -1503,7 +1503,7 @@
   "cost_min": null,
   "cost_max": null,
   "estimate_basis": "Estimated: 24 months to a bachelor's and 24 to a master's for adjunct work, or about 60 to 84 for a doctorate instead (general knowledge, unverified). Training costs were not researched.",
-  "licence": "No state licence for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
+  "licence": "No state license for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
   "training": [],
   "postings": [
    {
@@ -1551,7 +1551,7 @@
   "cost_min": null,
   "cost_max": null,
   "estimate_basis": "Estimated: 24 months to a bachelor's and 24 to a master's for adjunct work, or about 60 to 84 for a doctorate instead (general knowledge, unverified). Training costs were not researched.",
-  "licence": "No state licence for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
+  "licence": "No state license for college teaching found or expected (general knowledge, unverified). Colleges set a degree minimum.",
   "training": [],
   "postings": [
    {

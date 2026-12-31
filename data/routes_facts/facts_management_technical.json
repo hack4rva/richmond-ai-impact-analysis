@@ -421,7 +421,7 @@
     "cost_min": 0,
     "cost_max": 2208,
     "months_cost_basis": "Source: human resources specialists, assumed to hold a degree already. No course is strictly required. High end is the prep course ($1,699) plus the top SHRM-CP exam fee ($509). Time to build five years of experience is not counted.",
-    "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
+    "licence": "No Virginia license found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [
       {
         "name": "SHRM Certification Prep+ (Feb 10 to Apr 28, 2027)",
@@ -622,7 +622,7 @@
     "cost_min": 0,
     "cost_max": 11160,
     "months_cost_basis": "Source: human resources specialists. No course is strictly required, hence $0. High end is a third-party estimate for the CCP certificate bought course by course; other estimates run to $19,290. Length not found.",
-    "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
+    "licence": "No Virginia license found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [
       {
         "name": "PHR exam",
@@ -766,7 +766,7 @@
     "cost_min": 0,
     "cost_max": 745,
     "months_cost_basis": "Sources: human resources specialists and college business teachers. No course is required. The high end is the optional APR credential, which must be finished within a year. It assumes PR experience these workers may not have.",
-    "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
+    "licence": "No Virginia license found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [
       {
         "name": "Accreditation in Public Relations (APR)",
@@ -932,7 +932,7 @@
     "cost_min": 0,
     "cost_max": 2150,
     "months_cost_basis": "Source: computer systems analysts. No course is strictly required, hence $0. High end is the top price seen for the FMP credential; 24 months is the access limit, not the time needed.",
-    "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
+    "licence": "No Virginia license found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [
       {
         "name": "Facility Management Professional (FMP)",
@@ -1079,10 +1079,10 @@
     "cost_min": null,
     "cost_max": null,
     "months_cost_basis": "Source: software developers. A four-year engineering degree would normally come first if they do not have one. No price or length was researched.",
-    "licence": "Virginia requires a professional engineer (PE) licence for regulated engineering work, with exemptions (Code of Virginia 54.1-401, 54.1-402). Qualifying experience: 4 years with an accredited (ABET) engineering degree; 6 with a related science, engineering technology or non-ABET engineering degree; 10 with board-judged equivalent coursework; all three need the fundamentals exam. 20 years without that exam still needs an engineering, technology or related science degree. Initial application fee $120.",
+    "licence": "Virginia requires a professional engineer (PE) license for regulated engineering work, with exemptions (Code of Virginia 54.1-401, 54.1-402). Qualifying experience: 4 years with an accredited (ABET) engineering degree; 6 with a related science, engineering technology or non-ABET engineering degree; 10 with board-judged equivalent coursework; all three need the fundamentals exam. 20 years without that exam still needs an engineering, technology or related science degree. Initial application fee $120.",
     "training": [
       {
-        "name": "Virginia professional engineer licence application",
+        "name": "Virginia professional engineer license application",
         "provider": "Virginia DPOR",
         "cost": 120,
         "months": null,
@@ -1157,7 +1157,7 @@
       "national_annual_openings",
       "national_employment_2025"
     ],
-    "plain_note": "These jobs run teams of civil, electrical or mechanical engineers, so without an engineering degree a software developer is unlikely to qualify, and some also need a state licence.",
+    "plain_note": "These jobs run teams of civil, electrical or mechanical engineers, so without an engineering degree a software developer is unlikely to qualify, and some also need a state license.",
     "route_flags": [
       "Likely broken route for software developers: software engineering managers are counted under computer and information systems managers (11-3021), not here. Basis for that classification point: general knowledge, unverified."
     ],
@@ -1167,7 +1167,7 @@
       "verified_url": "https://law.lis.virginia.gov/admincode/title18/agency10/chapter20/section210/",
       "verified_note": "BLS shows 2025 employment of 220,900 and 14,900 annual openings for 2025-35, matching the file. Licence corrected from 18VAC10-20-210 (read with the BLS table for the numbers): 20 years applies to engineering, technology or science graduates who skip the fundamentals exam, not to non-engineering degrees.",
       "was": {
-        "licence": "Virginia requires a professional engineer (PE) licence for regulated engineering work, with exemptions that were not confirmed here. The state form asks for at least 4 years of qualifying experience with an accredited engineering degree and at least 20 years with a non-engineering degree. Exam and fee details not confirmed."
+        "licence": "Virginia requires a professional engineer (PE) license for regulated engineering work, with exemptions that were not confirmed here. The state form asks for at least 4 years of qualifying experience with an accredited engineering degree and at least 20 years with a non-engineering degree. Exam and fee details not confirmed."
       }
     }
   },
@@ -1305,7 +1305,7 @@
     "cost_min": null,
     "cost_max": null,
     "months_cost_basis": "Sources: operations research analysts and technical writers. A quantitative degree may be enough for some employers; otherwise a four-year degree. The degree route was not priced.",
-    "licence": "Usually none for plant jobs. A PE licence is needed only for regulated engineering work. Code of Virginia 54.1-401(6) exempts engineering by a person or company on property it owns or leases, unless public health or safety is involved.",
+    "licence": "Usually none for plant jobs. A PE license is needed only for regulated engineering work. Code of Virginia 54.1-401(6) exempts engineering by a person or company on property it owns or leases, unless public health or safety is involved.",
     "training": [
       {
         "name": "Lean Six Sigma Green Belt, live online",
@@ -1387,7 +1387,7 @@
       "verified_url": "https://law.lis.virginia.gov/vacode/title54.1/chapter4/section54.1-401/",
       "verified_note": "BLS shows 2025 employment of 365,100 and 23,100 annual openings for 2025-35, matching the file. Licence: the exemption's statute text, previously unconfirmed, is in Code 54.1-401(6).",
       "was": {
-        "licence": "Usually none for plant jobs. A PE licence is needed only for regulated engineering work offered to the public. The exemption for a manufacturer's own staff comes from secondary sources; the statute text was not confirmed."
+        "licence": "Usually none for plant jobs. A PE license is needed only for regulated engineering work offered to the public. The exemption for a manufacturer's own staff comes from secondary sources; the statute text was not confirmed."
       }
     }
   },
@@ -1402,7 +1402,7 @@
     "cost_min": 0,
     "cost_max": 54298,
     "months_cost_basis": "Sources: graphic designers, technical writers, curators. Designers need a portfolio, not a course, hence 0. High end is two years at VCU Brandcenter at the 2026-27 in-state rate ($27,149 x 2, computed here).",
-    "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
+    "licence": "No Virginia license found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [
       {
         "name": "Master's program, VCU Brandcenter",
@@ -1562,7 +1562,7 @@
     "cost_min": null,
     "cost_max": null,
     "months_cost_basis": "Source: graphic designers. A second degree in industrial or packaging design, or self-built 3D design skills. No course was found or priced.",
-    "licence": "No Virginia licence found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
+    "licence": "No Virginia license found for this work. The state licensing agency (DPOR) lists seen in search results do not name it; absence was not confirmed on the agency's site.",
     "training": [],
     "postings": [
       {

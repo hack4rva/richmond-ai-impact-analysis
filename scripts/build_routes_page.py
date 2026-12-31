@@ -236,7 +236,7 @@ def main() -> int:
               "<p>A close match uses the study's own screen. A wider match allows weaker skills links, jobs with 100 or more workers, "
               "and exposure below 0.25. Two-step routes appear only where nothing else does. "
               "A usable route passes both tests and has a known way in needing 24 months of training or less. "
-              "Three routes were taken out by judgement because the job ads found ask for five or more years of other experience. "
+              "Three routes were taken out by judgment because the job ads found ask for five or more years of other experience. "
               "Yearly openings are estimated: Richmond jobs times the national share of jobs that open each year, "
               "from federal projections for 2025 to 2035.</p>")
     write_report(n, st, f, {"cs": fell(cs), "bk": fell(bk), "rc": fell(rc), "trades": (

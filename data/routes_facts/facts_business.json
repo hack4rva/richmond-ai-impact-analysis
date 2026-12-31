@@ -10,11 +10,11 @@
   "months_basis": "Min = trainee job, trained while paid. Max = optional AIC certificate first. BLS long-term training means over 12 months on the job (general knowledge, unverified); that time is paid and not counted here.",
   "cost_min": 0,
   "cost_max": 2274,
-  "licence": "Virginia does not license company (staff) or independent adjusters. Only public adjusters need a licence: state exam and $50,000 surety bond for residents. Employers may still require another state's licence.",
+  "licence": "Virginia does not license company (staff) or independent adjusters. Only public adjusters need a license: state exam and $50,000 surety bond for residents. Employers may still require another state's license.",
   "licence_basis": "https://www.scc.virginia.gov/regulated-industries/bureau-of-insurance/licensed-agent/public-adjusters/ (search result text)",
   "training": [
    {
-    "name": "Claims Adjuster Trainee programme",
+    "name": "Claims Adjuster Trainee program",
     "provider": "Progressive (employer-paid job)",
     "cost": "$0; you are paid",
     "months": null,
@@ -192,7 +192,7 @@
    "national_employment_2025",
    "licence"
   ],
-  "plain_note": "You can move into this work without a degree or a Virginia licence, but openings nationally are mostly replacements in a shrinking field, trainee ads want about three years of relevant work or a degree, and jobs that plainly accept customer service pay much less than the usual adjuster wage.",
+  "plain_note": "You can move into this work without a degree or a Virginia license, but openings nationally are mostly replacements in a shrinking field, trainee ads want about three years of relevant work or a degree, and jobs that plainly accept customer service pay much less than the usual adjuster wage.",
   "flags": [
    "National jobs projected to fall 5.5% from 2025 to 2035, against reported growth in Richmond."
   ],
@@ -218,7 +218,7 @@
   "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
   "cost_min": 0,
   "cost_max": 71852,
-  "licence": "No state licence known",
+  "licence": "No state license known",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -359,7 +359,7 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "This is a catch-all of many different jobs, so search for titles like project or programme coordinator; administrative experience has counted for some, but most ads want several years of coordination work or a degree, and no clear entry-level opening was found this month.",
+  "plain_note": "This is a catch-all of many different jobs, so search for titles like project or program coordinator; administrative experience has counted for some, but most ads want several years of coordination work or a degree, and no clear entry-level opening was found this month.",
   "flags": [
    "Catch-all code: there is no single job, training path or employer behind it."
   ],
@@ -382,7 +382,7 @@
   "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
   "cost_min": 0,
   "cost_max": 71852,
-  "licence": "No state licence known",
+  "licence": "No state license known",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -524,7 +524,7 @@
   "months_basis": "Full-time bachelor's degree from scratch (general knowledge on length). Shorter if you already have college credit.",
   "cost_min": 47182,
   "cost_max": 71852,
-  "licence": "No state licence known",
+  "licence": "No state license known",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -657,7 +657,7 @@
   "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
   "cost_min": 0,
   "cost_max": 71852,
-  "licence": "No state licence known for the occupation; broker-dealer jobs need FINRA exams, usually after hire",
+  "licence": "No state license known for the occupation; broker-dealer jobs need FINRA exams, usually after hire",
   "licence_basis": "FINRA part from search result text; rest general knowledge, unverified",
   "training": [
    {
@@ -819,7 +819,7 @@
   "months_basis": "Min = can apply now, because at least one posting found does not demand a degree. Max = full-time bachelor's degree from scratch (general knowledge on length).",
   "cost_min": 0,
   "cost_max": 71852,
-  "licence": "No state licence known for underwriters",
+  "licence": "No state license known for underwriters",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -954,7 +954,7 @@
   "months_basis": "Max = full-time bachelor's degree (general knowledge on length). Min unknown: requirements were not visible in the local ads.",
   "cost_min": null,
   "cost_max": 71852,
-  "licence": "No state licence known",
+  "licence": "No state license known",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -1076,7 +1076,7 @@
   "months_basis": "Bachelor's degree, plus up to three years of HR or labor relations work as Dominion asks. HR specialists who already have both need little more.",
   "cost_min": 47182,
   "cost_max": 71852,
-  "licence": "No state licence known",
+  "licence": "No state license known",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -1182,7 +1182,7 @@
   "months_basis": "Min = moving up from retail supervision with experience you have. Max = bachelor's degree plus the five years BLS lists.",
   "cost_min": 0,
   "cost_max": 71852,
-  "licence": "No state licence known",
+  "licence": "No state license known",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -1317,7 +1317,7 @@
   "months_basis": "Bachelor's degree plus up to the five years BLS lists as the ceiling.",
   "cost_min": 47182,
   "cost_max": 71852,
-  "licence": "No state licence known for the group; some jobs inside it are licensed",
+  "licence": "No state license known for the group; some jobs inside it are licensed",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -1398,7 +1398,7 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "This is a mixed group of senior jobs, not an entry point; plan on several years in a specialist or programme role first.",
+  "plain_note": "This is a mixed group of senior jobs, not an entry point; plan on several years in a specialist or program role first.",
   "flags": [
    "Catch-all code with no single path; no entry-level opening found."
   ],
@@ -1424,7 +1424,7 @@
   "months_basis": "Bachelor's (4 years) plus law school (3) or Virginia's law reader route (3 calendar years), so someone with a bachelor's needs 36 months. Cost min = degree, law reader fee and bar exam; max = VCU degree, University of Richmond law tuition and bar exam. Living costs excluded.",
   "cost_min": 50257,
   "cost_max": 252127,
-  "licence": "Must pass the Virginia bar exam and character review. The law reader programme lets some people study under a Virginia lawyer instead of attending law school.",
+  "licence": "Must pass the Virginia bar exam and character review. The law reader program lets some people study under a Virginia lawyer instead of attending law school.",
   "licence_basis": "https://barexam.virginia.gov/faqall.html (search result text)",
   "training": [
    {

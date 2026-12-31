@@ -8,7 +8,7 @@
   "months_training_max": 0,
   "cost_min": 0,
   "cost_max": 0,
-  "licence": "No licence found for deputy clerks in Virginia. Optional: Virginia Court Clerks' Association career development programme (60 contact hours). Some posts require fingerprint and criminal record checks.",
+  "licence": "No license found for deputy clerks in Virginia. Optional: Virginia Court Clerks' Association career development program (60 contact hours). Some posts require fingerprint and criminal record checks.",
   "licence_basis": "search result text",
   "training": [
    {
@@ -201,7 +201,7 @@
   "months_training_max": null,
   "cost_min": 0,
   "cost_max": null,
-  "licence": "No licence found for library technicians. Virginia certifies some public librarians, a different job.",
+  "licence": "No license found for library technicians. Virginia certifies some public librarians, a different job.",
   "licence_basis": "search result text",
   "training": [
    {
@@ -376,7 +376,7 @@
   "months_training_max": 12,
   "cost_min": 0,
   "cost_max": 4224,
-  "licence": "No Virginia licence found or expected. The Fundamental Payroll Certification is voluntary.",
+  "licence": "No Virginia license found or expected. The Fundamental Payroll Certification is voluntary.",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -563,7 +563,7 @@
   "months_training_max": 12,
   "cost_min": 0,
   "cost_max": 3377,
-  "licence": "No licence found; Virginia does not license paralegals, and nothing specific to legal secretaries turned up.",
+  "licence": "No license found; Virginia does not license paralegals, and nothing specific to legal secretaries turned up.",
   "licence_basis": "search result text",
   "training": [
    {
@@ -754,7 +754,7 @@
   "months_training_max": null,
   "cost_min": 0,
   "cost_max": null,
-  "licence": "No general licence found. Insurance sales manager posts require an active Virginia property and casualty licence; vehicle sales needs a Motor Vehicle Dealer Board salesperson licence.",
+  "licence": "No general license found. Insurance sales manager posts require an active Virginia property and casualty license; vehicle sales needs a Motor Vehicle Dealer Board salesperson license.",
   "licence_basis": "search result text",
   "training": [
    {
@@ -859,7 +859,7 @@
   "confirmed_twice": [
    "national_annual_openings"
   ],
-  "plain_note": "A call-centre worker can reach this by leading a team first, but it is a promotion and not an entry job: the real sales-team posts want about two years of managing sales staff.",
+  "plain_note": "A call-center worker can reach this by leading a team first, but it is a promotion and not an entry job: the real sales-team posts want about two years of managing sales staff.",
   "caveats": [
    "The route compares average pay of a front-line job with that of a supervisor; the first step is likely to pay much less.",
    "Only three usable postings found."
@@ -1136,7 +1136,7 @@
   "months_training_max": 0,
   "cost_min": 0,
   "cost_max": 0,
-  "licence": "No state licence. USPS requires age 18 (or 16 with a diploma), US citizenship or permanent residency, background check, medical assessment, drug screening and an online entry test (476 for clerks, 475 for mail handlers; pass mark reported as 70).",
+  "licence": "No state license. USPS requires age 18 (or 16 with a diploma), US citizenship or permanent residency, background check, medical assessment, drug screening and an online entry test (476 for clerks, 475 for mail handlers; pass mark reported as 70).",
   "licence_basis": "search result text",
   "training": [
    {
@@ -1192,7 +1192,7 @@
   "months_training_max": 1.5,
   "cost_min": 0,
   "cost_max": 700,
-  "licence": "No state licence. Many posts want forklift certification, normally given by the employer.",
+  "licence": "No state license. Many posts want forklift certification, normally given by the employer.",
   "licence_basis": "general knowledge, unverified",
   "training": [
    {
@@ -1308,7 +1308,7 @@
   "months_training_max": null,
   "cost_min": null,
   "cost_max": null,
-  "licence": "No general licence. Car dealership posts need a Motor Vehicle Dealer Board salesperson licence (exam; licence fee $50 for one year or $100 for two).",
+  "licence": "No general license. Car dealership posts need a Motor Vehicle Dealer Board salesperson license (exam; license fee $50 for one year or $100 for two).",
   "licence_basis": "search result text",
   "training": [
    {
@@ -1393,7 +1393,7 @@
    "verified_url": "https://mvdb.virginia.gov/salespersons/how-to-be-a-salesperson",
    "verified_note": "The Dealer Board shows an exam, then a salesperson application fee of $50 for one year or $100 for two.",
    "was": {
-    "licence": "No general licence. Car dealership posts need a Motor Vehicle Dealer Board salesperson licence (exam; licence fee capped at $50 plus $10 a year)."
+    "licence": "No general license. Car dealership posts need a Motor Vehicle Dealer Board salesperson license (exam; license fee capped at $50 plus $10 a year)."
    }
   }
  },
@@ -1406,7 +1406,7 @@
   "months_training_max": null,
   "cost_min": null,
   "cost_max": null,
-  "licence": "Depends on the trade. Electrical and HVAC work for the public needs a Virginia tradesman licence (about $172 application plus exam, per secondary sources, 2026); refrigerant work needs EPA certification.",
+  "licence": "Depends on the trade. Electrical and HVAC work for the public needs a Virginia tradesman license (about $172 application plus exam, per secondary sources, 2026); refrigerant work needs EPA certification.",
   "licence_basis": "search result text",
   "training": [
    {
